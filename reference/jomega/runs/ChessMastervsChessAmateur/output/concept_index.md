@@ -1,9 +1,9 @@
 # Concept Index for run ChessMastervsChessAmateur
 
-Filters:
-include_collections: ['Chess Master vs. Chess Amateur: Euwe and Meiden']
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: ['Chess Master vs. Chess Amateur: Euwe and Meiden']  
+include_collection_types: []  
+include_study_labels: []  
 include_private: false
 
 ## Concept: Accumulate Small Advantages

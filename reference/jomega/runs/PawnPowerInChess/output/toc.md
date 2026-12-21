@@ -1,9 +1,9 @@
 # Studies Table of Contents for run PawnPowerInChess
 
-Filters:
-include_collections: ['Pawn Power in Chess']
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: ['Pawn Power in Chess']  
+include_collection_types: []  
+include_study_labels: []  
 include_private: false
 
 Study: Pawn Power in Chess: Hans Kmoch: Chapter I

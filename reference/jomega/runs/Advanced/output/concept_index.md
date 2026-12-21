@@ -1,9 +1,9 @@
 # Concept Index for run Advanced
 
-Filters:
-include_collections: ['Advanced']
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: ['Advanced']  
+include_collection_types: []  
+include_study_labels: []  
 include_private: false
 
 ## Concept: Accumulate Small Advantages

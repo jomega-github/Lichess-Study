@@ -1,9 +1,9 @@
 # Studies Table of Contents for run ChessStructures
 
-Filters:
-include_collections: ['Chess Structures: Mauricio Flores Rios']
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: ['Chess Structures: Mauricio Flores Rios']  
+include_collection_types: []  
+include_study_labels: []  
 include_private: false
 
 Study: Chess Structures: Exercises: Chapter 23
@@ -12,14 +12,14 @@ Study URL: https://lichess.org/study/PrxEvNOQ
 Study: Chess Structures: Games and Positions: Chapters 1-8
 Study URL: https://lichess.org/study/AxW3sYhA
 
+Study: Chess Structures: Games and Positions: Chapters 9-14
+Study URL: https://lichess.org/study/dl0ynDGz
+
 Study: Chess Structures: Games and Positions: Chapters 15-21
 Study URL: https://lichess.org/study/wAhu1kg2
 
 Study: Chess Structures: Games and Positions: Chapters 22
 Study URL: https://lichess.org/study/40nLE9YK
-
-Study: Chess Structures: Games and Positions: Chapters 9-14
-Study URL: https://lichess.org/study/dl0ynDGz
 
 Study: Chess Structures: Opening Connections
 Study URL: https://lichess.org/study/CTycB4Hi

@@ -1,9 +1,9 @@
 # Concept Index for run PointCountChess
 
-Filters:
-include_collections: ['Point Count Chess: Horowitz and Mott-Smith']
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: ['Point Count Chess: Horowitz and Mott-Smith']  
+include_collection_types: []  
+include_study_labels: []  
 include_private: false
 
 ## Concept: Accumulate Small Advantages
@@ -48,13 +48,6 @@ Aliases: backward move, backward moves, retreat, retreated, retreating, retreats
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 171 - pg.244
-      - Chapter URL: https://lichess.org/study/cev86fwf/BHMkDezP
-      - Found: retreat
-      - All found aliases: backward pawn, retreat, threatening
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 66 - pg. 98
@@ -73,6 +66,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/1DTYYVAE/aeRPHbvI
       - Found: retreat
       - All found aliases: isolated, isolated pawns, material, retreat, threat, threatening
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 171 - pg.244
+      - Chapter URL: https://lichess.org/study/cev86fwf/BHMkDezP
+      - Found: retreat
+      - All found aliases: backward pawn, retreat, threatening
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -99,17 +99,6 @@ Aliases: backward pawn, backward pawns, backwardness, backwards pawn, backwards 
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 152C - pg. 216
-      - Chapter URL: https://lichess.org/study/cev86fwf/fOtLOO5k
-      - Feature: backward pawn
-      - All found aliases: backward pawn, minority, pawn structure
-    - Chapter: No. 171 - pg.244
-      - Chapter URL: https://lichess.org/study/cev86fwf/BHMkDezP
-      - Feature: backward pawn
-      - All found aliases: backward pawn, retreat, threatening
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 53A and 53B - pg. 83
@@ -125,6 +114,17 @@ Appears In:
       - Feature: backward pawn
       - All found aliases: backward pawn, outpost
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 152C - pg. 216
+      - Chapter URL: https://lichess.org/study/cev86fwf/fOtLOO5k
+      - Feature: backward pawn
+      - All found aliases: backward pawn, minority, pawn structure
+    - Chapter: No. 171 - pg.244
+      - Chapter URL: https://lichess.org/study/cev86fwf/BHMkDezP
+      - Feature: backward pawn
+      - All found aliases: backward pawn, retreat, threatening
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 8. Backward Pawns - pg. 20
@@ -138,6 +138,33 @@ Appears In:
       - Chapter URL: https://lichess.org/study/mxq4f4tR/yJaOwSmJ
       - Feature: backward pawn
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+
+  - Study: Point Count Chess: Chapter 7
+    - Study URL: https://lichess.org/study/C0qWgAUa
+    - Chapter: The Backward Pawn
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/Gry8Wf7u
+      - Feature: backward pawn
+      - All found aliases: backward pawn, compensation, doubled
+    - Chapter: The Crippled Majority
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/uHixArsB
+      - Feature: backward pawn
+      - All found aliases: backward pawn, majority
+    - Chapter: The Queen Bishop Pawn in the Queen's Gambit
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/DU9ZtGvV
+      - Feature: backward pawn
+      - All found aliases: backward pawn
+    - Chapter: The King Pawn in a Classical Kingside Attack
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/eKjg8aFh
+      - Feature: backward pawn
+      - All found aliases: backward pawn
+    - Chapter: The Acceptable Backward Pawn
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/VNobBTmG
+      - Feature: backward pawn, backward pawns
+      - All found aliases: backward pawn, backward pawns
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/r0qGbaLC
+      - Feature: backward pawn
+      - All found aliases: backward pawn
 
   - Study: Point Count Chess: Chapter 10
     - Study URL: https://lichess.org/study/CHwx9aB2
@@ -166,33 +193,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/qqKG9eSP/VG2SooTF
       - Feature: backward pawn
       - All found aliases: backward pawn, doubled pawns, isolani, isolated, transform, transforming an isolani, transforms
-
-  - Study: Point Count Chess: Chapter 7
-    - Study URL: https://lichess.org/study/C0qWgAUa
-    - Chapter: The Backward Pawn
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/Gry8Wf7u
-      - Feature: backward pawn
-      - All found aliases: backward pawn, compensation, doubled
-    - Chapter: The Crippled Majority
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/uHixArsB
-      - Feature: backward pawn
-      - All found aliases: backward pawn, majority
-    - Chapter: The Queen Bishop Pawn in the Queen's Gambit
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/DU9ZtGvV
-      - Feature: backward pawn
-      - All found aliases: backward pawn
-    - Chapter: The King Pawn in a Classical Kingside Attack
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/eKjg8aFh
-      - Feature: backward pawn
-      - All found aliases: backward pawn
-    - Chapter: The Acceptable Backward Pawn
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/VNobBTmG
-      - Feature: backward pawn, backward pawns
-      - All found aliases: backward pawn, backward pawns
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/r0qGbaLC
-      - Feature: backward pawn
-      - All found aliases: backward pawn
 
   - Study: Point Count Chess: Horowitz and Mott-Smith: through 46C
     - Study URL: https://lichess.org/study/s5flHGdH
@@ -240,17 +240,6 @@ Aliases: bad bishop, bad bishops, good bishop, good bishops, hemmed in bishop, h
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 154A B C D and 154E - pgs. 219-221
-      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
-      - Found: good bishop
-      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
-    - Chapter: No. 183 - pg. 259
-      - Chapter URL: https://lichess.org/study/cev86fwf/YGrtg8qJ
-      - Found: bad bishop
-      - All found aliases: bad bishop, blockaded, center, majority, passed pawn
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 48A and 48B - pgs. 75-76
@@ -268,6 +257,17 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/uRgFXozS
       - Found: bad bishop
       - All found aliases: bad bishop, center, exchange sacrifice, outpost, outposts, threatening
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 154A B C D and 154E - pgs. 219-221
+      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
+      - Found: good bishop
+      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
+    - Chapter: No. 183 - pg. 259
+      - Chapter URL: https://lichess.org/study/cev86fwf/YGrtg8qJ
+      - Found: bad bishop
+      - All found aliases: bad bishop, blockaded, center, majority, passed pawn
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -310,6 +310,13 @@ Appears In:
       - Found: bad bishop
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
+  - Study: Point Count Chess: Chapter 3
+    - Study URL: https://lichess.org/study/4gKvLpAU
+    - Chapter: The French Defense Chains
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/wvj3gipp
+      - Found: bad bishop
+      - All found aliases: bad bishop, chain, exchange of
+
   - Study: Point Count Chess: Chapter 17
     - Study URL: https://lichess.org/study/9XMcr1Nd
     - Chapter: The \"Bad\" Bishop
@@ -320,13 +327,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/9XMcr1Nd/tcYgF0Sc
       - Found: bad bishop
       - All found aliases: bad bishop, superior minor piece
-
-  - Study: Point Count Chess: Chapter 3
-    - Study URL: https://lichess.org/study/4gKvLpAU
-    - Chapter: The French Defense Chains
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/wvj3gipp
-      - Found: bad bishop
-      - All found aliases: bad bishop, chain, exchange of
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -342,6 +342,13 @@ Aliases: bishop pair, strong bishops, two bishop, two bishops
 
 Appears In:
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: No. 71A 71B 71C and 71D - pgs. 104-106
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/mJvOFl7X
+      - Found: two bishops
+      - All found aliases: center, isolani, isolated, isolated pawn, isolated pawns, lose a tempo, tempo, threatening, traded, two bishops
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
     - Chapter: No. 144 - pg. 207
@@ -352,13 +359,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
       - Found: two bishops
       - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: No. 71A 71B 71C and 71D - pgs. 104-106
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/mJvOFl7X
-      - Found: two bishops
-      - All found aliases: center, isolani, isolated, isolated pawn, isolated pawns, lose a tempo, tempo, threatening, traded, two bishops
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -406,6 +406,17 @@ Aliases: block the pawn, block the pawns, blockade, blockaded, blockades, blocka
 
 Appears In:
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: No. 72A and 72B - pgs. 106-107
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/DDvZmbpn
+      - Found: blockade
+      - All found aliases: blockade, isolani, material, pressure, retreats, tempi, threat
+    - Chapter: Zukertort, Johannes Hermann - Taubenhaus, Jean
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/WvtaxLig
+      - Found: blockades, blockading
+      - All found aliases: blockades, blockading, chain, discovered attack, doubled pawns, exchange of, exchange on, formation, good bishop, isolated, passer, queen trapped, sacrificing the exchange, tempi, tempo, the exchanges, the hanging, threatening
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
     - Chapter: No. 174A and 174B - pgs. 248-249
@@ -421,24 +432,6 @@ Appears In:
       - Found: blockaded
       - All found aliases: blockaded, majority, passed pawn
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: No. 72A and 72B - pgs. 106-107
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/DDvZmbpn
-      - Found: blockade
-      - All found aliases: blockade, isolani, material, pressure, retreats, tempi, threat
-    - Chapter: Zukertort, Johannes Hermann - Taubenhaus, Jean
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/WvtaxLig
-      - Found: blockades, blockading
-      - All found aliases: blockades, blockading, chain, discovered attack, doubled pawns, exchange of, exchange on, formation, good bishop, isolated, passer, queen trapped, sacrificing the exchange, tempi, tempo, the exchanges, the hanging, threatening
-
-  - Study: Point Count Chess: Chapter 24
-    - Study URL: https://lichess.org/study/v8RrenNg
-    - Chapter: Practical Value and Application of Point Count
-      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
-      - Found: blockade
-      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
-
   - Study: Point Count Chess: Chapter 9
     - Study URL: https://lichess.org/study/euJhXAtF
     - Chapter: Blockade, Attack, Destroy!
@@ -449,6 +442,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/euJhXAtF/124gLG89
       - Found: blockaded
       - All found aliases: blockaded, isolani, threats
+
+  - Study: Point Count Chess: Chapter 24
+    - Study URL: https://lichess.org/study/v8RrenNg
+    - Chapter: Practical Value and Application of Point Count
+      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
+      - Found: blockade
+      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -468,17 +468,6 @@ Aliases: calculate, calculated, calculates, calculating, calculation, calculatio
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Found: calculate
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 174A and 174B - pgs. 248-249
-      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
-      - Found: evaluation
-      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 49A and 49B - pgs. 76-77
@@ -489,6 +478,17 @@ Appears In:
       - Chapter URL: https://lichess.org/study/1DTYYVAE/juqut4J3
       - Found: calculation, evaluation
       - All found aliases: calculation, evaluation, isolated, material, sacrifice, the hanging, threatening
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Found: calculate
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 174A and 174B - pgs. 248-249
+      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
+      - Found: evaluation
+      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -536,6 +536,20 @@ Appears In:
       - Found: calculation, evaluate
       - All found aliases: calculation, evaluate
 
+  - Study: Point Count Chess: Chapter 4
+    - Study URL: https://lichess.org/study/Uj4gyNLH
+    - Chapter: The Advanced Pawn
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/lYfg3Nkz
+      - Found: calculations, evaluate
+      - All found aliases: calculations, center, center control, evaluate, formation
+
+  - Study: Point Count Chess: Chapter 8
+    - Study URL: https://lichess.org/study/SrqwMH1W
+    - Chapter: The Ruy Lopez Question
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/bzOuUbPP
+      - Found: evaluation
+      - All found aliases: compensation, doubled, doubled pawns, evaluation
+
   - Study: Point Count Chess: Chapter 10
     - Study URL: https://lichess.org/study/CHwx9aB2
     - Chapter: A Connected Phalanx Can Hang
@@ -571,20 +585,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/qqKG9eSP/7ds2Tzix
       - Found: calculation
       - All found aliases: calculation, material, pawn weaknesses, sacrifice, transformation, transforming one point into another
-
-  - Study: Point Count Chess: Chapter 4
-    - Study URL: https://lichess.org/study/Uj4gyNLH
-    - Chapter: The Advanced Pawn
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/lYfg3Nkz
-      - Found: calculations, evaluate
-      - All found aliases: calculations, center, center control, evaluate, formation
-
-  - Study: Point Count Chess: Chapter 8
-    - Study URL: https://lichess.org/study/SrqwMH1W
-    - Chapter: The Ruy Lopez Question
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/bzOuUbPP
-      - Found: evaluation
-      - All found aliases: compensation, doubled, doubled pawns, evaluation
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -643,57 +643,6 @@ Appears In:
 Aliases: center, center control, central control, control the center, controls the center
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 139 - pg. 200
-      - Chapter URL: https://lichess.org/study/cev86fwf/Sj2QDZCn
-      - Found: center
-      - All found aliases: center, passed, passed pawn
-    - Chapter: No. 144 - pg. 207
-      - Chapter URL: https://lichess.org/study/cev86fwf/ydpfwEyF
-      - Found: center
-      - All found aliases: center, trading, two bishops
-    - Chapter: No. 147 - pg. 210
-      - Chapter URL: https://lichess.org/study/cev86fwf/EA4GlE8r
-      - Found: center
-      - All found aliases: center, doubled, exchanges, undouble
-    - Chapter: No. 154A B C D and 154E - pgs. 219-221
-      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
-      - Found: center
-      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
-    - Chapter: No. 155 - pg. 223
-      - Chapter URL: https://lichess.org/study/cev86fwf/JPgz5IW3
-      - Found: center
-      - All found aliases: center, outpost station, pressure
-    - Chapter: No. 159A and 159B - pgs. 226-227
-      - Chapter URL: https://lichess.org/study/cev86fwf/OBEtRiXD
-      - Found: center
-      - All found aliases: center, counter-play, doubled, threat
-    - Chapter: No. 174A and 174B - pgs. 248-249
-      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
-      - Found: center
-      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
-    - Chapter: No. 181 - pg. 257
-      - Chapter URL: https://lichess.org/study/cev86fwf/Kr3YONvS
-      - Found: center
-      - All found aliases: center, improving the, to simplify
-    - Chapter: No. 183 - pg. 259
-      - Chapter URL: https://lichess.org/study/cev86fwf/YGrtg8qJ
-      - Found: center
-      - All found aliases: bad bishop, blockaded, center, majority, passed pawn
-    - Chapter: No. 184A and 184B - pgs. 261-262
-      - Chapter URL: https://lichess.org/study/cev86fwf/CAISYQav
-      - Found: center
-      - All found aliases: center, majority, passed pawn
-    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
-      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
-      - Found: center
-      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
-    - Chapter: No. 187 - pg. 265
-      - Chapter URL: https://lichess.org/study/cev86fwf/Q267HLqK
-      - Found: center
-      - All found aliases: center, majority, threat, threatening, zugzwang
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -768,6 +717,57 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/sbc5rveQ
       - Found: center
       - All found aliases: center, centralized
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 139 - pg. 200
+      - Chapter URL: https://lichess.org/study/cev86fwf/Sj2QDZCn
+      - Found: center
+      - All found aliases: center, passed, passed pawn
+    - Chapter: No. 144 - pg. 207
+      - Chapter URL: https://lichess.org/study/cev86fwf/ydpfwEyF
+      - Found: center
+      - All found aliases: center, trading, two bishops
+    - Chapter: No. 147 - pg. 210
+      - Chapter URL: https://lichess.org/study/cev86fwf/EA4GlE8r
+      - Found: center
+      - All found aliases: center, doubled, exchanges, undouble
+    - Chapter: No. 154A B C D and 154E - pgs. 219-221
+      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
+      - Found: center
+      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
+    - Chapter: No. 155 - pg. 223
+      - Chapter URL: https://lichess.org/study/cev86fwf/JPgz5IW3
+      - Found: center
+      - All found aliases: center, outpost station, pressure
+    - Chapter: No. 159A and 159B - pgs. 226-227
+      - Chapter URL: https://lichess.org/study/cev86fwf/OBEtRiXD
+      - Found: center
+      - All found aliases: center, counter-play, doubled, threat
+    - Chapter: No. 174A and 174B - pgs. 248-249
+      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
+      - Found: center
+      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
+    - Chapter: No. 181 - pg. 257
+      - Chapter URL: https://lichess.org/study/cev86fwf/Kr3YONvS
+      - Found: center
+      - All found aliases: center, improving the, to simplify
+    - Chapter: No. 183 - pg. 259
+      - Chapter URL: https://lichess.org/study/cev86fwf/YGrtg8qJ
+      - Found: center
+      - All found aliases: bad bishop, blockaded, center, majority, passed pawn
+    - Chapter: No. 184A and 184B - pgs. 261-262
+      - Chapter URL: https://lichess.org/study/cev86fwf/CAISYQav
+      - Found: center
+      - All found aliases: center, majority, passed pawn
+    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
+      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
+      - Found: center
+      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
+    - Chapter: No. 187 - pg. 265
+      - Chapter URL: https://lichess.org/study/cev86fwf/Q267HLqK
+      - Found: center
+      - All found aliases: center, majority, threat, threatening, zugzwang
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -890,6 +890,124 @@ Appears In:
       - Found: center
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: The Center
+      - Chapter URL: https://lichess.org/study/XftYTQBa/i9Zigpb0
+      - Found: center, center control
+      - All found aliases: center, center control, classical school, dominates, imbalances, majority, mobility
+    - Chapter: Center Control by Pawns
+      - Chapter URL: https://lichess.org/study/XftYTQBa/H435ISTq
+      - Found: center, center control
+      - All found aliases: center, center control, chain, classical school, formation, hypermodern, opening lines
+    - Chapter: King's Indian Defense Example
+      - Chapter URL: https://lichess.org/study/XftYTQBa/ZrseWVKW
+      - Found: center
+      - All found aliases: center, chain, hypermodern
+    - Chapter: Grunfeld Defense Counter Example
+      - Chapter URL: https://lichess.org/study/XftYTQBa/omVz3VQA
+      - Found: center
+      - All found aliases: center, classical school, developed, hypermodern, pawn chain, pin, rot, tempi, threatening
+    - Chapter: What Center Control is NOT
+      - Chapter URL: https://lichess.org/study/XftYTQBa/26NiVyVf
+      - Found: center
+      - All found aliases: center, chain, hypermodern
+    - Chapter: Central Liquidation
+      - Chapter URL: https://lichess.org/study/XftYTQBa/s61LMbNh
+      - Found: center
+      - All found aliases: center, liquidated
+    - Chapter: Center Game Example
+      - Chapter URL: https://lichess.org/study/XftYTQBa/rOaXQhve
+      - Found: center
+      - All found aliases: center, isolated pawns, tempo
+    - Chapter: Two Against One
+      - Chapter URL: https://lichess.org/study/XftYTQBa/2CopJYvN
+      - Found: center
+      - All found aliases: center
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/XftYTQBa/5KdcKzkk
+      - Found: center
+      - All found aliases: center, pawn formations
+
+  - Study: Point Count Chess: Chapter 3
+    - Study URL: https://lichess.org/study/4gKvLpAU
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/d8q2ncAm
+      - Found: center control
+      - All found aliases: center control, chains, cramps, space
+
+  - Study: Point Count Chess: Chapter 4
+    - Study URL: https://lichess.org/study/Uj4gyNLH
+    - Chapter: The Advanced Pawn
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/lYfg3Nkz
+      - Found: center, center control
+      - All found aliases: calculations, center, center control, evaluate, formation
+    - Chapter: The Benoni Pawn at Q5
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/A01nsGLa
+      - Found: center
+      - All found aliases: center, opening lines, pressure, sacrifices
+    - Chapter: Black P-Q5 against the English
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/7kSFNuK9
+      - Found: center control
+      - All found aliases: center control
+    - Chapter: P-K5 in the French Defense
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/OT4xnnbF
+      - Found: center
+      - All found aliases: center, chain, counter-attack, develop
+    - Chapter: The Pawn at KB5 by Capture
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/8VQbHCEE
+      - Found: center, center control
+      - All found aliases: center, center control
+
+  - Study: Point Count Chess: Chapter 5
+    - Study URL: https://lichess.org/study/0jiXeIpg
+    - Chapter: Delayed Central Pawn Advances
+      - Chapter URL: https://lichess.org/study/0jiXeIpg/eHogFtik
+      - Found: center
+      - All found aliases: center, chain, hypermodern
+    - Chapter: The English Opening
+      - Chapter URL: https://lichess.org/study/0jiXeIpg/1OjnEnb9
+      - Found: control the center
+      - All found aliases: control the center
+    - Chapter: The Benoni Defense
+      - Chapter URL: https://lichess.org/study/0jiXeIpg/qcqtqJH8
+      - Found: control the center
+      - All found aliases: control the center
+    - Chapter: Hypermodernism and Its Dangers
+      - Chapter URL: https://lichess.org/study/0jiXeIpg/Zaz0vSh1
+      - Found: center
+      - All found aliases: center, hypermodern
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/0jiXeIpg/bNrPPSU8
+      - Found: central control
+      - All found aliases: central control
+
+  - Study: Point Count Chess: Chapter 6
+    - Study URL: https://lichess.org/study/BS6SGTU3
+    - Chapter: Restraint of a Pawn Wing
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/8BESZwyc
+      - Found: center
+      - All found aliases: center, counterattack, pawn storm, plan
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/rLBYT6z7
+      - Found: center
+      - All found aliases: center, cramp, cramped, mobile, space
+
+  - Study: Point Count Chess: Chapter 8
+    - Study URL: https://lichess.org/study/SrqwMH1W
+    - Chapter: The Doubled Pawn
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
+      - Found: central control
+      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
+    - Chapter: The Doubled Queen Bishop Pawn in the Queen Pawn Opening
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/8gZqg66l
+      - Found: center
+      - All found aliases: center, doubled, formation, isolated, plans
+    - Chapter: Doubling Away from the Center
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/XkLse7hx
+      - Found: center
+      - All found aliases: center, doubled, doubling
+
   - Study: Point Count Chess: Chapter 10
     - Study URL: https://lichess.org/study/CHwx9aB2
     - Chapter: Hanging Pawns
@@ -982,45 +1100,6 @@ Appears In:
       - Found: center control
       - All found aliases: center control, doubled, space
 
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: The Center
-      - Chapter URL: https://lichess.org/study/XftYTQBa/i9Zigpb0
-      - Found: center, center control
-      - All found aliases: center, center control, classical school, dominates, imbalances, majority, mobility
-    - Chapter: Center Control by Pawns
-      - Chapter URL: https://lichess.org/study/XftYTQBa/H435ISTq
-      - Found: center, center control
-      - All found aliases: center, center control, chain, classical school, formation, hypermodern, opening lines
-    - Chapter: King's Indian Defense Example
-      - Chapter URL: https://lichess.org/study/XftYTQBa/ZrseWVKW
-      - Found: center
-      - All found aliases: center, chain, hypermodern
-    - Chapter: Grunfeld Defense Counter Example
-      - Chapter URL: https://lichess.org/study/XftYTQBa/omVz3VQA
-      - Found: center
-      - All found aliases: center, classical school, developed, hypermodern, pawn chain, pin, rot, tempi, threatening
-    - Chapter: What Center Control is NOT
-      - Chapter URL: https://lichess.org/study/XftYTQBa/26NiVyVf
-      - Found: center
-      - All found aliases: center, chain, hypermodern
-    - Chapter: Central Liquidation
-      - Chapter URL: https://lichess.org/study/XftYTQBa/s61LMbNh
-      - Found: center
-      - All found aliases: center, liquidated
-    - Chapter: Center Game Example
-      - Chapter URL: https://lichess.org/study/XftYTQBa/rOaXQhve
-      - Found: center
-      - All found aliases: center, isolated pawns, tempo
-    - Chapter: Two Against One
-      - Chapter URL: https://lichess.org/study/XftYTQBa/2CopJYvN
-      - Found: center
-      - All found aliases: center
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/XftYTQBa/5KdcKzkk
-      - Found: center
-      - All found aliases: center, pawn formations
-
   - Study: Point Count Chess: Chapter 24
     - Study URL: https://lichess.org/study/v8RrenNg
     - Chapter: Practical Value and Application of Point Count
@@ -1031,85 +1110,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/v8RrenNg/1silW4g6
       - Found: center control
       - All found aliases: center control
-
-  - Study: Point Count Chess: Chapter 3
-    - Study URL: https://lichess.org/study/4gKvLpAU
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/d8q2ncAm
-      - Found: center control
-      - All found aliases: center control, chains, cramps, space
-
-  - Study: Point Count Chess: Chapter 4
-    - Study URL: https://lichess.org/study/Uj4gyNLH
-    - Chapter: The Advanced Pawn
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/lYfg3Nkz
-      - Found: center, center control
-      - All found aliases: calculations, center, center control, evaluate, formation
-    - Chapter: The Benoni Pawn at Q5
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/A01nsGLa
-      - Found: center
-      - All found aliases: center, opening lines, pressure, sacrifices
-    - Chapter: Black P-Q5 against the English
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/7kSFNuK9
-      - Found: center control
-      - All found aliases: center control
-    - Chapter: P-K5 in the French Defense
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/OT4xnnbF
-      - Found: center
-      - All found aliases: center, chain, counter-attack, develop
-    - Chapter: The Pawn at KB5 by Capture
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/8VQbHCEE
-      - Found: center, center control
-      - All found aliases: center, center control
-
-  - Study: Point Count Chess: Chapter 5
-    - Study URL: https://lichess.org/study/0jiXeIpg
-    - Chapter: Delayed Central Pawn Advances
-      - Chapter URL: https://lichess.org/study/0jiXeIpg/eHogFtik
-      - Found: center
-      - All found aliases: center, chain, hypermodern
-    - Chapter: The English Opening
-      - Chapter URL: https://lichess.org/study/0jiXeIpg/1OjnEnb9
-      - Found: control the center
-      - All found aliases: control the center
-    - Chapter: The Benoni Defense
-      - Chapter URL: https://lichess.org/study/0jiXeIpg/qcqtqJH8
-      - Found: control the center
-      - All found aliases: control the center
-    - Chapter: Hypermodernism and Its Dangers
-      - Chapter URL: https://lichess.org/study/0jiXeIpg/Zaz0vSh1
-      - Found: center
-      - All found aliases: center, hypermodern
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/0jiXeIpg/bNrPPSU8
-      - Found: central control
-      - All found aliases: central control
-
-  - Study: Point Count Chess: Chapter 6
-    - Study URL: https://lichess.org/study/BS6SGTU3
-    - Chapter: Restraint of a Pawn Wing
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/8BESZwyc
-      - Found: center
-      - All found aliases: center, counterattack, pawn storm, plan
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/rLBYT6z7
-      - Found: center
-      - All found aliases: center, cramp, cramped, mobile, space
-
-  - Study: Point Count Chess: Chapter 8
-    - Study URL: https://lichess.org/study/SrqwMH1W
-    - Chapter: The Doubled Pawn
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
-      - Found: central control
-      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
-    - Chapter: The Doubled Queen Bishop Pawn in the Queen Pawn Opening
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/8gZqg66l
-      - Found: center
-      - All found aliases: center, doubled, formation, isolated, plans
-    - Chapter: Doubling Away from the Center
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/XkLse7hx
-      - Found: center
-      - All found aliases: center, doubled, doubling
 
   - Study: Point Count Chess: Horowitz and Mott-Smith: through 46C
     - Study URL: https://lichess.org/study/s5flHGdH
@@ -1166,19 +1166,19 @@ Aliases: classical approach, classical center, classical chess, classical concep
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
-      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
-      - Found: classical school
-      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 84A 84B and 84C - pgs. 119-120
       - Chapter URL: https://lichess.org/study/1DTYYVAE/i3hgMpdl
       - Found: classical school
       - All found aliases: center, center control, classical school, control the center, cramped, developed, hypermodern, isolani, principles, tempi, threatening
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
+      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
+      - Found: classical school
+      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
 
   - Study: Point Count Chess: Chapter 1
     - Study URL: https://lichess.org/study/mxq4f4tR
@@ -1244,19 +1244,19 @@ Aliases: combination, combinations, combo
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Tactical Motif: combination
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
     - Study URL: https://lichess.org/study/57Oq4l6Z
     - Chapter: No. 107 - pg. 158
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/gztDRhsH
       - Tactical Motif: combination
       - All found aliases: combination, minority, threatening
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Tactical Motif: combination
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -1339,24 +1339,6 @@ Appears In:
       - Found: compensation
       - All found aliases: chain, compensation, is hanging, passed, passer, plan, threatening
 
-  - Study: Point Count Chess: Chapter 11
-    - Study URL: https://lichess.org/study/d95eTSPt
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/d95eTSPt/ZxxYhSdx
-      - Found: compensating
-      - All found aliases: compensating
-
-  - Study: Point Count Chess: Chapter 24
-    - Study URL: https://lichess.org/study/v8RrenNg
-    - Chapter: Practical Value and Application of Point Count
-      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
-      - Found: compensating
-      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
-    - Chapter: You Are More Than Four Net Points Plus
-      - Chapter URL: https://lichess.org/study/v8RrenNg/yVaTfMnO
-      - Found: compensation
-      - All found aliases: compensation, exchange pieces, material
-
   - Study: Point Count Chess: Chapter 7
     - Study URL: https://lichess.org/study/C0qWgAUa
     - Chapter: The Backward Pawn
@@ -1386,23 +1368,30 @@ Appears In:
       - Found: compensation
       - All found aliases: compensation, initiative, isolani, isolated pawn
 
+  - Study: Point Count Chess: Chapter 11
+    - Study URL: https://lichess.org/study/d95eTSPt
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/d95eTSPt/ZxxYhSdx
+      - Found: compensating
+      - All found aliases: compensating
+
+  - Study: Point Count Chess: Chapter 24
+    - Study URL: https://lichess.org/study/v8RrenNg
+    - Chapter: Practical Value and Application of Point Count
+      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
+      - Found: compensating
+      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
+    - Chapter: You Are More Than Four Net Points Plus
+      - Chapter URL: https://lichess.org/study/v8RrenNg/yVaTfMnO
+      - Found: compensation
+      - All found aliases: compensation, exchange pieces, material
+
 
 ## Concept: Counterattack
 
 Aliases: counter-attack, counter-attacked, counter-attacking, counter-attacks, counterattack, counterattacked, counterattacking, counterattacks
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Found: counter-attack
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 168 - pg. 241
-      - Chapter URL: https://lichess.org/study/cev86fwf/nruy3qgG
-      - Found: counter-attack
-      - All found aliases: counter-attack, threat, threatening
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -1418,19 +1407,23 @@ Appears In:
       - Found: counter-attack
       - All found aliases: counter-attack, exchanged, initiative, material, sacrifice, threat, threatening, threats
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Found: counter-attack
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 168 - pg. 241
+      - Chapter URL: https://lichess.org/study/cev86fwf/nruy3qgG
+      - Found: counter-attack
+      - All found aliases: counter-attack, threat, threatening
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 46A 46B and 46C - pgs. 69-70
       - Chapter URL: https://lichess.org/study/t6bOK7CT/5ttlWe6b
       - Found: counter-attack
       - All found aliases: counter-attack, pins, tempi
-
-  - Study: Point Count Chess: Chapter 17
-    - Study URL: https://lichess.org/study/9XMcr1Nd
-    - Chapter: Minor Pieces
-      - Chapter URL: https://lichess.org/study/9XMcr1Nd/5WLrWGci
-      - Found: counterattacks
-      - All found aliases: center, counterattacks, mobility, retreat
 
   - Study: Point Count Chess: Chapter 3
     - Study URL: https://lichess.org/study/4gKvLpAU
@@ -1453,12 +1446,33 @@ Appears In:
       - Found: counterattack
       - All found aliases: center, counterattack, pawn storm, plan
 
+  - Study: Point Count Chess: Chapter 17
+    - Study URL: https://lichess.org/study/9XMcr1Nd
+    - Chapter: Minor Pieces
+      - Chapter URL: https://lichess.org/study/9XMcr1Nd/5WLrWGci
+      - Found: counterattacks
+      - All found aliases: center, counterattacks, mobility, retreat
+
 
 ## Concept: Counterplay
 
 Aliases: counter-play, counterplay, generate counterplay
 
 Appears In:
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: No. 49A and 49B - pgs. 76-77
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/HHoUe6Jb
+      - Found: counter-play
+      - All found aliases: calculate, counter-play, formation, formations, initiative, mobile, mobility, principles, threats
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
+    - Study URL: https://lichess.org/study/57Oq4l6Z
+    - Chapter: No. 114 - pg. 166
+      - Chapter URL: https://lichess.org/study/57Oq4l6Z/icUfip0E
+      - Found: counter-play
+      - All found aliases: counter-play, pin
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
@@ -1478,20 +1492,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
       - Found: counter-play
       - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: No. 49A and 49B - pgs. 76-77
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/HHoUe6Jb
-      - Found: counter-play
-      - All found aliases: calculate, counter-play, formation, formations, initiative, mobile, mobility, principles, threats
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
-    - Study URL: https://lichess.org/study/57Oq4l6Z
-    - Chapter: No. 114 - pg. 166
-      - Chapter URL: https://lichess.org/study/57Oq4l6Z/icUfip0E
-      - Found: counter-play
-      - All found aliases: counter-play, pin
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -1535,13 +1535,6 @@ Aliases: develop, developed, developing, develops, undevelop, undeveloped, undev
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 166A 166B and 166C - pgs. 236-238
-      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
-      - Found: developed
-      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 84A 84B and 84C - pgs. 119-120
@@ -1563,6 +1556,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/CeBpR2Dp
       - Found: developed
       - All found aliases: developed, sacrificed
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 166A 166B and 166C - pgs. 236-238
+      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
+      - Found: developed
+      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -1594,6 +1594,20 @@ Appears In:
       - Found: develops
       - All found aliases: bad bishop, center, chain, develops, doubled, doubling, good bishop, maneuver, mobility, pressure, sacrifice, space, threat, threatening
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: Grunfeld Defense Counter Example
+      - Chapter URL: https://lichess.org/study/XftYTQBa/omVz3VQA
+      - Found: developed
+      - All found aliases: center, classical school, developed, hypermodern, pawn chain, pin, rot, tempi, threatening
+
+  - Study: Point Count Chess: Chapter 4
+    - Study URL: https://lichess.org/study/Uj4gyNLH
+    - Chapter: P-K5 in the French Defense
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/OT4xnnbF
+      - Found: develop
+      - All found aliases: center, chain, counter-attack, develop
+
   - Study: Point Count Chess: Chapter 13
     - Study URL: https://lichess.org/study/UXuX2p5n
     - Chapter: The Compromised Kingside
@@ -1622,20 +1636,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/ejOGZXeC/3dCLOgYx
       - Found: developed
       - All found aliases: backward pawn, developed, doubled, isolated pawn, isolated pawns, minority, pawn structure, pawn weakness
-
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: Grunfeld Defense Counter Example
-      - Chapter URL: https://lichess.org/study/XftYTQBa/omVz3VQA
-      - Found: developed
-      - All found aliases: center, classical school, developed, hypermodern, pawn chain, pin, rot, tempi, threatening
-
-  - Study: Point Count Chess: Chapter 4
-    - Study URL: https://lichess.org/study/Uj4gyNLH
-    - Chapter: P-K5 in the French Defense
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/OT4xnnbF
-      - Found: develop
-      - All found aliases: center, chain, counter-attack, develop
 
 
 ## Concept: Discovered Attack
@@ -1699,49 +1699,6 @@ Appears In:
 Aliases: doubled, doubled pawns, doubles, doubling, tripled pawns, undouble, undoubled, undoubles, undoubling
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 146A 146B and 146C - pgs. 208-209
-      - Chapter URL: https://lichess.org/study/cev86fwf/CsM07Qgp
-      - Feature: undouble
-      - All found aliases: exchange of, majority, passed pawn, undouble
-    - Chapter: No. 147 - pg. 210
-      - Chapter URL: https://lichess.org/study/cev86fwf/EA4GlE8r
-      - Feature: doubled, undouble
-      - All found aliases: center, doubled, exchanges, undouble
-    - Chapter: No. 152D - pg. 216
-      - Chapter URL: https://lichess.org/study/cev86fwf/OQE9CQpk
-      - Feature: doubled
-      - All found aliases: doubled, isolated pawns, minority, pawn structure
-    - Chapter: No. 154A B C D and 154E - pgs. 219-221
-      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
-      - Feature: doubles
-      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
-    - Chapter: No. 159A and 159B - pgs. 226-227
-      - Chapter URL: https://lichess.org/study/cev86fwf/OBEtRiXD
-      - Feature: doubled
-      - All found aliases: center, counter-play, doubled, threat
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Feature: doubled, doubling
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 161A and 161B - pgs. 231-232
-      - Chapter URL: https://lichess.org/study/cev86fwf/XutVejiy
-      - Feature: doubling
-      - All found aliases: counter-play, doubling
-    - Chapter: No. 162 - pg. 233
-      - Chapter URL: https://lichess.org/study/cev86fwf/pgj9owWi
-      - Feature: doubling
-      - All found aliases: doubling, exchange of
-    - Chapter: No. 166A 166B and 166C - pgs. 236-238
-      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
-      - Feature: doubled pawns, doubles
-      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
-    - Chapter: No. 178 - pg. 253
-      - Chapter URL: https://lichess.org/study/cev86fwf/sooC47dq
-      - Feature: doubled
-      - All found aliases: doubled, majority, passed pawn
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -1809,6 +1766,49 @@ Appears In:
       - Feature: doubled
       - All found aliases: center, doubled, exchange sacrifice, pin, threatening
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 146A 146B and 146C - pgs. 208-209
+      - Chapter URL: https://lichess.org/study/cev86fwf/CsM07Qgp
+      - Feature: undouble
+      - All found aliases: exchange of, majority, passed pawn, undouble
+    - Chapter: No. 147 - pg. 210
+      - Chapter URL: https://lichess.org/study/cev86fwf/EA4GlE8r
+      - Feature: doubled, undouble
+      - All found aliases: center, doubled, exchanges, undouble
+    - Chapter: No. 152D - pg. 216
+      - Chapter URL: https://lichess.org/study/cev86fwf/OQE9CQpk
+      - Feature: doubled
+      - All found aliases: doubled, isolated pawns, minority, pawn structure
+    - Chapter: No. 154A B C D and 154E - pgs. 219-221
+      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
+      - Feature: doubles
+      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
+    - Chapter: No. 159A and 159B - pgs. 226-227
+      - Chapter URL: https://lichess.org/study/cev86fwf/OBEtRiXD
+      - Feature: doubled
+      - All found aliases: center, counter-play, doubled, threat
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Feature: doubled, doubling
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 161A and 161B - pgs. 231-232
+      - Chapter URL: https://lichess.org/study/cev86fwf/XutVejiy
+      - Feature: doubling
+      - All found aliases: counter-play, doubling
+    - Chapter: No. 162 - pg. 233
+      - Chapter URL: https://lichess.org/study/cev86fwf/pgj9owWi
+      - Feature: doubling
+      - All found aliases: doubling, exchange of
+    - Chapter: No. 166A 166B and 166C - pgs. 236-238
+      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
+      - Feature: doubled pawns, doubles
+      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
+    - Chapter: No. 178 - pg. 253
+      - Chapter URL: https://lichess.org/study/cev86fwf/sooC47dq
+      - Feature: doubled
+      - All found aliases: doubled, majority, passed pawn
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 1. Queen's Gambit - pg. 9
@@ -1850,6 +1850,51 @@ Appears In:
       - Feature: doubled
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: Definitions
+      - Chapter URL: https://lichess.org/study/XftYTQBa/2VY8GEpT
+      - Feature: doubled
+      - All found aliases: chain, doubled, isolated
+
+  - Study: Point Count Chess: Chapter 7
+    - Study URL: https://lichess.org/study/C0qWgAUa
+    - Chapter: The Backward Pawn
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/Gry8Wf7u
+      - Feature: doubled
+      - All found aliases: backward pawn, compensation, doubled
+
+  - Study: Point Count Chess: Chapter 8
+    - Study URL: https://lichess.org/study/SrqwMH1W
+    - Chapter: The Doubled Pawn
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
+      - Feature: doubled pawns, doubling
+      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
+    - Chapter: The Doubled Queen Bishop Pawn in the Queen Pawn Opening
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/8gZqg66l
+      - Feature: doubled
+      - All found aliases: center, doubled, formation, isolated, plans
+    - Chapter: Endgame Weakness
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/Y4JlU9xj
+      - Feature: doubled, doubled pawns
+      - All found aliases: doubled, doubled pawns
+    - Chapter: The Ruy Lopez Question
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/bzOuUbPP
+      - Feature: doubled, doubled pawns
+      - All found aliases: compensation, doubled, doubled pawns, evaluation
+    - Chapter: The Pinned King Knight
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/QrW2WTws
+      - Feature: doubled, doubling
+      - All found aliases: doubled, doubling, pin, pinned
+    - Chapter: Doubling Away from the Center
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/XkLse7hx
+      - Feature: doubled, doubling
+      - All found aliases: center, doubled, doubling
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/a2Vnls2e
+      - Feature: doubled pawns
+      - All found aliases: compensation, doubled pawns
+
   - Study: Point Count Chess: Chapter 13
     - Study URL: https://lichess.org/study/UXuX2p5n
     - Chapter: The Doubled King Bishop Pawn
@@ -1890,13 +1935,6 @@ Appears In:
       - Feature: doubling
       - All found aliases: doubling, maneuver, pawn structure
 
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: Definitions
-      - Chapter URL: https://lichess.org/study/XftYTQBa/2VY8GEpT
-      - Feature: doubled
-      - All found aliases: chain, doubled, isolated
-
   - Study: Point Count Chess: Chapter 21
     - Study URL: https://lichess.org/study/0CNAmML0
     - Chapter: The Crippled Majority
@@ -1918,44 +1956,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/qqKG9eSP/VG2SooTF
       - Feature: doubled pawns
       - All found aliases: backward pawn, doubled pawns, isolani, isolated, transform, transforming an isolani, transforms
-
-  - Study: Point Count Chess: Chapter 7
-    - Study URL: https://lichess.org/study/C0qWgAUa
-    - Chapter: The Backward Pawn
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/Gry8Wf7u
-      - Feature: doubled
-      - All found aliases: backward pawn, compensation, doubled
-
-  - Study: Point Count Chess: Chapter 8
-    - Study URL: https://lichess.org/study/SrqwMH1W
-    - Chapter: The Doubled Pawn
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
-      - Feature: doubled pawns, doubling
-      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
-    - Chapter: The Doubled Queen Bishop Pawn in the Queen Pawn Opening
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/8gZqg66l
-      - Feature: doubled
-      - All found aliases: center, doubled, formation, isolated, plans
-    - Chapter: Endgame Weakness
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/Y4JlU9xj
-      - Feature: doubled, doubled pawns
-      - All found aliases: doubled, doubled pawns
-    - Chapter: The Ruy Lopez Question
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/bzOuUbPP
-      - Feature: doubled, doubled pawns
-      - All found aliases: compensation, doubled, doubled pawns, evaluation
-    - Chapter: The Pinned King Knight
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/QrW2WTws
-      - Feature: doubled, doubling
-      - All found aliases: doubled, doubling, pin, pinned
-    - Chapter: Doubling Away from the Center
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/XkLse7hx
-      - Feature: doubled, doubling
-      - All found aliases: center, doubled, doubling
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/a2Vnls2e
-      - Feature: doubled pawns
-      - All found aliases: compensation, doubled pawns
 
   - Study: Point Count Chess: Horowitz and Mott-Smith: through 46C
     - Study URL: https://lichess.org/study/s5flHGdH
@@ -2092,17 +2092,6 @@ Aliases: from hanging, hanging a, hanging mate, hanging material, hanging piece,
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 141A and 141B - pgs. 204-205
-      - Chapter URL: https://lichess.org/study/cev86fwf/Sgmjv3oP
-      - Tactical Motif: the hanging
-      - All found aliases: mobility, the hanging
-    - Chapter: No. 153 - pg. 218
-      - Chapter URL: https://lichess.org/study/cev86fwf/VEwKWoE9
-      - Tactical Motif: the hanging
-      - All found aliases: minority, the hanging
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 53A and 53B - pg. 83
@@ -2132,6 +2121,17 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/LT4Tglev
       - Tactical Motif: hanging the
       - All found aliases: hanging the, mobile, pawn majority, space
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 141A and 141B - pgs. 204-205
+      - Chapter URL: https://lichess.org/study/cev86fwf/Sgmjv3oP
+      - Tactical Motif: the hanging
+      - All found aliases: mobility, the hanging
+    - Chapter: No. 153 - pg. 218
+      - Chapter URL: https://lichess.org/study/cev86fwf/VEwKWoE9
+      - Tactical Motif: the hanging
+      - All found aliases: minority, the hanging
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -2168,13 +2168,6 @@ Appears In:
       - Found: hypermodern
       - All found aliases: center, center control, classical school, control the center, cramped, developed, hypermodern, isolani, principles, tempi, threatening
 
-  - Study: Point Count Chess: Chapter 10
-    - Study URL: https://lichess.org/study/CHwx9aB2
-    - Chapter: Inviting Pawn Advances
-      - Chapter URL: https://lichess.org/study/CHwx9aB2/Ci5KFffw
-      - Found: hypermodern
-      - All found aliases: center, hypermodern
-
   - Study: Point Count Chess: Chapter 2
     - Study URL: https://lichess.org/study/XftYTQBa
     - Chapter: Center Control by Pawns
@@ -2202,6 +2195,13 @@ Appears In:
       - All found aliases: center, chain, hypermodern
     - Chapter: Hypermodernism and Its Dangers
       - Chapter URL: https://lichess.org/study/0jiXeIpg/Zaz0vSh1
+      - Found: hypermodern
+      - All found aliases: center, hypermodern
+
+  - Study: Point Count Chess: Chapter 10
+    - Study URL: https://lichess.org/study/CHwx9aB2
+    - Chapter: Inviting Pawn Advances
+      - Chapter URL: https://lichess.org/study/CHwx9aB2/Ci5KFffw
       - Found: hypermodern
       - All found aliases: center, hypermodern
 
@@ -2286,33 +2286,6 @@ Appears In:
 Aliases: isolani, isolate, isolated, isolated pawn, isolated pawns, isolates
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 152D - pg. 216
-      - Chapter URL: https://lichess.org/study/cev86fwf/OQE9CQpk
-      - Feature: isolated pawns
-      - All found aliases: doubled, isolated pawns, minority, pawn structure
-    - Chapter: No. 152 - pg. 215
-      - Chapter URL: https://lichess.org/study/cev86fwf/pR7PCFHj
-      - Feature: isolated
-      - All found aliases: isolated, maneuvers, minority, outpost
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Feature: isolani
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 166A 166B and 166C - pgs. 236-238
-      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
-      - Feature: isolated pawn
-      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
-    - Chapter: No 179 - pg. 253
-      - Chapter URL: https://lichess.org/study/cev86fwf/qUEAWnC7
-      - Feature: isolated pawns
-      - All found aliases: isolated pawns, majority, material
-    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
-      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
-      - Feature: isolated
-      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -2404,6 +2377,33 @@ Appears In:
       - Feature: isolani
       - All found aliases: isolani, space, weak pawns
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 152D - pg. 216
+      - Chapter URL: https://lichess.org/study/cev86fwf/OQE9CQpk
+      - Feature: isolated pawns
+      - All found aliases: doubled, isolated pawns, minority, pawn structure
+    - Chapter: No. 152 - pg. 215
+      - Chapter URL: https://lichess.org/study/cev86fwf/pR7PCFHj
+      - Feature: isolated
+      - All found aliases: isolated, maneuvers, minority, outpost
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Feature: isolani
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 166A 166B and 166C - pgs. 236-238
+      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
+      - Feature: isolated pawn
+      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
+    - Chapter: No 179 - pg. 253
+      - Chapter URL: https://lichess.org/study/cev86fwf/qUEAWnC7
+      - Feature: isolated pawns
+      - All found aliases: isolated pawns, majority, material
+    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
+      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
+      - Feature: isolated
+      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 9. A. Isolated Pawn: B. Doubled Pawn: C. Hole - pg. 21
@@ -2453,31 +2453,6 @@ Appears In:
       - Feature: isolated pawn
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
-  - Study: Point Count Chess: Chapter 10
-    - Study URL: https://lichess.org/study/CHwx9aB2
-    - Chapter: Criteria
-      - Chapter URL: https://lichess.org/study/CHwx9aB2/JGQNkGKw
-      - Feature: isolated
-      - All found aliases: backward pawn, chains, isolated
-
-  - Study: Point Count Chess: Chapter 12
-    - Study URL: https://lichess.org/study/4o5wGkIo
-    - Chapter: Station in Front of an Isolani
-      - Chapter URL: https://lichess.org/study/4o5wGkIo/UkdedyTH
-      - Feature: isolani
-      - All found aliases: isolani, outpost, outpost station
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/4o5wGkIo/3mTomPmm
-      - Feature: isolated pawn
-      - All found aliases: isolated pawn, outpost station
-
-  - Study: Point Count Chess: Chapter 18
-    - Study URL: https://lichess.org/study/ejOGZXeC
-    - Chapter: The Minority Attack
-      - Chapter URL: https://lichess.org/study/ejOGZXeC/3dCLOgYx
-      - Feature: isolated pawn, isolated pawns
-      - All found aliases: backward pawn, developed, doubled, isolated pawn, isolated pawns, minority, pawn structure, pawn weakness
-
   - Study: Point Count Chess: Chapter 2
     - Study URL: https://lichess.org/study/XftYTQBa
     - Chapter: Definitions
@@ -2488,28 +2463,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/XftYTQBa/rOaXQhve
       - Feature: isolated pawns
       - All found aliases: center, isolated pawns, tempo
-
-  - Study: Point Count Chess: Chapter 23
-    - Study URL: https://lichess.org/study/qqKG9eSP
-    - Chapter: Acceptable Isolani
-      - Chapter URL: https://lichess.org/study/qqKG9eSP/0OPYnWVq
-      - Feature: isolani, isolated, isolated pawn
-      - All found aliases: isolani, isolated, isolated pawn
-    - Chapter: Acceptable Doubled Isolani
-      - Chapter URL: https://lichess.org/study/qqKG9eSP/IhmdM3yA
-      - Feature: isolated
-      - All found aliases: doubled, isolated
-    - Chapter: Transforming Adverse Weakness
-      - Chapter URL: https://lichess.org/study/qqKG9eSP/VG2SooTF
-      - Feature: isolani, isolated
-      - All found aliases: backward pawn, doubled pawns, isolani, isolated, transform, transforming an isolani, transforms
-
-  - Study: Point Count Chess: Chapter 24
-    - Study URL: https://lichess.org/study/v8RrenNg
-    - Chapter: Practical Value and Application of Point Count
-      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
-      - Feature: isolated pawn
-      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
 
   - Study: Point Count Chess: Chapter 3
     - Study URL: https://lichess.org/study/4gKvLpAU
@@ -2555,6 +2508,53 @@ Appears In:
       - Chapter URL: https://lichess.org/study/euJhXAtF/n8fcBZoM
       - Feature: isolani, isolated pawn
       - All found aliases: compensation, initiative, isolani, isolated pawn
+
+  - Study: Point Count Chess: Chapter 10
+    - Study URL: https://lichess.org/study/CHwx9aB2
+    - Chapter: Criteria
+      - Chapter URL: https://lichess.org/study/CHwx9aB2/JGQNkGKw
+      - Feature: isolated
+      - All found aliases: backward pawn, chains, isolated
+
+  - Study: Point Count Chess: Chapter 12
+    - Study URL: https://lichess.org/study/4o5wGkIo
+    - Chapter: Station in Front of an Isolani
+      - Chapter URL: https://lichess.org/study/4o5wGkIo/UkdedyTH
+      - Feature: isolani
+      - All found aliases: isolani, outpost, outpost station
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/4o5wGkIo/3mTomPmm
+      - Feature: isolated pawn
+      - All found aliases: isolated pawn, outpost station
+
+  - Study: Point Count Chess: Chapter 18
+    - Study URL: https://lichess.org/study/ejOGZXeC
+    - Chapter: The Minority Attack
+      - Chapter URL: https://lichess.org/study/ejOGZXeC/3dCLOgYx
+      - Feature: isolated pawn, isolated pawns
+      - All found aliases: backward pawn, developed, doubled, isolated pawn, isolated pawns, minority, pawn structure, pawn weakness
+
+  - Study: Point Count Chess: Chapter 23
+    - Study URL: https://lichess.org/study/qqKG9eSP
+    - Chapter: Acceptable Isolani
+      - Chapter URL: https://lichess.org/study/qqKG9eSP/0OPYnWVq
+      - Feature: isolani, isolated, isolated pawn
+      - All found aliases: isolani, isolated, isolated pawn
+    - Chapter: Acceptable Doubled Isolani
+      - Chapter URL: https://lichess.org/study/qqKG9eSP/IhmdM3yA
+      - Feature: isolated
+      - All found aliases: doubled, isolated
+    - Chapter: Transforming Adverse Weakness
+      - Chapter URL: https://lichess.org/study/qqKG9eSP/VG2SooTF
+      - Feature: isolani, isolated
+      - All found aliases: backward pawn, doubled pawns, isolani, isolated, transform, transforming an isolani, transforms
+
+  - Study: Point Count Chess: Chapter 24
+    - Study URL: https://lichess.org/study/v8RrenNg
+    - Chapter: Practical Value and Application of Point Count
+      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
+      - Feature: isolated pawn
+      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
 
   - Study: Point Count Chess: Horowitz and Mott-Smith: through 46C
     - Study URL: https://lichess.org/study/s5flHGdH
@@ -2606,19 +2606,19 @@ Aliases: and simplify, black simplify, can simplify, hence simplifying, just sim
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 181 - pg. 257
-      - Chapter URL: https://lichess.org/study/cev86fwf/Kr3YONvS
-      - Found: to simplify
-      - All found aliases: center, improving the, to simplify
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 62B - pg. 94
       - Chapter URL: https://lichess.org/study/1DTYYVAE/1daEc1WZ
       - Found: liquidate
       - All found aliases: doubled pawns, liquidate, plan, zugzwang
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 181 - pg. 257
+      - Chapter URL: https://lichess.org/study/cev86fwf/Kr3YONvS
+      - Found: to simplify
+      - All found aliases: center, improving the, to simplify
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -2656,6 +2656,13 @@ Aliases: maneuver, maneuvered, maneuvering, maneuvers
 
 Appears In:
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: Teichmann - Allies, 1902
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/Nam2pLqM
+      - Found: maneuver
+      - All found aliases: exchanges, maneuver, plan, threat
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
     - Chapter: No. 148 - pg. 211
@@ -2666,13 +2673,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/cev86fwf/pR7PCFHj
       - Found: maneuvers
       - All found aliases: isolated, maneuvers, minority, outpost
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: Teichmann - Allies, 1902
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/Nam2pLqM
-      - Found: maneuver
-      - All found aliases: exchanges, maneuver, plan, threat
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -2715,13 +2715,6 @@ Appears In:
 Aliases: material, material imbalance, minor piece imbalance
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No 179 - pg. 253
-      - Chapter URL: https://lichess.org/study/cev86fwf/qUEAWnC7
-      - Found: material
-      - All found aliases: isolated pawns, majority, material
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -2772,6 +2765,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/BM3RGgoO
       - Found: material
       - All found aliases: material, poisoned pawn, threats
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No 179 - pg. 253
+      - Chapter URL: https://lichess.org/study/cev86fwf/qUEAWnC7
+      - Found: material
+      - All found aliases: isolated pawns, majority, material
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -2910,29 +2910,6 @@ Aliases: knight outpost, knight outposts, outpost, outpost square, outpost stati
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 152 - pg. 215
-      - Chapter URL: https://lichess.org/study/cev86fwf/pR7PCFHj
-      - Feature: outpost
-      - All found aliases: isolated, maneuvers, minority, outpost
-    - Chapter: No. 154A B C D and 154E - pgs. 219-221
-      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
-      - Feature: knight outpost
-      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
-    - Chapter: No. 155 - pg. 223
-      - Chapter URL: https://lichess.org/study/cev86fwf/JPgz5IW3
-      - Feature: outpost station
-      - All found aliases: center, outpost station, pressure
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Feature: knight outpost
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 166A 166B and 166C - pgs. 236-238
-      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
-      - Feature: knight outpost, outpost
-      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 57 - pg. 87
@@ -3003,6 +2980,29 @@ Appears In:
       - Feature: outpost
       - All found aliases: exchanging, outpost, tempi, the exchanges
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 152 - pg. 215
+      - Chapter URL: https://lichess.org/study/cev86fwf/pR7PCFHj
+      - Feature: outpost
+      - All found aliases: isolated, maneuvers, minority, outpost
+    - Chapter: No. 154A B C D and 154E - pgs. 219-221
+      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
+      - Feature: knight outpost
+      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
+    - Chapter: No. 155 - pg. 223
+      - Chapter URL: https://lichess.org/study/cev86fwf/JPgz5IW3
+      - Feature: outpost station
+      - All found aliases: center, outpost station, pressure
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Feature: knight outpost
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 166A 166B and 166C - pgs. 236-238
+      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
+      - Feature: knight outpost, outpost
+      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 152. Minority Attack - pg. 5
@@ -3051,6 +3051,20 @@ Appears In:
       - Chapter URL: https://lichess.org/study/mxq4f4tR/p4UYnvg5
       - Feature: knight outpost
       - All found aliases: knight outpost, rules of thumb, trade
+
+  - Study: Point Count Chess: Chapter 4
+    - Study URL: https://lichess.org/study/Uj4gyNLH
+    - Chapter: Securing an Outpost Station
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/hMdPx5zP
+      - Feature: outpost, outpost station
+      - All found aliases: outpost, outpost station
+
+  - Study: Point Count Chess: Chapter 9
+    - Study URL: https://lichess.org/study/euJhXAtF
+    - Chapter: The Isolated Pawn
+      - Chapter URL: https://lichess.org/study/euJhXAtF/6onYI545
+      - Feature: outpost, outpost square
+      - All found aliases: isolani, isolated, isolated pawn, outpost, outpost square, passed, threats
 
   - Study: Point Count Chess: Chapter 12
     - Study URL: https://lichess.org/study/4o5wGkIo
@@ -3112,20 +3126,6 @@ Appears In:
       - Feature: outpost, outpost square
       - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
 
-  - Study: Point Count Chess: Chapter 4
-    - Study URL: https://lichess.org/study/Uj4gyNLH
-    - Chapter: Securing an Outpost Station
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/hMdPx5zP
-      - Feature: outpost, outpost station
-      - All found aliases: outpost, outpost station
-
-  - Study: Point Count Chess: Chapter 9
-    - Study URL: https://lichess.org/study/euJhXAtF
-    - Chapter: The Isolated Pawn
-      - Chapter URL: https://lichess.org/study/euJhXAtF/6onYI545
-      - Feature: outpost, outpost square
-      - All found aliases: isolani, isolated, isolated pawn, outpost, outpost square, passed, threats
-
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
     - Chapter: The Studies for the PCC Chapters
@@ -3185,6 +3185,44 @@ Appears In:
 Aliases: passed, passed pawn, passed pawns, passer, passers, pawn passed
 
 Appears In:
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: No. 50A and 50B - pg. 78
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/SW33YxnN
+      - Feature: passed pawn
+      - All found aliases: counter-attack, mobile, passed pawn
+    - Chapter: No. 55A and 55B - pgs. 85-86
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/9OYpDLJq
+      - Feature: passed pawn
+      - All found aliases: backward pawn, passed pawn, pin, pins, remove the defender, threat, threatening
+    - Chapter: No. 61 - pg. 93
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/ND9l6TKq
+      - Feature: passed pawn
+      - All found aliases: doubled, passed pawn, rot
+    - Chapter: No. 66 - pg. 98
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/44eJq1gJ
+      - Feature: passed pawn
+      - All found aliases: closed, doubled, fork, overworked, passed pawn, plans, retreat, threatening, zugzwang
+    - Chapter: Zukertort, Johannes Hermann - Taubenhaus, Jean
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/WvtaxLig
+      - Feature: passer
+      - All found aliases: blockades, blockading, chain, discovered attack, doubled pawns, exchange of, exchange on, formation, good bishop, isolated, passer, queen trapped, sacrificing the exchange, tempi, tempo, the exchanges, the hanging, threatening
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
+    - Study URL: https://lichess.org/study/57Oq4l6Z
+    - Chapter: N0. 99 -pg. 145
+      - Chapter URL: https://lichess.org/study/57Oq4l6Z/0WQZQ3S1
+      - Feature: passed pawn
+      - All found aliases: material, outpost, outpost station, passed pawn, threatening
+    - Chapter: No. 102A and 102B - pgs. 148-149
+      - Chapter URL: https://lichess.org/study/57Oq4l6Z/A18AQtFc
+      - Feature: passed pawn
+      - All found aliases: outpost, outpost station, outposts, passed pawn, sacrifice
+    - Chapter: No. 117 - pg. 170
+      - Chapter URL: https://lichess.org/study/57Oq4l6Z/9PpI3SEg
+      - Feature: passed pawn
+      - All found aliases: center, passed pawn, sacrifice
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
@@ -3253,44 +3291,6 @@ Appears In:
       - Feature: passed pawn
       - All found aliases: blockaded, majority, passed pawn
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: No. 50A and 50B - pg. 78
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/SW33YxnN
-      - Feature: passed pawn
-      - All found aliases: counter-attack, mobile, passed pawn
-    - Chapter: No. 55A and 55B - pgs. 85-86
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/9OYpDLJq
-      - Feature: passed pawn
-      - All found aliases: backward pawn, passed pawn, pin, pins, remove the defender, threat, threatening
-    - Chapter: No. 61 - pg. 93
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/ND9l6TKq
-      - Feature: passed pawn
-      - All found aliases: doubled, passed pawn, rot
-    - Chapter: No. 66 - pg. 98
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/44eJq1gJ
-      - Feature: passed pawn
-      - All found aliases: closed, doubled, fork, overworked, passed pawn, plans, retreat, threatening, zugzwang
-    - Chapter: Zukertort, Johannes Hermann - Taubenhaus, Jean
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/WvtaxLig
-      - Feature: passer
-      - All found aliases: blockades, blockading, chain, discovered attack, doubled pawns, exchange of, exchange on, formation, good bishop, isolated, passer, queen trapped, sacrificing the exchange, tempi, tempo, the exchanges, the hanging, threatening
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
-    - Study URL: https://lichess.org/study/57Oq4l6Z
-    - Chapter: N0. 99 -pg. 145
-      - Chapter URL: https://lichess.org/study/57Oq4l6Z/0WQZQ3S1
-      - Feature: passed pawn
-      - All found aliases: material, outpost, outpost station, passed pawn, threatening
-    - Chapter: No. 102A and 102B - pgs. 148-149
-      - Chapter URL: https://lichess.org/study/57Oq4l6Z/A18AQtFc
-      - Feature: passed pawn
-      - All found aliases: outpost, outpost station, outposts, passed pawn, sacrifice
-    - Chapter: No. 117 - pg. 170
-      - Chapter URL: https://lichess.org/study/57Oq4l6Z/9PpI3SEg
-      - Feature: passed pawn
-      - All found aliases: center, passed pawn, sacrifice
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 167. Rook on the Seventh - pg. 5
@@ -3324,6 +3324,27 @@ Appears In:
       - Chapter URL: https://lichess.org/study/mxq4f4tR/yJaOwSmJ
       - Feature: passed pawn
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+
+  - Study: Point Count Chess: Chapter 6
+    - Study URL: https://lichess.org/study/BS6SGTU3
+    - Chapter: The Potential Passed Pawn
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/ApwGpcjK
+      - Feature: passed pawn
+      - All found aliases: mobile, passed pawn
+
+  - Study: Point Count Chess: Chapter 8
+    - Study URL: https://lichess.org/study/SrqwMH1W
+    - Chapter: The Doubled Pawn
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
+      - Feature: passed pawn
+      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
+
+  - Study: Point Count Chess: Chapter 9
+    - Study URL: https://lichess.org/study/euJhXAtF
+    - Chapter: The Isolated Pawn
+      - Chapter URL: https://lichess.org/study/euJhXAtF/6onYI545
+      - Feature: passed
+      - All found aliases: isolani, isolated, isolated pawn, outpost, outpost square, passed, threats
 
   - Study: Point Count Chess: Chapter 17
     - Study URL: https://lichess.org/study/9XMcr1Nd
@@ -3365,27 +3386,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/0CNAmML0/QNSU4qgs
       - Feature: passed pawn
       - All found aliases: majority, passed pawn
-
-  - Study: Point Count Chess: Chapter 6
-    - Study URL: https://lichess.org/study/BS6SGTU3
-    - Chapter: The Potential Passed Pawn
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/ApwGpcjK
-      - Feature: passed pawn
-      - All found aliases: mobile, passed pawn
-
-  - Study: Point Count Chess: Chapter 8
-    - Study URL: https://lichess.org/study/SrqwMH1W
-    - Chapter: The Doubled Pawn
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
-      - Feature: passed pawn
-      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
-
-  - Study: Point Count Chess: Chapter 9
-    - Study URL: https://lichess.org/study/euJhXAtF
-    - Chapter: The Isolated Pawn
-      - Chapter URL: https://lichess.org/study/euJhXAtF/6onYI545
-      - Feature: passed
-      - All found aliases: isolani, isolated, isolated pawn, outpost, outpost square, passed, threats
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -3513,20 +3513,6 @@ Appears In:
       - Feature: chain
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
-  - Study: Point Count Chess: Chapter 10
-    - Study URL: https://lichess.org/study/CHwx9aB2
-    - Chapter: Criteria
-      - Chapter URL: https://lichess.org/study/CHwx9aB2/JGQNkGKw
-      - Feature: chains
-      - All found aliases: backward pawn, chains, isolated
-
-  - Study: Point Count Chess: Chapter 12
-    - Study URL: https://lichess.org/study/4o5wGkIo
-    - Chapter: The Station at K5
-      - Chapter URL: https://lichess.org/study/4o5wGkIo/iqQqTmym
-      - Feature: chain
-      - All found aliases: center, chain, outpost, outpost station
-
   - Study: Point Count Chess: Chapter 2
     - Study URL: https://lichess.org/study/XftYTQBa
     - Chapter: Definitions
@@ -3607,6 +3593,20 @@ Appears In:
       - Feature: chain
       - All found aliases: center, chain, hypermodern
 
+  - Study: Point Count Chess: Chapter 10
+    - Study URL: https://lichess.org/study/CHwx9aB2
+    - Chapter: Criteria
+      - Chapter URL: https://lichess.org/study/CHwx9aB2/JGQNkGKw
+      - Feature: chains
+      - All found aliases: backward pawn, chains, isolated
+
+  - Study: Point Count Chess: Chapter 12
+    - Study URL: https://lichess.org/study/4o5wGkIo
+    - Chapter: The Station at K5
+      - Chapter URL: https://lichess.org/study/4o5wGkIo/iqQqTmym
+      - Feature: chain
+      - All found aliases: center, chain, outpost, outpost station
+
   - Study: Point Count Chess: Horowitz and Mott-Smith: through 46C
     - Study URL: https://lichess.org/study/s5flHGdH
     - Chapter: No. 6. A. Chain: B. Phalanx - pg. 19
@@ -3649,6 +3649,20 @@ Appears In:
 Aliases: majority, pawn majority, qualitative majority, qualitative pawn majority
 
 Appears In:
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: No. 52 - pg. 82
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/c6gLF2f5
+      - Feature: majority
+      - All found aliases: majority, zugzwang
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
+    - Study URL: https://lichess.org/study/57Oq4l6Z
+    - Chapter: No. 137A and 137B - pgs. 194-196
+      - Chapter URL: https://lichess.org/study/57Oq4l6Z/LT4Tglev
+      - Feature: pawn majority
+      - All found aliases: hanging the, mobile, pawn majority, space
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
@@ -3713,20 +3727,6 @@ Appears In:
       - Feature: majority
       - All found aliases: center, majority, threat, threatening, zugzwang
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: No. 52 - pg. 82
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/c6gLF2f5
-      - Feature: majority
-      - All found aliases: majority, zugzwang
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
-    - Study URL: https://lichess.org/study/57Oq4l6Z
-    - Chapter: No. 137A and 137B - pgs. 194-196
-      - Chapter URL: https://lichess.org/study/57Oq4l6Z/LT4Tglev
-      - Feature: pawn majority
-      - All found aliases: hanging the, mobile, pawn majority, space
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 1. Queen's Gambit - pg. 9
@@ -3745,6 +3745,27 @@ Appears In:
       - Feature: majority, pawn majority, qualitative pawn majority
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: The Center
+      - Chapter URL: https://lichess.org/study/XftYTQBa/i9Zigpb0
+      - Feature: majority
+      - All found aliases: center, center control, classical school, dominates, imbalances, majority, mobility
+
+  - Study: Point Count Chess: Chapter 7
+    - Study URL: https://lichess.org/study/C0qWgAUa
+    - Chapter: The Crippled Majority
+      - Chapter URL: https://lichess.org/study/C0qWgAUa/uHixArsB
+      - Feature: majority
+      - All found aliases: backward pawn, majority
+
+  - Study: Point Count Chess: Chapter 8
+    - Study URL: https://lichess.org/study/SrqwMH1W
+    - Chapter: The Doubled Pawn
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
+      - Feature: pawn majority
+      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
+
   - Study: Point Count Chess: Chapter 15
     - Study URL: https://lichess.org/study/ebLJQgPE
     - Chapter: Multiple Moves by the Same Piece
@@ -3758,13 +3779,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/9XMcr1Nd/WWzRZiWi
       - Feature: majority
       - All found aliases: doubled, majority, passed pawn
-
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: The Center
-      - Chapter URL: https://lichess.org/study/XftYTQBa/i9Zigpb0
-      - Feature: majority
-      - All found aliases: center, center control, classical school, dominates, imbalances, majority, mobility
 
   - Study: Point Count Chess: Chapter 21
     - Study URL: https://lichess.org/study/0CNAmML0
@@ -3795,20 +3809,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/1mr4VfGO/yqsSVXRI
       - Feature: pawn majority
       - All found aliases: minority, pawn majority
-
-  - Study: Point Count Chess: Chapter 7
-    - Study URL: https://lichess.org/study/C0qWgAUa
-    - Chapter: The Crippled Majority
-      - Chapter URL: https://lichess.org/study/C0qWgAUa/uHixArsB
-      - Feature: majority
-      - All found aliases: backward pawn, majority
-
-  - Study: Point Count Chess: Chapter 8
-    - Study URL: https://lichess.org/study/SrqwMH1W
-    - Chapter: The Doubled Pawn
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/yxa7gw9C
-      - Feature: pawn majority
-      - All found aliases: central control, doubled pawns, doubling, passed pawn, pawn majority
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -3844,6 +3844,24 @@ Aliases: minority, pawn minority
 
 Appears In:
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: Alekhine, Alexander - Lasker, Emanuel
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/4XtIU8q9
+      - Feature: minority
+      - All found aliases: center control, doubling, formation, minority, outpost, pawn structure, tempi, tempo, threatening
+    - Chapter: No 94A and 94B - pgs. 134-135
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/6EtFpauO
+      - Feature: minority
+      - All found aliases: exchange of, minority, pawn chain
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
+    - Study URL: https://lichess.org/study/57Oq4l6Z
+    - Chapter: No. 107 - pg. 158
+      - Chapter URL: https://lichess.org/study/57Oq4l6Z/gztDRhsH
+      - Feature: minority
+      - All found aliases: combination, minority, threatening
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
     - Chapter: No. 152A - pg. 216
@@ -3870,24 +3888,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/cev86fwf/dwwuRbSw
       - Feature: minority
       - All found aliases: formation, majority, minority
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: Alekhine, Alexander - Lasker, Emanuel
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/4XtIU8q9
-      - Feature: minority
-      - All found aliases: center control, doubling, formation, minority, outpost, pawn structure, tempi, tempo, threatening
-    - Chapter: No 94A and 94B - pgs. 134-135
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/6EtFpauO
-      - Feature: minority
-      - All found aliases: exchange of, minority, pawn chain
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
-    - Study URL: https://lichess.org/study/57Oq4l6Z
-    - Chapter: No. 107 - pg. 158
-      - Chapter URL: https://lichess.org/study/57Oq4l6Z/gztDRhsH
-      - Feature: minority
-      - All found aliases: combination, minority, threatening
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -3924,19 +3924,19 @@ Aliases: connected passed, pawn roller
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
-      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
-      - Feature: connected passed
-      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
     - Study URL: https://lichess.org/study/57Oq4l6Z
     - Chapter: Najdorf, Miguel - Ilivitzki, Georgi A.
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/miSPE8iP
       - Feature: connected passed
       - All found aliases: connected passed
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
+      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
+      - Feature: connected passed
+      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
 
 
 ## Concept: Pawn Storm
@@ -3963,13 +3963,6 @@ Appears In:
       - Found: pawn storm
       - All found aliases: mobile, outpost, pawn storm, plan
 
-  - Study: Point Count Chess: Chapter 13
-    - Study URL: https://lichess.org/study/UXuX2p5n
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/UXuX2p5n/9ZI4guvg
-      - Found: pawn storm
-      - All found aliases: pawn storm, pawn structure, sacrifice, threat, threats
-
   - Study: Point Count Chess: Chapter 3
     - Study URL: https://lichess.org/study/4gKvLpAU
     - Chapter: The Chain in the King's Gambit Declined
@@ -3995,12 +3988,38 @@ Appears In:
       - Found: pawn storm
       - All found aliases: center, counterattack, pawn storm, plan
 
+  - Study: Point Count Chess: Chapter 13
+    - Study URL: https://lichess.org/study/UXuX2p5n
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/UXuX2p5n/9ZI4guvg
+      - Found: pawn storm
+      - All found aliases: pawn storm, pawn structure, sacrifice, threat, threats
+
 
 ## Concept: Pawn Structure
 
 Aliases: formation, formations, pawn formation, pawn formations, pawn structure, pawn structures, structure, structures
 
 Appears In:
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
+    - Study URL: https://lichess.org/study/1DTYYVAE
+    - Chapter: No. 49A and 49B - pgs. 76-77
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/HHoUe6Jb
+      - Found: formation, formations
+      - All found aliases: calculate, counter-play, formation, formations, initiative, mobile, mobility, principles, threats
+    - Chapter: No. 63 - pg. 94
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/E9KRad2v
+      - Found: formation
+      - All found aliases: center, doubled, formation, isolated, plans
+    - Chapter: Alekhine, Alexander - Lasker, Emanuel
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/4XtIU8q9
+      - Found: formation, pawn structure
+      - All found aliases: center control, doubling, formation, minority, outpost, pawn structure, tempi, tempo, threatening
+    - Chapter: Zukertort, Johannes Hermann - Taubenhaus, Jean
+      - Chapter URL: https://lichess.org/study/1DTYYVAE/WvtaxLig
+      - Found: formation
+      - All found aliases: blockades, blockading, chain, discovered attack, doubled pawns, exchange of, exchange on, formation, good bishop, isolated, passer, queen trapped, sacrificing the exchange, tempi, tempo, the exchanges, the hanging, threatening
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
     - Study URL: https://lichess.org/study/cev86fwf
@@ -4028,25 +4047,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/cev86fwf/dwwuRbSw
       - Found: formation
       - All found aliases: formation, majority, minority
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
-    - Study URL: https://lichess.org/study/1DTYYVAE
-    - Chapter: No. 49A and 49B - pgs. 76-77
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/HHoUe6Jb
-      - Found: formation, formations
-      - All found aliases: calculate, counter-play, formation, formations, initiative, mobile, mobility, principles, threats
-    - Chapter: No. 63 - pg. 94
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/E9KRad2v
-      - Found: formation
-      - All found aliases: center, doubled, formation, isolated, plans
-    - Chapter: Alekhine, Alexander - Lasker, Emanuel
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/4XtIU8q9
-      - Found: formation, pawn structure
-      - All found aliases: center control, doubling, formation, minority, outpost, pawn structure, tempi, tempo, threatening
-    - Chapter: Zukertort, Johannes Hermann - Taubenhaus, Jean
-      - Chapter URL: https://lichess.org/study/1DTYYVAE/WvtaxLig
-      - Found: formation
-      - All found aliases: blockades, blockading, chain, discovered attack, doubled pawns, exchange of, exchange on, formation, good bishop, isolated, passer, queen trapped, sacrificing the exchange, tempi, tempo, the exchanges, the hanging, threatening
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -4082,6 +4082,50 @@ Appears In:
       - Found: formation
       - All found aliases: chain, formation, imbalances, isolani, outpost station, sacrificing the exchange, tempi, tempo, the hanging, threatening, threats
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: Pawn Formations
+      - Chapter URL: https://lichess.org/study/XftYTQBa/Jmcq4q2t
+      - Found: pawn formation, pawn structure, pawn structures
+      - All found aliases: pawn formation, pawn structure, pawn structures
+    - Chapter: Center Control by Pawns
+      - Chapter URL: https://lichess.org/study/XftYTQBa/H435ISTq
+      - Found: formation
+      - All found aliases: center, center control, chain, classical school, formation, hypermodern, opening lines
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/XftYTQBa/5KdcKzkk
+      - Found: pawn formations
+      - All found aliases: center, pawn formations
+
+  - Study: Point Count Chess: Chapter 3
+    - Study URL: https://lichess.org/study/4gKvLpAU
+    - Chapter: Advanced Chains and Salients
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/AJ3OHwji
+      - Found: pawn formations
+      - All found aliases: pawn formations
+    - Chapter: The Chain on Q5
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/gWmIjtbD
+      - Found: pawn formation
+      - All found aliases: chain, pawn formation
+    - Chapter: Salient v. Reverse Salient
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/IozIRudM
+      - Found: formation
+      - All found aliases: chain, formation, space
+
+  - Study: Point Count Chess: Chapter 4
+    - Study URL: https://lichess.org/study/Uj4gyNLH
+    - Chapter: The Advanced Pawn
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/lYfg3Nkz
+      - Found: formation
+      - All found aliases: calculations, center, center control, evaluate, formation
+
+  - Study: Point Count Chess: Chapter 8
+    - Study URL: https://lichess.org/study/SrqwMH1W
+    - Chapter: The Doubled Queen Bishop Pawn in the Queen Pawn Opening
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/8gZqg66l
+      - Found: formation
+      - All found aliases: center, doubled, formation, isolated, plans
+
   - Study: Point Count Chess: Chapter 13
     - Study URL: https://lichess.org/study/UXuX2p5n
     - Chapter: Summary
@@ -4114,21 +4158,6 @@ Appears In:
       - Found: pawn structure
       - All found aliases: doubling, maneuver, pawn structure
 
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: Pawn Formations
-      - Chapter URL: https://lichess.org/study/XftYTQBa/Jmcq4q2t
-      - Found: pawn formation, pawn structure, pawn structures
-      - All found aliases: pawn formation, pawn structure, pawn structures
-    - Chapter: Center Control by Pawns
-      - Chapter URL: https://lichess.org/study/XftYTQBa/H435ISTq
-      - Found: formation
-      - All found aliases: center, center control, chain, classical school, formation, hypermodern, opening lines
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/XftYTQBa/5KdcKzkk
-      - Found: pawn formations
-      - All found aliases: center, pawn formations
-
   - Study: Point Count Chess: Chapter 22
     - Study URL: https://lichess.org/study/1mr4VfGO
     - Chapter: Mobility of the King
@@ -4142,35 +4171,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/qH3VBiSr/1fJxTJzt
       - Found: pawn structure
       - All found aliases: pawn structure
-
-  - Study: Point Count Chess: Chapter 3
-    - Study URL: https://lichess.org/study/4gKvLpAU
-    - Chapter: Advanced Chains and Salients
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/AJ3OHwji
-      - Found: pawn formations
-      - All found aliases: pawn formations
-    - Chapter: The Chain on Q5
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/gWmIjtbD
-      - Found: pawn formation
-      - All found aliases: chain, pawn formation
-    - Chapter: Salient v. Reverse Salient
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/IozIRudM
-      - Found: formation
-      - All found aliases: chain, formation, space
-
-  - Study: Point Count Chess: Chapter 4
-    - Study URL: https://lichess.org/study/Uj4gyNLH
-    - Chapter: The Advanced Pawn
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/lYfg3Nkz
-      - Found: formation
-      - All found aliases: calculations, center, center control, evaluate, formation
-
-  - Study: Point Count Chess: Chapter 8
-    - Study URL: https://lichess.org/study/SrqwMH1W
-    - Chapter: The Doubled Queen Bishop Pawn in the Queen Pawn Opening
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/8gZqg66l
-      - Found: formation
-      - All found aliases: center, doubled, formation, isolated, plans
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -4237,19 +4237,19 @@ Aliases: pawn weakness, pawn weaknesses, weak pawn, weak pawns
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 180 - pg. 256
-      - Chapter URL: https://lichess.org/study/cev86fwf/1IcYDxx1
-      - Feature: pawn weakness
-      - All found aliases: pawn weakness, threatening
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
     - Study URL: https://lichess.org/study/57Oq4l6Z
     - Chapter: No. 138A 138B and 138C - pgs. 197-198
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/kqGw5mWr
       - Feature: weak pawns
       - All found aliases: isolani, space, weak pawns
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 180 - pg. 256
+      - Chapter URL: https://lichess.org/study/cev86fwf/1IcYDxx1
+      - Feature: pawn weakness
+      - All found aliases: pawn weakness, threatening
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -4308,21 +4308,6 @@ Aliases: active piece, active pieces, inactive piece, inactive pieces, mobile, m
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 140 - pg. 202
-      - Chapter URL: https://lichess.org/study/cev86fwf/tmlERL9f
-      - Found: mobility
-      - All found aliases: exchanged, mobility, passed pawn
-    - Chapter: No. 141A and 141B - pgs. 204-205
-      - Chapter URL: https://lichess.org/study/cev86fwf/Sgmjv3oP
-      - Found: mobility
-      - All found aliases: mobility, the hanging
-    - Chapter: No. 174A and 174B - pgs. 248-249
-      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
-      - Found: mobility
-      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 47A 47B and 47C - pgs. 73-74
@@ -4364,6 +4349,21 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/LT4Tglev
       - Found: mobile
       - All found aliases: hanging the, mobile, pawn majority, space
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 140 - pg. 202
+      - Chapter URL: https://lichess.org/study/cev86fwf/tmlERL9f
+      - Found: mobility
+      - All found aliases: exchanged, mobility, passed pawn
+    - Chapter: No. 141A and 141B - pgs. 204-205
+      - Chapter URL: https://lichess.org/study/cev86fwf/Sgmjv3oP
+      - Found: mobility
+      - All found aliases: mobility, the hanging
+    - Chapter: No. 174A and 174B - pgs. 248-249
+      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
+      - Found: mobility
+      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -4414,6 +4414,48 @@ Appears In:
       - Found: mobile
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: Criteria of Pawn Moves
+      - Chapter URL: https://lichess.org/study/XftYTQBa/XD6yzWkm
+      - Found: mobility
+      - All found aliases: closed, mobility, space
+    - Chapter: The Center
+      - Chapter URL: https://lichess.org/study/XftYTQBa/i9Zigpb0
+      - Found: mobility
+      - All found aliases: center, center control, classical school, dominates, imbalances, majority, mobility
+    - Chapter: Pawn on Fourth v. Pawn on Third
+      - Chapter URL: https://lichess.org/study/XftYTQBa/j6RCJToh
+      - Found: restricted
+      - All found aliases: liquidate, restricted
+
+  - Study: Point Count Chess: Chapter 6
+    - Study URL: https://lichess.org/study/BS6SGTU3
+    - Chapter: The Mobile Pawn Wing
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/bqxZZAXz
+      - Found: mobile
+      - All found aliases: mobile
+    - Chapter: A Typical Morphy Attack
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/CtJsVUkW
+      - Found: mobile
+      - All found aliases: mobile
+    - Chapter: The Cramped Position
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/e6iNw5Zw
+      - Found: mobile, mobility
+      - All found aliases: cramped, mobile, mobility, pawn storm
+    - Chapter: Expansion on \"General Principles\
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/AVaKSiuZ
+      - Found: mobile
+      - All found aliases: mobile, principles, rot, space
+    - Chapter: The Potential Passed Pawn
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/ApwGpcjK
+      - Found: mobile
+      - All found aliases: mobile, passed pawn
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/rLBYT6z7
+      - Found: mobile
+      - All found aliases: center, cramp, cramped, mobile, space
+
   - Study: Point Count Chess: Chapter 13
     - Study URL: https://lichess.org/study/UXuX2p5n
     - Chapter: P-KR3: Pro and Con
@@ -4446,54 +4488,12 @@ Appears In:
       - Found: mobility
       - All found aliases: bad bishop, center, cramped, mobility, outpost
 
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: Criteria of Pawn Moves
-      - Chapter URL: https://lichess.org/study/XftYTQBa/XD6yzWkm
-      - Found: mobility
-      - All found aliases: closed, mobility, space
-    - Chapter: The Center
-      - Chapter URL: https://lichess.org/study/XftYTQBa/i9Zigpb0
-      - Found: mobility
-      - All found aliases: center, center control, classical school, dominates, imbalances, majority, mobility
-    - Chapter: Pawn on Fourth v. Pawn on Third
-      - Chapter URL: https://lichess.org/study/XftYTQBa/j6RCJToh
-      - Found: restricted
-      - All found aliases: liquidate, restricted
-
   - Study: Point Count Chess: Chapter 22
     - Study URL: https://lichess.org/study/1mr4VfGO
     - Chapter: Mobility of the King
       - Chapter URL: https://lichess.org/study/1mr4VfGO/RzaMuUlN
       - Found: mobility
       - All found aliases: critical squares, mobility, opposition, pawn formations
-
-  - Study: Point Count Chess: Chapter 6
-    - Study URL: https://lichess.org/study/BS6SGTU3
-    - Chapter: The Mobile Pawn Wing
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/bqxZZAXz
-      - Found: mobile
-      - All found aliases: mobile
-    - Chapter: A Typical Morphy Attack
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/CtJsVUkW
-      - Found: mobile
-      - All found aliases: mobile
-    - Chapter: The Cramped Position
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/e6iNw5Zw
-      - Found: mobile, mobility
-      - All found aliases: cramped, mobile, mobility, pawn storm
-    - Chapter: Expansion on \"General Principles\
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/AVaKSiuZ
-      - Found: mobile
-      - All found aliases: mobile, principles, rot, space
-    - Chapter: The Potential Passed Pawn
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/ApwGpcjK
-      - Found: mobile
-      - All found aliases: mobile, passed pawn
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/rLBYT6z7
-      - Found: mobile
-      - All found aliases: center, cramp, cramped, mobile, space
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -4520,45 +4520,6 @@ Appears In:
 Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, reasonable exchange, the exchanges, trade, traded, trades, trading
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 140 - pg. 202
-      - Chapter URL: https://lichess.org/study/cev86fwf/tmlERL9f
-      - Found: exchanged
-      - All found aliases: exchanged, mobility, passed pawn
-    - Chapter: No. 142 - pg. 205
-      - Chapter URL: https://lichess.org/study/cev86fwf/Qt7bJDhZ
-      - Found: exchange of, trade
-      - All found aliases: exchange of, trade
-    - Chapter: No. 144 - pg. 207
-      - Chapter URL: https://lichess.org/study/cev86fwf/ydpfwEyF
-      - Found: trading
-      - All found aliases: center, trading, two bishops
-    - Chapter: No. 146A 146B and 146C - pgs. 208-209
-      - Chapter URL: https://lichess.org/study/cev86fwf/CsM07Qgp
-      - Found: exchange of
-      - All found aliases: exchange of, majority, passed pawn, undouble
-    - Chapter: No. 147 - pg. 210
-      - Chapter URL: https://lichess.org/study/cev86fwf/EA4GlE8r
-      - Found: exchanges
-      - All found aliases: center, doubled, exchanges, undouble
-    - Chapter: No. 150 - pg. 213
-      - Chapter URL: https://lichess.org/study/cev86fwf/dRs2GMJN
-      - Found: exchanging
-      - All found aliases: exchanging, pressure, sacrifice
-    - Chapter: No. 162 - pg. 233
-      - Chapter URL: https://lichess.org/study/cev86fwf/pgj9owWi
-      - Found: exchange of
-      - All found aliases: doubling, exchange of
-    - Chapter: No. 174A and 174B - pgs. 248-249
-      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
-      - Found: trade
-      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
-    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
-      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
-      - Found: trade
-      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -4626,6 +4587,45 @@ Appears In:
       - Found: exchanges
       - All found aliases: cramped, exchanges, space
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 140 - pg. 202
+      - Chapter URL: https://lichess.org/study/cev86fwf/tmlERL9f
+      - Found: exchanged
+      - All found aliases: exchanged, mobility, passed pawn
+    - Chapter: No. 142 - pg. 205
+      - Chapter URL: https://lichess.org/study/cev86fwf/Qt7bJDhZ
+      - Found: exchange of, trade
+      - All found aliases: exchange of, trade
+    - Chapter: No. 144 - pg. 207
+      - Chapter URL: https://lichess.org/study/cev86fwf/ydpfwEyF
+      - Found: trading
+      - All found aliases: center, trading, two bishops
+    - Chapter: No. 146A 146B and 146C - pgs. 208-209
+      - Chapter URL: https://lichess.org/study/cev86fwf/CsM07Qgp
+      - Found: exchange of
+      - All found aliases: exchange of, majority, passed pawn, undouble
+    - Chapter: No. 147 - pg. 210
+      - Chapter URL: https://lichess.org/study/cev86fwf/EA4GlE8r
+      - Found: exchanges
+      - All found aliases: center, doubled, exchanges, undouble
+    - Chapter: No. 150 - pg. 213
+      - Chapter URL: https://lichess.org/study/cev86fwf/dRs2GMJN
+      - Found: exchanging
+      - All found aliases: exchanging, pressure, sacrifice
+    - Chapter: No. 162 - pg. 233
+      - Chapter URL: https://lichess.org/study/cev86fwf/pgj9owWi
+      - Found: exchange of
+      - All found aliases: doubling, exchange of
+    - Chapter: No. 174A and 174B - pgs. 248-249
+      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
+      - Found: trade
+      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
+    - Chapter: Kostic, Borislav - Gruenfeld, Ernst, 1923
+      - Chapter URL: https://lichess.org/study/cev86fwf/aTVDf83R
+      - Found: trade
+      - All found aliases: center, classical school, connected passed, counter-play, isolated, majority, passed pawn, trade
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 5B  - pg. 16
@@ -4667,6 +4667,20 @@ Appears In:
       - Chapter URL: https://lichess.org/study/mxq4f4tR/p4UYnvg5
       - Found: trade
       - All found aliases: knight outpost, rules of thumb, trade
+
+  - Study: Point Count Chess: Chapter 3
+    - Study URL: https://lichess.org/study/4gKvLpAU
+    - Chapter: The French Defense Chains
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/wvj3gipp
+      - Found: exchange of
+      - All found aliases: bad bishop, chain, exchange of
+
+  - Study: Point Count Chess: Chapter 8
+    - Study URL: https://lichess.org/study/SrqwMH1W
+    - Chapter: File-Opening
+      - Chapter URL: https://lichess.org/study/SrqwMH1W/LGhXtIDh
+      - Found: exchanged
+      - All found aliases: exchanged
 
   - Study: Point Count Chess: Chapter 11
     - Study URL: https://lichess.org/study/d95eTSPt
@@ -4737,20 +4751,6 @@ Appears In:
       - Found: exchanges
       - All found aliases: exchanges, material, plan, seize the initiative
 
-  - Study: Point Count Chess: Chapter 3
-    - Study URL: https://lichess.org/study/4gKvLpAU
-    - Chapter: The French Defense Chains
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/wvj3gipp
-      - Found: exchange of
-      - All found aliases: bad bishop, chain, exchange of
-
-  - Study: Point Count Chess: Chapter 8
-    - Study URL: https://lichess.org/study/SrqwMH1W
-    - Chapter: File-Opening
-      - Chapter URL: https://lichess.org/study/SrqwMH1W/LGhXtIDh
-      - Found: exchanged
-      - All found aliases: exchanged
-
 
 ## Concept: Piece Trapped
 
@@ -4771,25 +4771,6 @@ Appears In:
 Aliases: cross pin, pin, pinned, pinning, pins
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 151 - pg. 215
-      - Chapter URL: https://lichess.org/study/cev86fwf/ta0qb9je
-      - Tactical Motif: pin, pinning
-      - All found aliases: pin, pinning
-    - Chapter: No. 154A B C D and 154E - pgs. 219-221
-      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
-      - Tactical Motif: pin
-      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
-    - Chapter: No. 157 - pg. 224
-      - Chapter URL: https://lichess.org/study/cev86fwf/ba2DK8Zw
-      - Tactical Motif: pin
-      - All found aliases: pin
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Tactical Motif: pinned
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -4829,6 +4810,25 @@ Appears In:
       - Tactical Motif: pin
       - All found aliases: counter-play, pin
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 151 - pg. 215
+      - Chapter URL: https://lichess.org/study/cev86fwf/ta0qb9je
+      - Tactical Motif: pin, pinning
+      - All found aliases: pin, pinning
+    - Chapter: No. 154A B C D and 154E - pgs. 219-221
+      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
+      - Tactical Motif: pin
+      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
+    - Chapter: No. 157 - pg. 224
+      - Chapter URL: https://lichess.org/study/cev86fwf/ba2DK8Zw
+      - Tactical Motif: pin
+      - All found aliases: pin
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Tactical Motif: pinned
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 11. French Defense - pg. 25
@@ -4852,20 +4852,6 @@ Appears In:
       - Tactical Motif: pins
       - All found aliases: counter-attack, pins, tempi
 
-  - Study: Point Count Chess: Chapter 13
-    - Study URL: https://lichess.org/study/UXuX2p5n
-    - Chapter: The Pin of the King Knight
-      - Chapter URL: https://lichess.org/study/UXuX2p5n/zwHq4gfR
-      - Tactical Motif: pin, pinning
-      - All found aliases: pin, pinning, principles
-
-  - Study: Point Count Chess: Chapter 18
-    - Study URL: https://lichess.org/study/ejOGZXeC
-    - Chapter: Queen Bishop File in Queen's Gambit
-      - Chapter URL: https://lichess.org/study/ejOGZXeC/URFTlHws
-      - Tactical Motif: pin
-      - All found aliases: pin
-
   - Study: Point Count Chess: Chapter 2
     - Study URL: https://lichess.org/study/XftYTQBa
     - Chapter: Grunfeld Defense Counter Example
@@ -4879,6 +4865,20 @@ Appears In:
       - Chapter URL: https://lichess.org/study/SrqwMH1W/QrW2WTws
       - Tactical Motif: pin, pinned
       - All found aliases: doubled, doubling, pin, pinned
+
+  - Study: Point Count Chess: Chapter 13
+    - Study URL: https://lichess.org/study/UXuX2p5n
+    - Chapter: The Pin of the King Knight
+      - Chapter URL: https://lichess.org/study/UXuX2p5n/zwHq4gfR
+      - Tactical Motif: pin, pinning
+      - All found aliases: pin, pinning, principles
+
+  - Study: Point Count Chess: Chapter 18
+    - Study URL: https://lichess.org/study/ejOGZXeC
+    - Chapter: Queen Bishop File in Queen's Gambit
+      - Chapter URL: https://lichess.org/study/ejOGZXeC/URFTlHws
+      - Tactical Motif: pin
+      - All found aliases: pin
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -4986,24 +4986,6 @@ Appears In:
       - Found: plans
       - All found aliases: plans
 
-  - Study: Point Count Chess: Chapter 15
-    - Study URL: https://lichess.org/study/ebLJQgPE
-    - Chapter: Multiple Moves by the Same Piece
-      - Chapter URL: https://lichess.org/study/ebLJQgPE/jkmKxX82
-      - Found: plans
-      - All found aliases: calculation, candidate moves, majority, plans
-
-  - Study: Point Count Chess: Chapter 24
-    - Study URL: https://lichess.org/study/v8RrenNg
-    - Chapter: Practical Value and Application of Point Count
-      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
-      - Found: plan, plans
-      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
-    - Chapter: You Are Four Points Plus or Minus
-      - Chapter URL: https://lichess.org/study/v8RrenNg/lQJGOmJh
-      - Found: plan
-      - All found aliases: exchanges, material, plan, seize the initiative
-
   - Study: Point Count Chess: Chapter 6
     - Study URL: https://lichess.org/study/BS6SGTU3
     - Chapter: Restraint of a Pawn Wing
@@ -5024,6 +5006,24 @@ Appears In:
       - Chapter URL: https://lichess.org/study/euJhXAtF/9ARCQ02Q
       - Found: plan
       - All found aliases: blockade, isolani, plan, threats
+
+  - Study: Point Count Chess: Chapter 15
+    - Study URL: https://lichess.org/study/ebLJQgPE
+    - Chapter: Multiple Moves by the Same Piece
+      - Chapter URL: https://lichess.org/study/ebLJQgPE/jkmKxX82
+      - Found: plans
+      - All found aliases: calculation, candidate moves, majority, plans
+
+  - Study: Point Count Chess: Chapter 24
+    - Study URL: https://lichess.org/study/v8RrenNg
+    - Chapter: Practical Value and Application of Point Count
+      - Chapter URL: https://lichess.org/study/v8RrenNg/7lCk5DU3
+      - Found: plan, plans
+      - All found aliases: blockade, center, compensating, isolated pawn, outpost, outpost square, plan, plans
+    - Chapter: You Are Four Points Plus or Minus
+      - Chapter URL: https://lichess.org/study/v8RrenNg/lQJGOmJh
+      - Found: plan
+      - All found aliases: exchanges, material, plan, seize the initiative
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -5107,20 +5107,6 @@ Appears In:
       - Found: rules of thumb
       - All found aliases: knight outpost, rules of thumb, trade
 
-  - Study: Point Count Chess: Chapter 13
-    - Study URL: https://lichess.org/study/UXuX2p5n
-    - Chapter: The Pin of the King Knight
-      - Chapter URL: https://lichess.org/study/UXuX2p5n/zwHq4gfR
-      - Found: principles
-      - All found aliases: pin, pinning, principles
-
-  - Study: Point Count Chess: Chapter 15
-    - Study URL: https://lichess.org/study/ebLJQgPE
-    - Chapter: How Tempos Are Lost
-      - Chapter URL: https://lichess.org/study/ebLJQgPE/DqSY1ccB
-      - Found: principles
-      - All found aliases: exchanges, king safety, mobility, pawn structure, principles, space, tempi
-
   - Study: Point Count Chess: Chapter 2
     - Study URL: https://lichess.org/study/XftYTQBa
     - Chapter: Grunfeld Defense Counter Example
@@ -5135,6 +5121,20 @@ Appears In:
       - Found: principles, rot
       - All found aliases: mobile, principles, rot, space
 
+  - Study: Point Count Chess: Chapter 13
+    - Study URL: https://lichess.org/study/UXuX2p5n
+    - Chapter: The Pin of the King Knight
+      - Chapter URL: https://lichess.org/study/UXuX2p5n/zwHq4gfR
+      - Found: principles
+      - All found aliases: pin, pinning, principles
+
+  - Study: Point Count Chess: Chapter 15
+    - Study URL: https://lichess.org/study/ebLJQgPE
+    - Chapter: How Tempos Are Lost
+      - Chapter URL: https://lichess.org/study/ebLJQgPE/DqSY1ccB
+      - Found: principles
+      - All found aliases: exchanges, king safety, mobility, pawn structure, principles, space, tempi
+
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
     - Chapter: Introduction
@@ -5148,25 +5148,6 @@ Appears In:
 Aliases: greek gift sacrifice, greek sacrifice, positional sacrifice, sac, sacrifice, sacrificed, sacrifices, sacrificing, strategic sacrifice, strategic sacrifices
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 150 - pg. 213
-      - Chapter URL: https://lichess.org/study/cev86fwf/dRs2GMJN
-      - Tactical Motif: sacrifice
-      - All found aliases: exchanging, pressure, sacrifice
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Tactical Motif: sacrifice
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 164 - pg. 234
-      - Chapter URL: https://lichess.org/study/cev86fwf/M7FDqaAp
-      - Tactical Motif: sacrifice
-      - All found aliases: mating net, sacrifice
-    - Chapter: No. 166A 166B and 166C - pgs. 236-238
-      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
-      - Tactical Motif: sacrifice, sacrifices
-      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -5230,6 +5211,25 @@ Appears In:
       - Tactical Motif: sacrificed
       - All found aliases: developed, sacrificed
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 150 - pg. 213
+      - Chapter URL: https://lichess.org/study/cev86fwf/dRs2GMJN
+      - Tactical Motif: sacrifice
+      - All found aliases: exchanging, pressure, sacrifice
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Tactical Motif: sacrifice
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 164 - pg. 234
+      - Chapter URL: https://lichess.org/study/cev86fwf/M7FDqaAp
+      - Tactical Motif: sacrifice
+      - All found aliases: mating net, sacrifice
+    - Chapter: No. 166A 166B and 166C - pgs. 236-238
+      - Chapter URL: https://lichess.org/study/cev86fwf/rzgNMWrz
+      - Tactical Motif: sacrifice, sacrifices
+      - All found aliases: developed, doubled pawns, doubles, isolated pawn, knight outpost, majority, outpost, passed, passed pawn, sacrifice, sacrifices
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. XIIB - pg. 5
@@ -5255,6 +5255,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/kqKXJZ5u/ANt86Lei
       - Tactical Motif: sacrifice
       - All found aliases: bad bishop, center, chain, develops, doubled, doubling, good bishop, maneuver, mobility, pressure, sacrifice, space, threat, threatening
+
+  - Study: Point Count Chess: Chapter 4
+    - Study URL: https://lichess.org/study/Uj4gyNLH
+    - Chapter: The Benoni Pawn at Q5
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/A01nsGLa
+      - Tactical Motif: sacrifices
+      - All found aliases: center, opening lines, pressure, sacrifices
 
   - Study: Point Count Chess: Chapter 13
     - Study URL: https://lichess.org/study/UXuX2p5n
@@ -5292,13 +5299,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/qqKG9eSP/DFOR261G
       - Tactical Motif: sacrifice, sacrifices
       - All found aliases: outpost square, outpost station, sacrifice, sacrifices, trading
-
-  - Study: Point Count Chess: Chapter 4
-    - Study URL: https://lichess.org/study/Uj4gyNLH
-    - Chapter: The Benoni Pawn at Q5
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/A01nsGLa
-      - Tactical Motif: sacrifices
-      - All found aliases: center, opening lines, pressure, sacrifices
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -5356,13 +5356,6 @@ Aliases: constrict, constricted, constricting, constricts, cramp, cramped, cramp
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 174A and 174B - pgs. 248-249
-      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
-      - Found: space
-      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 48A and 48B - pgs. 75-76
@@ -5408,6 +5401,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/kqGw5mWr
       - Found: space
       - All found aliases: isolani, space, weak pawns
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 174A and 174B - pgs. 248-249
+      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
+      - Found: space
+      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -5466,6 +5466,46 @@ Appears In:
       - Found: cramped position, space
       - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: Criteria of Pawn Moves
+      - Chapter URL: https://lichess.org/study/XftYTQBa/XD6yzWkm
+      - Found: space
+      - All found aliases: closed, mobility, space
+
+  - Study: Point Count Chess: Chapter 3
+    - Study URL: https://lichess.org/study/4gKvLpAU
+    - Chapter: Salient v. Reverse Salient
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/IozIRudM
+      - Found: space
+      - All found aliases: chain, formation, space
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/4gKvLpAU/d8q2ncAm
+      - Found: cramps, space
+      - All found aliases: center control, chains, cramps, space
+
+  - Study: Point Count Chess: Chapter 4
+    - Study URL: https://lichess.org/study/Uj4gyNLH
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/Uj4gyNLH/OhAG6bWn
+      - Found: cramps
+      - All found aliases: cramps
+
+  - Study: Point Count Chess: Chapter 6
+    - Study URL: https://lichess.org/study/BS6SGTU3
+    - Chapter: The Cramped Position
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/e6iNw5Zw
+      - Found: cramped
+      - All found aliases: cramped, mobile, mobility, pawn storm
+    - Chapter: Expansion on \"General Principles\
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/AVaKSiuZ
+      - Found: space
+      - All found aliases: mobile, principles, rot, space
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/BS6SGTU3/rLBYT6z7
+      - Found: cramp, cramped, space
+      - All found aliases: center, cramp, cramped, mobile, space
+
   - Study: Point Count Chess: Chapter 15
     - Study URL: https://lichess.org/study/ebLJQgPE
     - Chapter: How Tempos Are Lost
@@ -5510,46 +5550,6 @@ Appears In:
       - Found: space
       - All found aliases: center control, doubled, space
 
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: Criteria of Pawn Moves
-      - Chapter URL: https://lichess.org/study/XftYTQBa/XD6yzWkm
-      - Found: space
-      - All found aliases: closed, mobility, space
-
-  - Study: Point Count Chess: Chapter 3
-    - Study URL: https://lichess.org/study/4gKvLpAU
-    - Chapter: Salient v. Reverse Salient
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/IozIRudM
-      - Found: space
-      - All found aliases: chain, formation, space
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/4gKvLpAU/d8q2ncAm
-      - Found: cramps, space
-      - All found aliases: center control, chains, cramps, space
-
-  - Study: Point Count Chess: Chapter 4
-    - Study URL: https://lichess.org/study/Uj4gyNLH
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/Uj4gyNLH/OhAG6bWn
-      - Found: cramps
-      - All found aliases: cramps
-
-  - Study: Point Count Chess: Chapter 6
-    - Study URL: https://lichess.org/study/BS6SGTU3
-    - Chapter: The Cramped Position
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/e6iNw5Zw
-      - Found: cramped
-      - All found aliases: cramped, mobile, mobility, pawn storm
-    - Chapter: Expansion on \"General Principles\
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/AVaKSiuZ
-      - Found: space
-      - All found aliases: mobile, principles, rot, space
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/BS6SGTU3/rLBYT6z7
-      - Found: cramp, cramped, space
-      - All found aliases: center, cramp, cramped, mobile, space
-
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
     - Chapter: The Studies for the PCC Chapters
@@ -5575,25 +5575,6 @@ Appears In:
 Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, transfer the initiative, transfers the initiative
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 150 - pg. 213
-      - Chapter URL: https://lichess.org/study/cev86fwf/dRs2GMJN
-      - Found: pressure
-      - All found aliases: exchanging, pressure, sacrifice
-    - Chapter: No. 154A B C D and 154E - pgs. 219-221
-      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
-      - Found: initiative, pressure
-      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
-    - Chapter: No. 155 - pg. 223
-      - Chapter URL: https://lichess.org/study/cev86fwf/JPgz5IW3
-      - Found: pressure
-      - All found aliases: center, outpost station, pressure
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Found: pressure
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -5624,6 +5605,25 @@ Appears In:
       - Chapter URL: https://lichess.org/study/57Oq4l6Z/sk5z8xVu
       - Found: initiative
       - All found aliases: counter-attack, exchanged, initiative, material, sacrifice, threat, threatening, threats
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 150 - pg. 213
+      - Chapter URL: https://lichess.org/study/cev86fwf/dRs2GMJN
+      - Found: pressure
+      - All found aliases: exchanging, pressure, sacrifice
+    - Chapter: No. 154A B C D and 154E - pgs. 219-221
+      - Chapter URL: https://lichess.org/study/cev86fwf/DI8CwDDy
+      - Found: initiative, pressure
+      - All found aliases: center, counter-play, doubles, formation, good bishop, initiative, knight outpost, majority, pin, pressure, structure
+    - Chapter: No. 155 - pg. 223
+      - Chapter URL: https://lichess.org/study/cev86fwf/JPgz5IW3
+      - Found: pressure
+      - All found aliases: center, outpost station, pressure
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Found: pressure
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
@@ -5659,24 +5659,6 @@ Appears In:
       - Found: pressure
       - All found aliases: bad bishop, center, chain, develops, doubled, doubling, good bishop, maneuver, mobility, pressure, sacrifice, space, threat, threatening
 
-  - Study: Point Count Chess: Chapter 18
-    - Study URL: https://lichess.org/study/ejOGZXeC
-    - Chapter: Frontal Pressure on a Pawn Wing
-      - Chapter URL: https://lichess.org/study/ejOGZXeC/GCFwUoCk
-      - Found: pressure
-      - All found aliases: pressure, structure
-    - Chapter: King Bishop File in the King's Gambit
-      - Chapter URL: https://lichess.org/study/ejOGZXeC/9va1xiGR
-      - Found: pressure
-      - All found aliases: pressure
-
-  - Study: Point Count Chess: Chapter 24
-    - Study URL: https://lichess.org/study/v8RrenNg
-    - Chapter: You Are Four Points Plus or Minus
-      - Chapter URL: https://lichess.org/study/v8RrenNg/lQJGOmJh
-      - Found: seize the initiative
-      - All found aliases: exchanges, material, plan, seize the initiative
-
   - Study: Point Count Chess: Chapter 3
     - Study URL: https://lichess.org/study/4gKvLpAU
     - Chapter: The Chain in the King's Gambit Declined
@@ -5701,6 +5683,24 @@ Appears In:
       - Chapter URL: https://lichess.org/study/euJhXAtF/n8fcBZoM
       - Found: initiative
       - All found aliases: compensation, initiative, isolani, isolated pawn
+
+  - Study: Point Count Chess: Chapter 18
+    - Study URL: https://lichess.org/study/ejOGZXeC
+    - Chapter: Frontal Pressure on a Pawn Wing
+      - Chapter URL: https://lichess.org/study/ejOGZXeC/GCFwUoCk
+      - Found: pressure
+      - All found aliases: pressure, structure
+    - Chapter: King Bishop File in the King's Gambit
+      - Chapter URL: https://lichess.org/study/ejOGZXeC/9va1xiGR
+      - Found: pressure
+      - All found aliases: pressure
+
+  - Study: Point Count Chess: Chapter 24
+    - Study URL: https://lichess.org/study/v8RrenNg
+    - Chapter: You Are Four Points Plus or Minus
+      - Chapter URL: https://lichess.org/study/v8RrenNg/lQJGOmJh
+      - Found: seize the initiative
+      - All found aliases: exchanges, material, plan, seize the initiative
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f
@@ -5729,29 +5729,6 @@ Appears In:
 Aliases: gain a tempo, lose a tempo, tempi, tempo, tempo gained
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 148 - pg. 211
-      - Chapter URL: https://lichess.org/study/cev86fwf/bKacZJNm
-      - Found: tempo
-      - All found aliases: maneuver, tempo
-    - Chapter: No. 149 - pg. 211
-      - Chapter URL: https://lichess.org/study/cev86fwf/hnTUwh3b
-      - Found: tempi
-      - All found aliases: tempi
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Found: tempo
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 169 - pg. 242
-      - Chapter URL: https://lichess.org/study/cev86fwf/lURpyZPU
-      - Found: tempi
-      - All found aliases: passed, tempi, threatened
-    - Chapter: No. 174A and 174B - pgs. 248-249
-      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
-      - Found: tempi
-      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -5815,6 +5792,29 @@ Appears In:
       - Found: tempi
       - All found aliases: exchanging, outpost, tempi, the exchanges
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 148 - pg. 211
+      - Chapter URL: https://lichess.org/study/cev86fwf/bKacZJNm
+      - Found: tempo
+      - All found aliases: maneuver, tempo
+    - Chapter: No. 149 - pg. 211
+      - Chapter URL: https://lichess.org/study/cev86fwf/hnTUwh3b
+      - Found: tempi
+      - All found aliases: tempi
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Found: tempo
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 169 - pg. 242
+      - Chapter URL: https://lichess.org/study/cev86fwf/lURpyZPU
+      - Found: tempi
+      - All found aliases: passed, tempi, threatened
+    - Chapter: No. 174A and 174B - pgs. 248-249
+      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
+      - Found: tempi
+      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 2. King's Gambit - pg. 10
@@ -5853,6 +5853,17 @@ Appears In:
       - Found: tempi, tempo
       - All found aliases: chain, formation, imbalances, isolani, outpost station, sacrificing the exchange, tempi, tempo, the hanging, threatening, threats
 
+  - Study: Point Count Chess: Chapter 2
+    - Study URL: https://lichess.org/study/XftYTQBa
+    - Chapter: Grunfeld Defense Counter Example
+      - Chapter URL: https://lichess.org/study/XftYTQBa/omVz3VQA
+      - Found: tempi
+      - All found aliases: center, classical school, developed, hypermodern, pawn chain, pin, rot, tempi, threatening
+    - Chapter: Center Game Example
+      - Chapter URL: https://lichess.org/study/XftYTQBa/rOaXQhve
+      - Found: tempo
+      - All found aliases: center, isolated pawns, tempo
+
   - Study: Point Count Chess: Chapter 15
     - Study URL: https://lichess.org/study/ebLJQgPE
     - Chapter: The Numerical Lead
@@ -5875,17 +5886,6 @@ Appears In:
       - Chapter URL: https://lichess.org/study/ebLJQgPE/2w1jm367
       - Found: tempi
       - All found aliases: exchanged, intermezzo, tempi
-
-  - Study: Point Count Chess: Chapter 2
-    - Study URL: https://lichess.org/study/XftYTQBa
-    - Chapter: Grunfeld Defense Counter Example
-      - Chapter URL: https://lichess.org/study/XftYTQBa/omVz3VQA
-      - Found: tempi
-      - All found aliases: center, classical school, developed, hypermodern, pawn chain, pin, rot, tempi, threatening
-    - Chapter: Center Game Example
-      - Chapter URL: https://lichess.org/study/XftYTQBa/rOaXQhve
-      - Found: tempo
-      - All found aliases: center, isolated pawns, tempo
 
   - Study: Point Count Chess: Chapter 24
     - Study URL: https://lichess.org/study/v8RrenNg
@@ -5914,49 +5914,6 @@ Appears In:
 Aliases: threat, threaten, threatened, threatening, threats
 
 Appears In:
-
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 159A and 159B - pgs. 226-227
-      - Chapter URL: https://lichess.org/study/cev86fwf/OBEtRiXD
-      - Found: threat
-      - All found aliases: center, counter-play, doubled, threat
-    - Chapter: No. 160A and 160B - pg. 229
-      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
-      - Found: threat, threatened, threatening
-      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
-    - Chapter: No. 165 - pg. 235
-      - Chapter URL: https://lichess.org/study/cev86fwf/s90vEC94
-      - Found: threatening
-      - All found aliases: threatening
-    - Chapter: No. 168 - pg. 241
-      - Chapter URL: https://lichess.org/study/cev86fwf/nruy3qgG
-      - Found: threat, threatening
-      - All found aliases: counter-attack, threat, threatening
-    - Chapter: No. 169 - pg. 242
-      - Chapter URL: https://lichess.org/study/cev86fwf/lURpyZPU
-      - Found: threatened
-      - All found aliases: passed, tempi, threatened
-    - Chapter: No. 170 - pg. 243
-      - Chapter URL: https://lichess.org/study/cev86fwf/io4rAOpX
-      - Found: threatening
-      - All found aliases: threatening
-    - Chapter: No. 171 - pg.244
-      - Chapter URL: https://lichess.org/study/cev86fwf/BHMkDezP
-      - Found: threatening
-      - All found aliases: backward pawn, retreat, threatening
-    - Chapter: No. 174A and 174B - pgs. 248-249
-      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
-      - Found: threatened, threatening
-      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
-    - Chapter: No. 180 - pg. 256
-      - Chapter URL: https://lichess.org/study/cev86fwf/1IcYDxx1
-      - Found: threatening
-      - All found aliases: pawn weakness, threatening
-    - Chapter: No. 187 - pg. 265
-      - Chapter URL: https://lichess.org/study/cev86fwf/Q267HLqK
-      - Found: threat, threatening
-      - All found aliases: center, majority, threat, threatening, zugzwang
 
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
@@ -6120,6 +6077,49 @@ Appears In:
       - Found: threats
       - All found aliases: material, poisoned pawn, threats
 
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 159A and 159B - pgs. 226-227
+      - Chapter URL: https://lichess.org/study/cev86fwf/OBEtRiXD
+      - Found: threat
+      - All found aliases: center, counter-play, doubled, threat
+    - Chapter: No. 160A and 160B - pg. 229
+      - Chapter URL: https://lichess.org/study/cev86fwf/CyAPrNm9
+      - Found: threat, threatened, threatening
+      - All found aliases: active bishop, calculate, combination, counter-attack, doubled, doubling, improve the, isolani, knight outpost, pinned, pressure, sacrifice, tempo, threat, threatened, threatening, two bishops
+    - Chapter: No. 165 - pg. 235
+      - Chapter URL: https://lichess.org/study/cev86fwf/s90vEC94
+      - Found: threatening
+      - All found aliases: threatening
+    - Chapter: No. 168 - pg. 241
+      - Chapter URL: https://lichess.org/study/cev86fwf/nruy3qgG
+      - Found: threat, threatening
+      - All found aliases: counter-attack, threat, threatening
+    - Chapter: No. 169 - pg. 242
+      - Chapter URL: https://lichess.org/study/cev86fwf/lURpyZPU
+      - Found: threatened
+      - All found aliases: passed, tempi, threatened
+    - Chapter: No. 170 - pg. 243
+      - Chapter URL: https://lichess.org/study/cev86fwf/io4rAOpX
+      - Found: threatening
+      - All found aliases: threatening
+    - Chapter: No. 171 - pg.244
+      - Chapter URL: https://lichess.org/study/cev86fwf/BHMkDezP
+      - Found: threatening
+      - All found aliases: backward pawn, retreat, threatening
+    - Chapter: No. 174A and 174B - pgs. 248-249
+      - Chapter URL: https://lichess.org/study/cev86fwf/UEG35iAq
+      - Found: threatened, threatening
+      - All found aliases: blockaded, center, evaluation, mobility, passed pawn, pawn majority, space, tempi, threatened, threatening, trade
+    - Chapter: No. 180 - pg. 256
+      - Chapter URL: https://lichess.org/study/cev86fwf/1IcYDxx1
+      - Found: threatening
+      - All found aliases: pawn weakness, threatening
+    - Chapter: No. 187 - pg. 265
+      - Chapter URL: https://lichess.org/study/cev86fwf/Q267HLqK
+      - Found: threat, threatening
+      - All found aliases: center, majority, threat, threatening, zugzwang
+
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
     - Study URL: https://lichess.org/study/t6bOK7CT
     - Chapter: No. 167. Rook on the Seventh - pg. 5
@@ -6225,52 +6225,12 @@ Appears In:
       - Found: threat, threats
       - All found aliases: classical school, combination, evaluation, plan, restricted, threat, threats
 
-  - Study: Point Count Chess: Chapter 10
-    - Study URL: https://lichess.org/study/CHwx9aB2
-    - Chapter: A Connected Phalanx Can Hang
-      - Chapter URL: https://lichess.org/study/CHwx9aB2/Mpe7fOQs
-      - Found: threat
-      - All found aliases: calculation, the hanging, threat
-
-  - Study: Point Count Chess: Chapter 13
-    - Study URL: https://lichess.org/study/UXuX2p5n
-    - Chapter: Inducing P-KN3
-      - Chapter URL: https://lichess.org/study/UXuX2p5n/IlNmVZNQ
-      - Found: threatening
-      - All found aliases: threatening
-    - Chapter: P-KR3 by the Book
-      - Chapter URL: https://lichess.org/study/UXuX2p5n/uBc3vv6N
-      - Found: threat
-      - All found aliases: threat
-    - Chapter: Summary
-      - Chapter URL: https://lichess.org/study/UXuX2p5n/9ZI4guvg
-      - Found: threat, threats
-      - All found aliases: pawn storm, pawn structure, sacrifice, threat, threats
-
   - Study: Point Count Chess: Chapter 2
     - Study URL: https://lichess.org/study/XftYTQBa
     - Chapter: Grunfeld Defense Counter Example
       - Chapter URL: https://lichess.org/study/XftYTQBa/omVz3VQA
       - Found: threatening
       - All found aliases: center, classical school, developed, hypermodern, pawn chain, pin, rot, tempi, threatening
-
-  - Study: Point Count Chess: Chapter 20
-    - Study URL: https://lichess.org/study/CO5eCBU7
-    - Chapter: The Confined King
-      - Chapter URL: https://lichess.org/study/CO5eCBU7/3okua6Zt
-      - Found: threat, threats
-      - All found aliases: threat, threats
-    - Chapter: Brief Tenure of the Seventh
-      - Chapter URL: https://lichess.org/study/CO5eCBU7/EAGyA5h8
-      - Found: threatening
-      - All found aliases: threatening
-
-  - Study: Point Count Chess: Chapter 21
-    - Study URL: https://lichess.org/study/0CNAmML0
-    - Chapter: The Outside Passed Pawn
-      - Chapter URL: https://lichess.org/study/0CNAmML0/X2CanuxF
-      - Found: threatening, threats
-      - All found aliases: maneuver, passed pawn, threatening, threats
 
   - Study: Point Count Chess: Chapter 3
     - Study URL: https://lichess.org/study/4gKvLpAU
@@ -6297,6 +6257,46 @@ Appears In:
       - Chapter URL: https://lichess.org/study/euJhXAtF/124gLG89
       - Found: threats
       - All found aliases: blockaded, isolani, threats
+
+  - Study: Point Count Chess: Chapter 10
+    - Study URL: https://lichess.org/study/CHwx9aB2
+    - Chapter: A Connected Phalanx Can Hang
+      - Chapter URL: https://lichess.org/study/CHwx9aB2/Mpe7fOQs
+      - Found: threat
+      - All found aliases: calculation, the hanging, threat
+
+  - Study: Point Count Chess: Chapter 13
+    - Study URL: https://lichess.org/study/UXuX2p5n
+    - Chapter: Inducing P-KN3
+      - Chapter URL: https://lichess.org/study/UXuX2p5n/IlNmVZNQ
+      - Found: threatening
+      - All found aliases: threatening
+    - Chapter: P-KR3 by the Book
+      - Chapter URL: https://lichess.org/study/UXuX2p5n/uBc3vv6N
+      - Found: threat
+      - All found aliases: threat
+    - Chapter: Summary
+      - Chapter URL: https://lichess.org/study/UXuX2p5n/9ZI4guvg
+      - Found: threat, threats
+      - All found aliases: pawn storm, pawn structure, sacrifice, threat, threats
+
+  - Study: Point Count Chess: Chapter 20
+    - Study URL: https://lichess.org/study/CO5eCBU7
+    - Chapter: The Confined King
+      - Chapter URL: https://lichess.org/study/CO5eCBU7/3okua6Zt
+      - Found: threat, threats
+      - All found aliases: threat, threats
+    - Chapter: Brief Tenure of the Seventh
+      - Chapter URL: https://lichess.org/study/CO5eCBU7/EAGyA5h8
+      - Found: threatening
+      - All found aliases: threatening
+
+  - Study: Point Count Chess: Chapter 21
+    - Study URL: https://lichess.org/study/0CNAmML0
+    - Chapter: The Outside Passed Pawn
+      - Chapter URL: https://lichess.org/study/0CNAmML0/X2CanuxF
+      - Found: threatening, threats
+      - All found aliases: maneuver, passed pawn, threatening, threats
 
 
 ## Concept: Undermining
@@ -6333,13 +6333,6 @@ Aliases: zugzwang
 
 Appears In:
 
-  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-    - Study URL: https://lichess.org/study/cev86fwf
-    - Chapter: No. 187 - pg. 265
-      - Chapter URL: https://lichess.org/study/cev86fwf/Q267HLqK
-      - Found: zugzwang
-      - All found aliases: center, majority, threat, threatening, zugzwang
-
   - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
     - Study URL: https://lichess.org/study/1DTYYVAE
     - Chapter: No. 52 - pg. 82
@@ -6354,6 +6347,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/1DTYYVAE/44eJq1gJ
       - Found: zugzwang
       - All found aliases: closed, doubled, fork, overworked, passed pawn, plans, retreat, threatening, zugzwang
+
+  - Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+    - Study URL: https://lichess.org/study/cev86fwf
+    - Chapter: No. 187 - pg. 265
+      - Chapter URL: https://lichess.org/study/cev86fwf/Q267HLqK
+      - Found: zugzwang
+      - All found aliases: center, majority, threat, threatening, zugzwang
 
   - Study: Point Count Chess: Top Level Study
     - Study URL: https://lichess.org/study/NRoVF75f

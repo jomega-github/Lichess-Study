@@ -1,14 +1,10 @@
 # Studies Table of Contents for run All
 
-Filters:
-include_collections: []
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: []  
+include_collection_types: []  
+include_study_labels: []  
 include_private: true
-
-Study[PRIVATE]: 24th Annual President's Cup 2024: Round 1
-collections: 24th Annual President's Cup 2024
-Study URL: https://lichess.org/study/9TS9bCER
 
 Study: 5-ply mates
 collections: 5-ply mates
@@ -50,29 +46,9 @@ Study: 6-ply mates: V Category a Part IV
 collections: 6-ply mates
 Study URL: https://lichess.org/study/vJAGCd8h
 
-Study: A First Book of Morphy: 1-60: Frisco Del Rosario
-collections: A First Book of Morphy: Frisco Del Rosario
-Study URL: https://lichess.org/study/MNnC56w2
-
-Study: A First Book of Morphy: 61-69: Frisco Del Rosario
-collections: A First Book of Morphy: Frisco Del Rosario
-Study URL: https://lichess.org/study/yuifbGYp
-
-Study: A First Book of Morphy: Frisco Del Rosario
-collections: A First Book of Morphy: Frisco Del Rosario
-Study URL: https://lichess.org/study/OXMEp5n3
-
-Study: A Notation for Mating Patterns
-collections: A Notation for Mating Patterns
-Study URL: https://lichess.org/study/RfyNo8q7
-
-Study: A Simplified Opening Book for the Colle
-collections: A Simplified Opening Book for the Colle
-Study URL: https://lichess.org/study/4UqvJzgp
-
-Study[PRIVATE]: A Study On Karpov
-collections: A Study On Karpov
-Study URL: https://lichess.org/study/AFXfGra6
+Study[PRIVATE]: 24th Annual President's Cup 2024: Round 1
+collections: 24th Annual President's Cup 2024
+Study URL: https://lichess.org/study/9TS9bCER
 
 Study: A00 Part 1
 collections: Lichess Opening Framework Studies
@@ -137,6 +113,30 @@ Study URL: https://lichess.org/study/lmpeiFrl
 Study: A92-A99 Part 14B
 collections: Lichess Opening Framework Studies
 Study URL: https://lichess.org/study/VpCxjhc4
+
+Study: A First Book of Morphy: 1-60: Frisco Del Rosario
+collections: A First Book of Morphy: Frisco Del Rosario
+Study URL: https://lichess.org/study/MNnC56w2
+
+Study: A First Book of Morphy: 61-69: Frisco Del Rosario
+collections: A First Book of Morphy: Frisco Del Rosario
+Study URL: https://lichess.org/study/yuifbGYp
+
+Study: A First Book of Morphy: Frisco Del Rosario
+collections: A First Book of Morphy: Frisco Del Rosario
+Study URL: https://lichess.org/study/OXMEp5n3
+
+Study: A Notation for Mating Patterns
+collections: A Notation for Mating Patterns
+Study URL: https://lichess.org/study/RfyNo8q7
+
+Study: A Simplified Opening Book for the Colle
+collections: A Simplified Opening Book for the Colle
+Study URL: https://lichess.org/study/4UqvJzgp
+
+Study[PRIVATE]: A Study On Karpov
+collections: A Study On Karpov
+Study URL: https://lichess.org/study/AFXfGra6
 
 Study: Advanced: Annotating Games (Annotated)
 collections: Advanced
@@ -502,14 +502,6 @@ Study: C63-C67 Part 49
 collections: Lichess Opening Framework Studies
 Study URL: https://lichess.org/study/75mRxtOh
 
-Study[PRIVATE]: c6320ab: Logical Chess Move by Move: Chernev
-collections: c6320ab
-Study URL: https://lichess.org/study/xbVqRzD2
-
-Study[PRIVATE]: c6320b: Beginner Course: Tests
-collections: c6320b
-Study URL: https://lichess.org/study/yzksJ3B0
-
 Study: C68-C78 Part 50
 collections: Lichess Opening Framework Studies
 Study URL: https://lichess.org/study/0rluyUTK
@@ -521,6 +513,14 @@ Study URL: https://lichess.org/study/67INRQaN
 Study: C87-C99 Part 52
 collections: Lichess Opening Framework Studies
 Study URL: https://lichess.org/study/nMB7x54a
+
+Study[PRIVATE]: c6320ab: Logical Chess Move by Move: Chernev
+collections: c6320ab
+Study URL: https://lichess.org/study/xbVqRzD2
+
+Study[PRIVATE]: c6320b: Beginner Course: Tests
+collections: c6320b
+Study URL: https://lichess.org/study/yzksJ3B0
 
 Study[PRIVATE]: Caro-Kann
 collections: Caro-Kann
@@ -586,6 +586,10 @@ Study: Chess Structures: Games and Positions: Chapters 1-8
 collections: Chess Structures: Mauricio Flores Rios
 Study URL: https://lichess.org/study/AxW3sYhA
 
+Study: Chess Structures: Games and Positions: Chapters 9-14
+collections: Chess Structures: Mauricio Flores Rios
+Study URL: https://lichess.org/study/dl0ynDGz
+
 Study: Chess Structures: Games and Positions: Chapters 15-21
 collections: Chess Structures: Mauricio Flores Rios
 Study URL: https://lichess.org/study/wAhu1kg2
@@ -593,10 +597,6 @@ Study URL: https://lichess.org/study/wAhu1kg2
 Study: Chess Structures: Games and Positions: Chapters 22
 collections: Chess Structures: Mauricio Flores Rios
 Study URL: https://lichess.org/study/40nLE9YK
-
-Study: Chess Structures: Games and Positions: Chapters 9-14
-collections: Chess Structures: Mauricio Flores Rios
-Study URL: https://lichess.org/study/dl0ynDGz
 
 Study: Chess Structures: Opening Connections
 collections: Chess Structures: Mauricio Flores Rios
@@ -766,10 +766,6 @@ Study[PRIVATE]: Chess Variants
 collections: Chess Variants
 Study URL: https://lichess.org/study/wyNtOwIv
 
-Study: CLONE: A Simplified Opening Book for the Colle
-collections: A Simplified Opening Book for the Colle
-Study URL: https://lichess.org/study/1aEGRAvH
-
 Study: CLONE: A00 Part 3
 collections: Lichess Opening Framework Studies
 Study URL: https://lichess.org/study/ajfNdFiV
@@ -813,6 +809,10 @@ Study URL: https://lichess.org/study/u4o4tZMb
 Study: CLONE: A80-A91 Part 14A
 collections: Lichess Opening Framework Studies
 Study URL: https://lichess.org/study/YUKD86g2
+
+Study: CLONE: A Simplified Opening Book for the Colle
+collections: A Simplified Opening Book for the Colle
+Study URL: https://lichess.org/study/1aEGRAvH
 
 Study: CLONE: B00 Part 15
 collections: Lichess Opening Framework Studies
@@ -1654,14 +1654,6 @@ Study[PRIVATE]: jomega: An STS Sample of Positions SF Missed
 collections: jomega An STS Sample of Positions SF Missed
 Study URL: https://lichess.org/study/JqIn1VfT
 
-Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/cev86fwf
-
-Study[PRIVATE]: jomega: Point Count Chess: Horowitz and Mott-Smith: 188 to XIID
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/JAhqFE4n
-
 Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/1DTYYVAE
@@ -1669,6 +1661,14 @@ Study URL: https://lichess.org/study/1DTYYVAE
 Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/57Oq4l6Z
+
+Study: jomega: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/cev86fwf
+
+Study[PRIVATE]: jomega: Point Count Chess: Horowitz and Mott-Smith: 188 to XIID
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/JAhqFE4n
 
 Study: jomega: Point Count Chess: Horowitz and Mott-Smith: start through 46C
 collections: Point Count Chess: Horowitz and Mott-Smith
@@ -1774,13 +1774,17 @@ Study[PRIVATE]: Logical Chess Move By Move: Game 1
 collections: Video: Logical Chess Move by Move: Chernev
 Study URL: https://lichess.org/study/k5XVFgaY
 
-Study[PRIVATE]: Logical Chess Move By Move: Game 19
-collections: Video: Logical Chess Move by Move: Chernev
-Study URL: https://lichess.org/study/AhQEUYzY
-
 Study[PRIVATE]: Logical Chess Move By Move: Game 2
 collections: Video: Logical Chess Move by Move: Chernev
 Study URL: https://lichess.org/study/OsX5WWiD
+
+Study[PRIVATE]: Logical Chess Move By Move: Game 3
+collections: Video: Logical Chess Move by Move: Chernev
+Study URL: https://lichess.org/study/QXqAv7iN
+
+Study[PRIVATE]: Logical Chess Move By Move: Game 19
+collections: Video: Logical Chess Move by Move: Chernev
+Study URL: https://lichess.org/study/AhQEUYzY
 
 Study[PRIVATE]: Logical Chess Move By Move: Game 20
 collections: Video: Logical Chess Move by Move: Chernev
@@ -1797,10 +1801,6 @@ Study URL: https://lichess.org/study/bXyqoAy6
 Study[PRIVATE]: Logical Chess Move By Move: Game 23
 collections: Video: Logical Chess Move by Move: Chernev
 Study URL: https://lichess.org/study/H9UZn3q1
-
-Study[PRIVATE]: Logical Chess Move By Move: Game 3
-collections: Video: Logical Chess Move by Move: Chernev
-Study URL: https://lichess.org/study/QXqAv7iN
 
 Study[PRIVATE]: Lv.100 2024
 collections: Lv.100 2024
@@ -1966,6 +1966,38 @@ Study: Point Count Chess: Chapter 1
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/mxq4f4tR
 
+Study: Point Count Chess: Chapter 2
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/XftYTQBa
+
+Study: Point Count Chess: Chapter 3
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/4gKvLpAU
+
+Study: Point Count Chess: Chapter 4
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/Uj4gyNLH
+
+Study: Point Count Chess: Chapter 5
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/0jiXeIpg
+
+Study: Point Count Chess: Chapter 6
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/BS6SGTU3
+
+Study: Point Count Chess: Chapter 7
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/C0qWgAUa
+
+Study: Point Count Chess: Chapter 8
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/SrqwMH1W
+
+Study: Point Count Chess: Chapter 9
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/euJhXAtF
+
 Study: Point Count Chess: Chapter 10
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/CHwx9aB2
@@ -2006,10 +2038,6 @@ Study: Point Count Chess: Chapter 19
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/5fzLaf3v
 
-Study: Point Count Chess: Chapter 2
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/XftYTQBa
-
 Study: Point Count Chess: Chapter 20
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/CO5eCBU7
@@ -2034,45 +2062,9 @@ Study: Point Count Chess: Chapter 25
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/qH3VBiSr
 
-Study: Point Count Chess: Chapter 3
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/4gKvLpAU
-
-Study: Point Count Chess: Chapter 4
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/Uj4gyNLH
-
-Study: Point Count Chess: Chapter 5
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/0jiXeIpg
-
-Study: Point Count Chess: Chapter 6
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/BS6SGTU3
-
-Study: Point Count Chess: Chapter 7
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/C0qWgAUa
-
-Study: Point Count Chess: Chapter 8
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/SrqwMH1W
-
-Study: Point Count Chess: Chapter 9
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/euJhXAtF
-
 Study: Point Count Chess: Horowitz and Mott-Smith
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/o3tjU0vu
-
-Study: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/WTO993dw
-
-Study: Point Count Chess: Horowitz and Mott-Smith: 188 to XIID
-collections: Point Count Chess: Horowitz and Mott-Smith
-Study URL: https://lichess.org/study/aAtElCsv
 
 Study: Point Count Chess: Horowitz and Mott-Smith: 47A to 94B
 collections: Point Count Chess: Horowitz and Mott-Smith
@@ -2081,6 +2073,14 @@ Study URL: https://lichess.org/study/R9GM45QQ
 Study: Point Count Chess: Horowitz and Mott-Smith: 95A to 138C
 collections: Point Count Chess: Horowitz and Mott-Smith
 Study URL: https://lichess.org/study/TggWKjlC
+
+Study: Point Count Chess: Horowitz and Mott-Smith: 139 to 187
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/WTO993dw
+
+Study: Point Count Chess: Horowitz and Mott-Smith: 188 to XIID
+collections: Point Count Chess: Horowitz and Mott-Smith
+Study URL: https://lichess.org/study/aAtElCsv
 
 Study: Point Count Chess: Horowitz and Mott-Smith: through 46C
 collections: Point Count Chess: Horowitz and Mott-Smith
@@ -2097,6 +2097,10 @@ Study URL: https://lichess.org/study/Wyd96T5V
 Study: Positional Chess Handbook: 1-60
 collections: Positional Chess Handbook: Israel Gelfer
 Study URL: https://lichess.org/study/sDsyelY0
+
+Study: Positional Chess Handbook: 61-120
+collections: Positional Chess Handbook: Israel Gelfer
+Study URL: https://lichess.org/study/NHyuBHth
 
 Study: Positional Chess Handbook: 121-180
 collections: Positional Chess Handbook: Israel Gelfer
@@ -2121,10 +2125,6 @@ Study URL: https://lichess.org/study/E787KvJ9
 Study: Positional Chess Handbook: 421-480
 collections: Positional Chess Handbook: Israel Gelfer
 Study URL: https://lichess.org/study/2a0vxusd
-
-Study: Positional Chess Handbook: 61-120
-collections: Positional Chess Handbook: Israel Gelfer
-Study URL: https://lichess.org/study/NHyuBHth
 
 Study: Positional Chess Handbook: Gelfer
 collections: Positional Chess Handbook: Israel Gelfer
@@ -2246,6 +2246,10 @@ Study: SCT 1-60
 collections: Simple Chess Tactics: A. J. Gillam
 Study URL: https://lichess.org/study/fi8wHIBZ
 
+Study: SCT 61-120
+collections: Simple Chess Tactics: A. J. Gillam
+Study URL: https://lichess.org/study/ur3OPj2y
+
 Study: SCT 121-180
 collections: Simple Chess Tactics: A. J. Gillam
 Study URL: https://lichess.org/study/UAfq0Nkz
@@ -2273,10 +2277,6 @@ Study URL: https://lichess.org/study/Td3fkz7T
 Study: SCT 421-438
 collections: Simple Chess Tactics: A. J. Gillam
 Study URL: https://lichess.org/study/gdb5ctKD
-
-Study: SCT 61-120
-collections: Simple Chess Tactics: A. J. Gillam
-Study URL: https://lichess.org/study/ur3OPj2y
 
 Study[PRIVATE]: Secrets of Pawn Endings: A1.14 Generalization
 collections: Secrets of Pawn Endings
@@ -2310,10 +2310,6 @@ Study[PRIVATE]: Secrets of Pawn Endings: Muller and Lamprecht: Chapter 1
 collections: Secrets of Pawn Endings
 Study URL: https://lichess.org/study/epwLkSNj
 
-Study[PRIVATE]: Secrets of Pawn Endings: Muller and Lamprecht: Chapter 12
-collections: Secrets of Pawn Endings
-Study URL: https://lichess.org/study/9PR9AE2E
-
 Study[PRIVATE]: Secrets of Pawn Endings: Muller and Lamprecht: Chapter 2
 collections: Secrets of Pawn Endings
 Study URL: https://lichess.org/study/FOnZG7Fq
@@ -2325,6 +2321,10 @@ Study URL: https://lichess.org/study/WjVjQLBZ
 Study[PRIVATE]: Secrets of Pawn Endings: Muller and Lamprecht: Chapter 4
 collections: Secrets of Pawn Endings
 Study URL: https://lichess.org/study/nFcQopkP
+
+Study[PRIVATE]: Secrets of Pawn Endings: Muller and Lamprecht: Chapter 12
+collections: Secrets of Pawn Endings
+Study URL: https://lichess.org/study/9PR9AE2E
 
 Study[PRIVATE]: Secrets of Pawn Endings: Muller and Lamprecht: Extra Exercises
 collections: Secrets of Pawn Endings
@@ -2354,6 +2354,10 @@ Study: Simple Checkmates: 1-60: A.J. Gillam
 collections: Simple Checkmates: A. J. Gillam
 Study URL: https://lichess.org/study/ehhMXawV
 
+Study: Simple Checkmates: 61-120: A.J. Gillam
+collections: Simple Checkmates: A. J. Gillam
+Study URL: https://lichess.org/study/rA8rxQNk
+
 Study: Simple Checkmates: 121-180: A.J. Gillam
 collections: Simple Checkmates: A. J. Gillam
 Study URL: https://lichess.org/study/SGAnro6C
@@ -2377,10 +2381,6 @@ Study URL: https://lichess.org/study/7LGB1Q24
 Study: Simple Checkmates: 421-433: A.J. Gillam
 collections: Simple Checkmates: A. J. Gillam
 Study URL: https://lichess.org/study/bOABxnia
-
-Study: Simple Checkmates: 61-120: A.J. Gillam
-collections: Simple Checkmates: A. J. Gillam
-Study URL: https://lichess.org/study/rA8rxQNk
 
 Study: Simple Checkmates: A.J. Gillam
 collections: Simple Checkmates: A. J. Gillam
@@ -2586,6 +2586,10 @@ Study: Three Hundred Chess Games: 1-60
 collections: Three Hundred Chess Game: Siegbert Tarrasch
 Study URL: https://lichess.org/study/PVzIGg2F
 
+Study: Three Hundred Chess Games: 61-120
+collections: Three Hundred Chess Game: Siegbert Tarrasch
+Study URL: https://lichess.org/study/e7ARwPCA
+
 Study: Three Hundred Chess Games: 121-180
 collections: Three Hundred Chess Game: Siegbert Tarrasch
 Study URL: https://lichess.org/study/bELN6Owi
@@ -2597,10 +2601,6 @@ Study URL: https://lichess.org/study/pdteMCe2
 Study: Three Hundred Chess Games: 241-300
 collections: Three Hundred Chess Game: Siegbert Tarrasch
 Study URL: https://lichess.org/study/UQieNXft
-
-Study: Three Hundred Chess Games: 61-120
-collections: Three Hundred Chess Game: Siegbert Tarrasch
-Study URL: https://lichess.org/study/e7ARwPCA
 
 Study: Three Hundred Chess Games: Tarrasch
 collections: Three Hundred Chess Game: Siegbert Tarrasch
@@ -2686,13 +2686,13 @@ Study: Your First Chess Games: 1-60: A.J. Gillam
 collections: Your First Chess Games: A. J. Gillam
 Study URL: https://lichess.org/study/CRx32sYu
 
-Study: Your First Chess Games: 121-169: A.J. Gillam
-collections: Your First Chess Games: A. J. Gillam
-Study URL: https://lichess.org/study/LwLbCqp5
-
 Study: Your First Chess Games: 61-120: A.J. Gillam
 collections: Your First Chess Games: A. J. Gillam
 Study URL: https://lichess.org/study/fQWxP9wS
+
+Study: Your First Chess Games: 121-169: A.J. Gillam
+collections: Your First Chess Games: A. J. Gillam
+Study URL: https://lichess.org/study/LwLbCqp5
 
 Study: Your First Chess Games: A.J. Gillam
 collections: Your First Chess Games: A. J. Gillam

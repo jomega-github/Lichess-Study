@@ -1,9 +1,9 @@
 # Studies Table of Contents for run Intermediate
 
-Filters:
-include_collections: ['Intermediate']
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: ['Intermediate']  
+include_collection_types: []  
+include_study_labels: []  
 include_private: false
 
 Study: Bishop And Pawn Endgames

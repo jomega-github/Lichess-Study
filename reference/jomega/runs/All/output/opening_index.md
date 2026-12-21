@@ -1,9 +1,9 @@
 # Opening Index for run All
 
-Filters:
-include_collections: []
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: []  
+include_collection_types: []  
+include_study_labels: []  
 include_private: true
 
 Note: A "*" indicates that the game is annotated.
