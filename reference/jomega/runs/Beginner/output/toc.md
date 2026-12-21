@@ -1,9 +1,9 @@
 # Studies Table of Contents for run Beginner
 
-Filters:
-include_collections: ['Beginner']
-include_collection_types: []
-include_study_labels: []
+Filters:  
+include_collections: ['Beginner']  
+include_collection_types: []  
+include_study_labels: []  
 include_private: false
 
 Study: Beginner:  Tests
