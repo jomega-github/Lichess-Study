@@ -22,7 +22,7 @@ Appears In:
 
 ## Concept: Advantage Conversion
 
-Aliases: advantage converted, advantages converted, convert the advantage, convert the advantages, transform the advantage, transform the advantages, transformation of advantages, transformed into pressure, transformed the black isolani, transformed the white isolani, transforming a plus, transforming adverse weakness, transforming an isolani, transforming one point into another, transforming the "file"
+Aliases: advantage conversion, advantage converted, advantages converted, convert the advantage, convert the advantages, transform the advantage, transform the advantages, transformation of advantages, transformed into pressure, transformed the black isolani, transformed the white isolani, transforming a plus, transforming adverse weakness, transforming an isolani, transforming one point into another, transforming the "file"
 
 Appears In:
 
@@ -129,7 +129,7 @@ Appears In:
     - Chapter: Liquidation
       - Chapter URL: https://lichess.org/study/mj8UtUBc/z8DTrwhF
       - Found: retreat
-      - All found aliases: center, retreat, tempo, tension, threatened, threatening
+      - All found aliases: center, development, liquidation, retreat, tempo, tension, threatened, threatening
     - Chapter: Advance of the Enemy Center II
       - Chapter URL: https://lichess.org/study/mj8UtUBc/jGBDoZqF
       - Found: retreat
@@ -137,7 +137,7 @@ Appears In:
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: retreat
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -155,7 +155,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: retreats
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/73ZSNhNB
       - Found: retreat
@@ -240,7 +240,7 @@ Appears In:
     - Chapter: Early Queen Development Punished
       - Chapter URL: https://lichess.org/study/BBcV7dAo/eFrb3S63
       - Found: retreat
-      - All found aliases: center, developing, discovered attack, retreat, threatening
+      - All found aliases: center, developing, development, discovered attack, retreat, threatening
 
   - Study: Intermediate: Tactics Internalized: Zwischenzug
     - Study URL: https://lichess.org/study/jV1A3RrM
@@ -254,7 +254,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Found: retreats
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 50
       - Chapter URL: https://lichess.org/study/JRibbCDy/ZblOYswo
       - Found: retreat, retreats
@@ -262,7 +262,7 @@ Appears In:
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Found: retreat, retreated
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
 
   - Study: KIA
     - Study URL: https://lichess.org/study/drEQ8cYo
@@ -365,7 +365,7 @@ Appears In:
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Feature: backward pawn
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -383,7 +383,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: backward pawn
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Backward Pawn
       - Chapter URL: https://lichess.org/study/6AnWFDzO/ZxkBKRAl
       - Feature: backward pawn
@@ -431,7 +431,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Feature: backward pawn
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
 
   - Study: Intermediate: Passed Pawn
     - Study URL: https://lichess.org/study/A0fSLRgx
@@ -516,7 +516,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: active bishops
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
 
   - Study: Intermediate: Minor Pieces
     - Study URL: https://lichess.org/study/HGTQWdMt
@@ -574,18 +574,18 @@ Appears In:
     - Chapter: Zuccaro, Guido - Buglisi, Massimo
       - Chapter URL: https://lichess.org/study/m0LDLCIA/LdQ30Knd
       - Found: bad bishop
-      - All found aliases: bad bishop, monster, pawn chain, plans, threat, threatening
+      - All found aliases: bad bishop, monster pawn, pawn chain, plans, threat, threatening
 
   - Study: Intermediate: Control of the Center
     - Study URL: https://lichess.org/study/mj8UtUBc
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Found: good bishop
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: good bishop
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -599,7 +599,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Found: bad bishop
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Minor Pieces
       - Chapter URL: https://lichess.org/study/6AnWFDzO/5aIf2QWH
       - Found: bad bishop
@@ -619,7 +619,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: bad bishop
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game X
       - Chapter URL: https://lichess.org/study/6AnWFDzO/goy4uaNx
       - Found: good bishop
@@ -662,7 +662,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: good bishop
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Caro-Kann Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/dDVA31U0
       - Found: bad bishop
@@ -734,7 +734,7 @@ Appears In:
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: bishop pair
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Curriculum
     - Study URL: https://lichess.org/study/QjfpcMCD
@@ -767,7 +767,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: bishop pair, two bishops
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/73ZSNhNB
       - Found: bishop pair
@@ -817,7 +817,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: two bishops
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
 
   - Study: Intermediate: Pawn Islands
     - Study URL: https://lichess.org/study/h181m9yo
@@ -849,7 +849,7 @@ Appears In:
     - Chapter: Kingside Attack II
       - Chapter URL: https://lichess.org/study/n6g9kuxT/vjJIRcTP
       - Found: two bishops
-      - All found aliases: greek gift sacrifice, monster, sacrifice, sacrifices, threatened, threatening, two bishops
+      - All found aliases: greek gift sacrifice, monster pawn, sacrifice, sacrifices, threatened, threatening, two bishops
 
   - Study: Non Pawn Endgames
     - Study URL: https://lichess.org/study/DksNR7Bv
@@ -885,7 +885,7 @@ Appears In:
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Found: bishop vs knight
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: Minor Pieces
       - Chapter URL: https://lichess.org/study/6AnWFDzO/5aIf2QWH
       - Found: bishop vs knight, superior minor piece
@@ -944,7 +944,7 @@ Appears In:
     - Chapter: Queen's Gambit – Isolani
       - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
       - Found: blockade
-      - All found aliases: blockade, combination, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
     - Chapter: Queen's Gambit – hanging pawns
       - Chapter URL: https://lichess.org/study/B5upGe9A/RKTpe7x7
       - Found: blockade
@@ -976,7 +976,7 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Found: blockade
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -1064,7 +1064,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Found: blockade
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -1187,7 +1187,7 @@ Appears In:
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Named Mate: box mate
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
 
   - Study: Intermediate: Tactics: Attacking Style
     - Study URL: https://lichess.org/study/JRibbCDy
@@ -1240,7 +1240,7 @@ Appears In:
     - Chapter: Surrender of the Center
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JzuIbLH8
       - Found: evaluation
-      - All found aliases: center, develop, evaluation, mobile, plan, tempi, tempo
+      - All found aliases: center, develop, development, evaluation, mobile, plan, tempi, tempo
 
   - Study: Intermediate: Curriculum
     - Study URL: https://lichess.org/study/QjfpcMCD
@@ -1268,7 +1268,7 @@ Appears In:
     - Chapter: The Powerful Queen
       - Chapter URL: https://lichess.org/study/n6g9kuxT/DlplBokX
       - Found: calculation
-      - All found aliases: calculation, candidate, candidates, fork, is hanging, mating net, restricted, triangulation
+      - All found aliases: calculation, candidate, candidate move, candidates, fork, is hanging, mating net, restricted, triangulation
 
   - Study: Intermediate: Tactics Internalized: Skewer
     - Study URL: https://lichess.org/study/J7mfawNA
@@ -1289,7 +1289,7 @@ Appears In:
     - Chapter: Introduction
       - Chapter URL: https://lichess.org/study/JRibbCDy/sAsdffCJ
       - Found: calculate
-      - All found aliases: calculate, classical school, five principles of chess, material, opposition, scholar's mate
+      - All found aliases: calculate, classical school, development, five principles of chess, material, opposition, scholar's mate
     - Chapter: Attacking Style: Early Queen Attack III
       - Chapter URL: https://lichess.org/study/JRibbCDy/jJmowKfL
       - Found: calculate
@@ -1297,7 +1297,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Found: calculation
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 90
       - Chapter URL: https://lichess.org/study/JRibbCDy/yNfil7qd
       - Found: calculation
@@ -1339,7 +1339,7 @@ Appears In:
 
 ## Concept: Candidate Moves
 
-Aliases: candidate, candidate moves, candidates
+Aliases: candidate, candidate move, candidate moves, candidates
 
 Appears In:
 
@@ -1368,15 +1368,15 @@ Appears In:
     - Study URL: https://lichess.org/study/n6g9kuxT
     - Chapter: The Powerful Queen
       - Chapter URL: https://lichess.org/study/n6g9kuxT/DlplBokX
-      - Found: candidate, candidates
-      - All found aliases: calculation, candidate, candidates, fork, is hanging, mating net, restricted, triangulation
+      - Found: candidate, candidate move, candidates
+      - All found aliases: calculation, candidate, candidate move, candidates, fork, is hanging, mating net, restricted, triangulation
 
   - Study: Intermediate: Tactics Internalized
     - Study URL: https://lichess.org/study/wzFrgluQ
     - Chapter: Pin
       - Chapter URL: https://lichess.org/study/wzFrgluQ/idQPqUJu
-      - Found: candidate
-      - All found aliases: candidate, pin, pinned, pins
+      - Found: candidate move
+      - All found aliases: candidate move, pin, pinned, pins
 
   - Study: Intermediate: Tactics Internalized: Fork
     - Study URL: https://lichess.org/study/eTngPvET
@@ -1411,12 +1411,12 @@ Appears In:
       - All found aliases: candidate moves
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
-      - Found: candidate, candidate moves
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - Found: candidate, candidate move, candidate moves
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Found: candidate, candidate moves
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
 
   - Study: Intermediate: Tactics: Internalized: Decoy
     - Study URL: https://lichess.org/study/P5OwCU9g
@@ -1569,11 +1569,11 @@ Appears In:
     - Chapter: The Benoni
       - Chapter URL: https://lichess.org/study/HU8KOi8j/4bHhN3dh
       - Found: center, controls the center
-      - All found aliases: center, controls the center, cramps, develop, exchanging, formations, majority, pressure, space
+      - All found aliases: center, controls the center, cramps, develop, development, exchanging, formations, majority, pressure, space
     - Chapter: The Benoni d5-Pawn
       - Chapter URL: https://lichess.org/study/HU8KOi8j/WOpminEa
       - Found: center, control the center
-      - All found aliases: center, control the center, outpost, passed pawn, plan, restricting, threat
+      - All found aliases: center, control the center, development, outpost, passed pawn, plan, restricting, threat
     - Chapter: Black's e4 Against The English
       - Chapter URL: https://lichess.org/study/HU8KOi8j/BslGbw3m
       - Found: center control
@@ -1625,11 +1625,11 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Found: center
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
     - Chapter: Pawnless Advance
       - Chapter URL: https://lichess.org/study/mj8UtUBc/IeF75y96
       - Found: center
-      - All found aliases: center, cramped, developed, hypermodern, lose a tempo, mobile, pawnless advance
+      - All found aliases: center, cramped, developed, development, hypermodern, lose a tempo, mobile, pawnless advance
     - Chapter: Advance of the Enemy Center I
       - Chapter URL: https://lichess.org/study/mj8UtUBc/MoivwDl8
       - Found: center
@@ -1641,7 +1641,7 @@ Appears In:
     - Chapter: Liquidation
       - Chapter URL: https://lichess.org/study/mj8UtUBc/z8DTrwhF
       - Found: center
-      - All found aliases: center, retreat, tempo, tension, threatened, threatening
+      - All found aliases: center, development, liquidation, retreat, tempo, tension, threatened, threatening
     - Chapter: Advance of the Enemy Center II
       - Chapter URL: https://lichess.org/study/mj8UtUBc/jGBDoZqF
       - Found: center
@@ -1649,11 +1649,11 @@ Appears In:
     - Chapter: Advance of the Enemy Center III
       - Chapter URL: https://lichess.org/study/mj8UtUBc/8qAUWiNR
       - Found: center
-      - All found aliases: center, material, pin, tempo, threat, threatening
+      - All found aliases: center, development, material, pin, tempo, threat, threatening
     - Chapter: Surrender of the Center
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JzuIbLH8
       - Found: center
-      - All found aliases: center, develop, evaluation, mobile, plan, tempi, tempo
+      - All found aliases: center, develop, development, evaluation, mobile, plan, tempi, tempo
     - Chapter: Black's Attempt at the Danish Reversed
       - Chapter URL: https://lichess.org/study/mj8UtUBc/1bYw8AoQ
       - Found: center
@@ -1661,15 +1661,15 @@ Appears In:
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Found: center
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: center
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: center
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -1683,11 +1683,11 @@ Appears In:
     - Chapter: Speed Chess
       - Chapter URL: https://lichess.org/study/QjfpcMCD/mhGboogI
       - Found: center
-      - All found aliases: center, pinned, pressure, threats
+      - All found aliases: center, development, pinned, pressure, threats
     - Chapter: Opening
       - Chapter URL: https://lichess.org/study/QjfpcMCD/sasUC3zG
       - Found: center
-      - All found aliases: center, closed, counter-attack, pawn structure, pawn structures, plans, rules of thumb, structures
+      - All found aliases: center, closed, counter-attack, development, pawn structure, pawn structures, plans, rules of thumb, structures
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -1709,7 +1709,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Found: center
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Hanging Phalanx
       - Chapter URL: https://lichess.org/study/6AnWFDzO/diGMXHky
       - Found: center
@@ -1729,7 +1729,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: center
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/73ZSNhNB
       - Found: center
@@ -1756,7 +1756,7 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Found: center
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
     - Chapter: Kevitz, Alexander - Kotov, Alexander
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/kGo10UKZ
       - Found: center
@@ -1832,11 +1832,11 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: center
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: center, center control
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Alekhine's Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/cK8j08pK
       - Found: center
@@ -1856,7 +1856,7 @@ Appears In:
     - Chapter: 1.e4 c5: Sicilian Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/wtPDv0Hi
       - Found: center
-      - All found aliases: center, classical school, formation, pawn formations, plans, pressure
+      - All found aliases: center, classical school, development, formation, pawn formations, plans, pressure
     - Chapter: Sicilian Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/lJLctjsk
       - Found: center
@@ -1885,7 +1885,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Found: center
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
 
   - Study: Intermediate: Pawn on Fourth vs. Pawn on Third
     - Study URL: https://lichess.org/study/ahGFC4eY
@@ -1933,7 +1933,7 @@ Appears In:
     - Chapter: Early Queen Development Punished
       - Chapter URL: https://lichess.org/study/BBcV7dAo/eFrb3S63
       - Found: center
-      - All found aliases: center, developing, discovered attack, retreat, threatening
+      - All found aliases: center, developing, development, discovered attack, retreat, threatening
 
   - Study: Intermediate: Tactics Internalized: Zwischenzug
     - Study URL: https://lichess.org/study/jV1A3RrM
@@ -1947,7 +1947,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Found: center
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 10
       - Chapter URL: https://lichess.org/study/JRibbCDy/VdVAOfEL
       - Found: center
@@ -1959,7 +1959,7 @@ Appears In:
     - Chapter: Attacking Style: Level 40
       - Chapter URL: https://lichess.org/study/JRibbCDy/H9sQs3CY
       - Found: center
-      - All found aliases: center, develop, fork, king safety, mobility, planning, plans, threatening
+      - All found aliases: center, develop, development, fork, king safety, mobility, planning, plans, threatening
     - Chapter: Attacking Style: Level 50
       - Chapter URL: https://lichess.org/study/JRibbCDy/ZblOYswo
       - Found: center
@@ -1967,7 +1967,7 @@ Appears In:
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Found: center
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
     - Chapter: Attacking Style: Level 70
       - Chapter URL: https://lichess.org/study/JRibbCDy/K6Ay0PmT
       - Found: center
@@ -2009,7 +2009,7 @@ Appears In:
     - Chapter: Playing the KIA, 1.Nf3
       - Chapter URL: https://lichess.org/study/drEQ8cYo/PbllxPOV
       - Found: center
-      - All found aliases: center, imbalances, initiative, plan, tension, threatening
+      - All found aliases: center, development, imbalances, initiative, plan, tension, threatening
     - Chapter: Playing the KIA, 1.Nf3 Nf6 2.g3 d5
       - Chapter URL: https://lichess.org/study/drEQ8cYo/2c6A9ZSZ
       - Found: center
@@ -2021,7 +2021,7 @@ Appears In:
     - Chapter: Playing the KIA with 1.e4 Connections II
       - Chapter URL: https://lichess.org/study/drEQ8cYo/6ItDtYV4
       - Found: center
-      - All found aliases: center, exchange of, exchange pieces, exchanges, pinning, tempo
+      - All found aliases: center, development, exchange of, exchange pieces, exchanges, pinning, tempo
     - Chapter: KID
       - Chapter URL: https://lichess.org/study/drEQ8cYo/5NIY2tNI
       - Found: center
@@ -2060,7 +2060,7 @@ Appears In:
 
 ## Concept: Centralization
 
-Aliases: centralize, centralized, centralizes, centralizing
+Aliases: centralization, centralize, centralized, centralizes, centralizing
 
 Appears In:
 
@@ -2088,7 +2088,7 @@ Appears In:
 
 ## Concept: Classical School
 
-Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
+Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
 
 Appears In:
 
@@ -2097,7 +2097,7 @@ Appears In:
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: classical school
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -2118,7 +2118,7 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: classical school, classical school's
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
     - Chapter: 1.e4  c6: Caro-Kann Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/1kspONpc
       - Found: classical school
@@ -2126,7 +2126,7 @@ Appears In:
     - Chapter: 1.e4 c5: Sicilian Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/wtPDv0Hi
       - Found: classical school
-      - All found aliases: center, classical school, formation, pawn formations, plans, pressure
+      - All found aliases: center, classical school, development, formation, pawn formations, plans, pressure
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -2140,11 +2140,11 @@ Appears In:
     - Chapter: Introduction
       - Chapter URL: https://lichess.org/study/JRibbCDy/sAsdffCJ
       - Found: classical school
-      - All found aliases: calculate, classical school, five principles of chess, material, opposition, scholar's mate
+      - All found aliases: calculate, classical school, development, five principles of chess, material, opposition, scholar's mate
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Found: classical school
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
 
   - Study: Intermediate: Tests
     - Study URL: https://lichess.org/study/FfDGOzLo
@@ -2263,7 +2263,7 @@ Appears In:
     - Chapter: Opening
       - Chapter URL: https://lichess.org/study/QjfpcMCD/sasUC3zG
       - Found: closed
-      - All found aliases: center, closed, counter-attack, pawn structure, pawn structures, plans, rules of thumb, structures
+      - All found aliases: center, closed, counter-attack, development, pawn structure, pawn structures, plans, rules of thumb, structures
 
   - Study: Intermediate: K and Q Pawns Only Openings
     - Study URL: https://lichess.org/study/vHQMq1gO
@@ -2319,7 +2319,7 @@ Appears In:
     - Chapter: Queen's Gambit – Isolani
       - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
       - Tactical Motif: combination
-      - All found aliases: blockade, combination, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
 
   - Study: Intermediate: Advanced Pawn
     - Study URL: https://lichess.org/study/HU8KOi8j
@@ -2337,7 +2337,7 @@ Appears In:
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Tactical Motif: combination
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
 
   - Study: Intermediate: Curriculum
     - Study URL: https://lichess.org/study/QjfpcMCD
@@ -2358,7 +2358,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Tactical Motif: combination
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
     - Chapter: Raymond Keene - Anthony Miles
       - Chapter URL: https://lichess.org/study/LHmryePD/z2KNlURj
       - Tactical Motif: combination
@@ -2369,7 +2369,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Tactical Motif: combination
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Caro-Kann Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/dDVA31U0
       - Tactical Motif: combination
@@ -2502,7 +2502,7 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: compensation
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -2666,15 +2666,15 @@ Appears In:
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: counter-attack
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Found: counter-attack
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: counterattacks
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -2688,7 +2688,7 @@ Appears In:
     - Chapter: Opening
       - Chapter URL: https://lichess.org/study/QjfpcMCD/sasUC3zG
       - Found: counter-attack
-      - All found aliases: center, closed, counter-attack, pawn structure, pawn structures, plans, rules of thumb, structures
+      - All found aliases: center, closed, counter-attack, development, pawn structure, pawn structures, plans, rules of thumb, structures
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -2798,11 +2798,11 @@ Appears In:
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Found: counter-play
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: counterplay
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -2887,7 +2887,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Found: counter-play
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -2951,7 +2951,7 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Found: counter-play
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
     - Chapter: Mona Lisa
       - Chapter URL: https://lichess.org/study/drEQ8cYo/VjdDOpOG
       - Found: counter-play
@@ -2978,7 +2978,7 @@ Appears In:
 
 ## Concept: Cutting Off the King
 
-Aliases: cut off the black king, cut off the king, cut off the white king, cuts off the black king, cuts off the king, cuts off the white king, king cut off
+Aliases: cut off the black king, cut off the king, cut off the white king, cuts off the black king, cuts off the king, cuts off the white king, cutting off the king, king cut off
 
 Appears In:
 
@@ -3285,16 +3285,34 @@ Appears In:
 
 ## Concept: Development
 
-Aliases: develop, developed, developing, develops, undevelop, undeveloped, undeveloping, undevelops
+Aliases: develop, developed, developing, development, develops, undevelop, undeveloped, undeveloping, undevelops
 
 Appears In:
+
+  - Study: Index of Games for My Courses
+    - Study URL: https://lichess.org/study/ahfHflNX
+    - Chapter: F-
+      - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
+      - Found: development
+      - All found aliases: development, formation, outpost station, trapped piece
+
+  - Study: Intermediate: (Soltis) Pawn Structures
+    - Study URL: https://lichess.org/study/B5upGe9A
+    - Chapter: Queen's Gambit – Isolani
+      - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
+      - Found: development
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
 
   - Study: Intermediate: Advanced Pawn
     - Study URL: https://lichess.org/study/HU8KOi8j
     - Chapter: The Benoni
       - Chapter URL: https://lichess.org/study/HU8KOi8j/4bHhN3dh
-      - Found: develop
-      - All found aliases: center, controls the center, cramps, develop, exchanging, formations, majority, pressure, space
+      - Found: develop, development
+      - All found aliases: center, controls the center, cramps, develop, development, exchanging, formations, majority, pressure, space
+    - Chapter: The Benoni d5-Pawn
+      - Chapter URL: https://lichess.org/study/HU8KOi8j/WOpminEa
+      - Found: development
+      - All found aliases: center, control the center, development, outpost, passed pawn, plan, restricting, threat
     - Chapter: Beliavsky, Alexander G. - Portisch, Lajos
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bddWOEa7
       - Found: develop, developed
@@ -3318,12 +3336,12 @@ Appears In:
     - Study URL: https://lichess.org/study/mj8UtUBc
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
-      - Found: developing
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - Found: developing, development
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
     - Chapter: Pawnless Advance
       - Chapter URL: https://lichess.org/study/mj8UtUBc/IeF75y96
-      - Found: developed
-      - All found aliases: center, cramped, developed, hypermodern, lose a tempo, mobile, pawnless advance
+      - Found: developed, development
+      - All found aliases: center, cramped, developed, development, hypermodern, lose a tempo, mobile, pawnless advance
     - Chapter: Advance of the Enemy Center I
       - Chapter URL: https://lichess.org/study/mj8UtUBc/MoivwDl8
       - Found: developing
@@ -3332,32 +3350,78 @@ Appears In:
       - Chapter URL: https://lichess.org/study/mj8UtUBc/2VtFeXfm
       - Found: developed, developing
       - All found aliases: center, developed, developing, five principles of chess, lose a tempo, maneuver, opposition, plan, principles, space, tarrasch and nimzowitsch, tempi, tempo
+    - Chapter: Liquidation
+      - Chapter URL: https://lichess.org/study/mj8UtUBc/z8DTrwhF
+      - Found: development
+      - All found aliases: center, development, liquidation, retreat, tempo, tension, threatened, threatening
+    - Chapter: Advance of the Enemy Center III
+      - Chapter URL: https://lichess.org/study/mj8UtUBc/8qAUWiNR
+      - Found: development
+      - All found aliases: center, development, material, pin, tempo, threat, threatening
     - Chapter: Surrender of the Center
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JzuIbLH8
-      - Found: develop
-      - All found aliases: center, develop, evaluation, mobile, plan, tempi, tempo
+      - Found: develop, development
+      - All found aliases: center, develop, development, evaluation, mobile, plan, tempi, tempo
+    - Chapter: Blackburne, Joseph Henry  - Steinitz, William
+      - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
+      - Found: development
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
-      - Found: developed
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - Found: developed, development
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
-      - Found: develop
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - Found: develop, development
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
+    - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
+      - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
+      - Found: development
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+
+  - Study: Intermediate: Curriculum
+    - Study URL: https://lichess.org/study/QjfpcMCD
+    - Chapter: Speed Chess
+      - Chapter URL: https://lichess.org/study/QjfpcMCD/mhGboogI
+      - Found: development
+      - All found aliases: center, development, pinned, pressure, threats
+    - Chapter: Opening
+      - Chapter URL: https://lichess.org/study/QjfpcMCD/sasUC3zG
+      - Found: development
+      - All found aliases: center, closed, counter-attack, development, pawn structure, pawn structures, plans, rules of thumb, structures
 
   - Study: Intermediate: Features Determined by Pawn Structure
     - Study URL: https://lichess.org/study/6AnWFDzO
+    - Chapter: Point Count Chess
+      - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
+      - Found: development
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+    - Chapter: Imbalances
+      - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
+      - Found: development
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: Illustrative Game I
       - Chapter URL: https://lichess.org/study/6AnWFDzO/q6MVKDdP
       - Found: developed
       - All found aliases: accumulate small advantages, advanced pawn chain, backward pawns, bad bishop, bishop trapped, bishop vs knight, blockade, cat-and-mouse, chain, developed, discovered attack, doubling, exchange of, exchanging, forks, good bishop, imbalances, isolated, majority, material, outpost station, overloaded, passed pawn, pawn chain, pawn formation, pawn majority, pawn structure, pin, plan, plans, pressure, restrict, rules of thumb, silman imbalances, threat, threatening, trade, transformed, weak pawns
+    - Chapter: Illustrative Game VI
+      - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
+      - Found: development
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
 
   - Study: Intermediate: Hanging Phalanx
     - Study URL: https://lichess.org/study/vJTD9Iyi
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
-      - Found: develop
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - Found: develop, development
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+
+  - Study: Intermediate: Isolated Pawn
+    - Study URL: https://lichess.org/study/LHmryePD
+    - Chapter: Denker, Arnold Sheldon - Siff,  Boris
+      - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
+      - Found: development
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
 
   - Study: Intermediate: K and Q Pawns Only Openings
     - Study URL: https://lichess.org/study/vHQMq1gO
@@ -3370,8 +3434,12 @@ Appears In:
     - Study URL: https://lichess.org/study/hnwliF9Y
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
-      - Found: develops
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - Found: development, develops
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+    - Chapter: Center Counter Example I
+      - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
+      - Found: development
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Alekhine's Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/cK8j08pK
       - Found: developing
@@ -3380,6 +3448,14 @@ Appears In:
       - Chapter URL: https://lichess.org/study/hnwliF9Y/1kspONpc
       - Found: develop
       - All found aliases: center, chain, classical school, develop, double attacking, exchange on, formation, initiative, minority, pawn formation, pawn structure, plan, plans
+    - Chapter: 1.e4 c5: Sicilian Defense
+      - Chapter URL: https://lichess.org/study/hnwliF9Y/wtPDv0Hi
+      - Found: development
+      - All found aliases: center, classical school, development, formation, pawn formations, plans, pressure
+    - Chapter: Colle System I
+      - Chapter URL: https://lichess.org/study/hnwliF9Y/NYVP0Ahd
+      - Found: development
+      - All found aliases: development, simplified
 
   - Study: Intermediate: Passed Pawn
     - Study URL: https://lichess.org/study/A0fSLRgx
@@ -3387,6 +3463,13 @@ Appears In:
       - Chapter URL: https://lichess.org/study/A0fSLRgx/l6kUT5jA
       - Found: develop
       - All found aliases: backward pawn, blockade, blockading, develop, discovered check, evaluate, exchanges, fork, improving the, initiative, majority, overloaded, passed pawn, passer, planning, space, threat, threatening, threats
+
+  - Study: Intermediate: Playing It Out
+    - Study URL: https://lichess.org/study/dHRYxcop
+    - Chapter: Interference III
+      - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
+      - Found: development
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -3414,8 +3497,8 @@ Appears In:
       - All found aliases: developing, fork, material, overloaded, sacrifice, threatening
     - Chapter: Early Queen Development Punished
       - Chapter URL: https://lichess.org/study/BBcV7dAo/eFrb3S63
-      - Found: developing
-      - All found aliases: center, developing, discovered attack, retreat, threatening
+      - Found: developing, development
+      - All found aliases: center, developing, development, discovered attack, retreat, threatening
 
   - Study: Intermediate: Tactics Internalized: Zwischenzug
     - Study URL: https://lichess.org/study/jV1A3RrM
@@ -3426,14 +3509,18 @@ Appears In:
 
   - Study: Intermediate: Tactics: Attacking Style
     - Study URL: https://lichess.org/study/JRibbCDy
+    - Chapter: Introduction
+      - Chapter URL: https://lichess.org/study/JRibbCDy/sAsdffCJ
+      - Found: development
+      - All found aliases: calculate, classical school, development, five principles of chess, material, opposition, scholar's mate
     - Chapter: Attacking Style: Early Queen Attack I
       - Chapter URL: https://lichess.org/study/JRibbCDy/Epl8d6jk
       - Found: developing
       - All found aliases: developing, exchanging, plan, scholar's mate
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
-      - Found: develop, developing, develops
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - Found: develop, developing, development, develops
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 20
       - Chapter URL: https://lichess.org/study/JRibbCDy/m6TW9eW0
       - Found: developed
@@ -3444,12 +3531,12 @@ Appears In:
       - All found aliases: center, decoy, deflects, developed, developing, discovered attack, loose piece
     - Chapter: Attacking Style: Level 40
       - Chapter URL: https://lichess.org/study/JRibbCDy/H9sQs3CY
-      - Found: develop
-      - All found aliases: center, develop, fork, king safety, mobility, planning, plans, threatening
+      - Found: develop, development
+      - All found aliases: center, develop, development, fork, king safety, mobility, planning, plans, threatening
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
-      - Found: develop, developing
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - Found: develop, developing, development
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
 
   - Study: Intermediate: Tests
     - Study URL: https://lichess.org/study/FfDGOzLo
@@ -3464,6 +3551,14 @@ Appears In:
       - Chapter URL: https://lichess.org/study/drEQ8cYo/pbUltOOo
       - Found: developed
       - All found aliases: center, counter-play, developed, discovered attack, good bishop, outpost, pawn chain, pawn structure, pinned, planning, retreat, skewer, threatening
+    - Chapter: Playing the KIA, 1.Nf3
+      - Chapter URL: https://lichess.org/study/drEQ8cYo/PbllxPOV
+      - Found: development
+      - All found aliases: center, development, imbalances, initiative, plan, tension, threatening
+    - Chapter: Playing the KIA with 1.e4 Connections II
+      - Chapter URL: https://lichess.org/study/drEQ8cYo/6ItDtYV4
+      - Found: development
+      - All found aliases: center, development, exchange of, exchange pieces, exchanges, pinning, tempo
 
 
 ## Concept: Discovered Attack
@@ -3491,7 +3586,7 @@ Appears In:
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Tactical Motif: discovered check
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -3535,7 +3630,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Tactical Motif: discovered attack
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
 
   - Study: Intermediate: Opening: Non Rote
     - Study URL: https://lichess.org/study/hnwliF9Y
@@ -3607,7 +3702,7 @@ Appears In:
     - Chapter: Early Queen Development Punished
       - Chapter URL: https://lichess.org/study/BBcV7dAo/eFrb3S63
       - Tactical Motif: discovered attack
-      - All found aliases: center, developing, discovered attack, retreat, threatening
+      - All found aliases: center, developing, development, discovered attack, retreat, threatening
 
   - Study: Intermediate: Tactics Internalized: X-ray
     - Study URL: https://lichess.org/study/QMTZX1y7
@@ -3628,11 +3723,11 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Tactical Motif: discovery
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Tactical Motif: discovered attack, discovered check
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 20
       - Chapter URL: https://lichess.org/study/JRibbCDy/m6TW9eW0
       - Tactical Motif: discovered check
@@ -3700,7 +3795,7 @@ Appears In:
 
 ## Concept: Domination
 
-Aliases: dominate, dominated, dominates, dominating
+Aliases: dominate, dominated, dominates, dominating, domination
 
 Appears In:
 
@@ -3780,7 +3875,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Tactical Motif: double attack
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
 
   - Study: Intermediate: Mobility/Space
     - Study URL: https://lichess.org/study/ELaBTPrk
@@ -3794,7 +3889,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Tactical Motif: double attack
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: 1.e4  c6: Caro-Kann Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/1kspONpc
       - Tactical Motif: double attacking
@@ -3845,11 +3940,11 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Tactical Motif: double attack, double attacks
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Tactical Motif: double attacks
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
 
   - Study: Intermediate: Tests
     - Study URL: https://lichess.org/study/FfDGOzLo
@@ -3895,7 +3990,7 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Tactical Motif: double check
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
 
   - Study: Intermediate: Tactics: Discovered Attack/Check
     - Study URL: https://lichess.org/study/OqvmgOXT
@@ -3987,7 +4082,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: doubled
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Doubled Pawns
       - Chapter URL: https://lichess.org/study/6AnWFDzO/H1R0IX4j
       - Feature: doubled, doubled pawns
@@ -4003,7 +4098,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Feature: doubling, undoubles
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VIII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/PWiwoccT
       - Feature: doubles
@@ -4025,7 +4120,7 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Feature: doubled
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
 
   - Study: Intermediate: Isolated Pawn
     - Study URL: https://lichess.org/study/LHmryePD
@@ -4057,7 +4152,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Feature: undoubled
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -4203,7 +4298,7 @@ Appears In:
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Found: five principles of chess
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
 
   - Study: Intermediate: Tactics I
     - Study URL: https://lichess.org/study/n6g9kuxT
@@ -4221,7 +4316,7 @@ Appears In:
     - Chapter: Introduction
       - Chapter URL: https://lichess.org/study/JRibbCDy/sAsdffCJ
       - Found: five principles of chess
-      - All found aliases: calculate, classical school, five principles of chess, material, opposition, scholar's mate
+      - All found aliases: calculate, classical school, development, five principles of chess, material, opposition, scholar's mate
     - Chapter: Summary
       - Chapter URL: https://lichess.org/study/JRibbCDy/tNtifW2B
       - Found: five principles of chess
@@ -4278,7 +4373,7 @@ Appears In:
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Tactical Motif: fork
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -4329,7 +4424,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Tactical Motif: fork
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Alekhine's Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/cK8j08pK
       - Tactical Motif: fork, forking
@@ -4366,7 +4461,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Tactical Motif: fork, forks
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
     - Chapter: Kingside Attack I
       - Chapter URL: https://lichess.org/study/dHRYxcop/tWHsnFF1
       - Tactical Motif: forks
@@ -4407,7 +4502,7 @@ Appears In:
     - Chapter: The Powerful Queen
       - Chapter URL: https://lichess.org/study/n6g9kuxT/DlplBokX
       - Tactical Motif: fork
-      - All found aliases: calculation, candidate, candidates, fork, is hanging, mating net, restricted, triangulation
+      - All found aliases: calculation, candidate, candidate move, candidates, fork, is hanging, mating net, restricted, triangulation
     - Chapter: Surprise II
       - Chapter URL: https://lichess.org/study/n6g9kuxT/qtIWknaG
       - Tactical Motif: fork
@@ -4496,7 +4591,7 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Tactical Motif: fork
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 10
       - Chapter URL: https://lichess.org/study/JRibbCDy/VdVAOfEL
       - Tactical Motif: fork, forks
@@ -4504,7 +4599,7 @@ Appears In:
     - Chapter: Attacking Style: Level 40
       - Chapter URL: https://lichess.org/study/JRibbCDy/H9sQs3CY
       - Tactical Motif: fork
-      - All found aliases: center, develop, fork, king safety, mobility, planning, plans, threatening
+      - All found aliases: center, develop, development, fork, king safety, mobility, planning, plans, threatening
     - Chapter: Attacking Style: Level 70
       - Chapter URL: https://lichess.org/study/JRibbCDy/K6Ay0PmT
       - Tactical Motif: fork
@@ -4655,7 +4750,7 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Tactical Motif: is hanging, the hanging
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
 
   - Study: Intermediate: Pawn Islands
     - Study URL: https://lichess.org/study/h181m9yo
@@ -4669,7 +4764,7 @@ Appears In:
     - Chapter: The Powerful Queen
       - Chapter URL: https://lichess.org/study/n6g9kuxT/DlplBokX
       - Tactical Motif: is hanging
-      - All found aliases: calculation, candidate, candidates, fork, is hanging, mating net, restricted, triangulation
+      - All found aliases: calculation, candidate, candidate move, candidates, fork, is hanging, mating net, restricted, triangulation
 
   - Study: Intermediate: Tactics: Attacking Style
     - Study URL: https://lichess.org/study/JRibbCDy
@@ -4704,15 +4799,15 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Found: hypermodern
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
     - Chapter: Pawnless Advance
       - Chapter URL: https://lichess.org/study/mj8UtUBc/IeF75y96
       - Found: hypermodern
-      - All found aliases: center, cramped, developed, hypermodern, lose a tempo, mobile, pawnless advance
+      - All found aliases: center, cramped, developed, development, hypermodern, lose a tempo, mobile, pawnless advance
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: hypermodern
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Hanging Phalanx
     - Study URL: https://lichess.org/study/vJTD9Iyi
@@ -4727,14 +4822,14 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Found: hypermodern
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
 
   - Study: Intermediate: Opening: Non Rote
     - Study URL: https://lichess.org/study/hnwliF9Y
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: hypermodern
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
 
   - Study: Intermediate: Tactics Internalized: Trapped Piece
     - Study URL: https://lichess.org/study/BBcV7dAo
@@ -4760,7 +4855,7 @@ Appears In:
 
 ## Concept: Improving the Worst-Placed Piece
 
-Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece
+Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece, improving the worst-placed piece
 
 Appears In:
 
@@ -4769,7 +4864,7 @@ Appears In:
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: improves his
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Outpost Station
     - Study URL: https://lichess.org/study/eUChNfwg
@@ -4825,7 +4920,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Tactical Motif: interference
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Table of Contents
     - Study URL: https://lichess.org/study/jYFVKp2Y
@@ -4980,7 +5075,7 @@ Appears In:
     - Chapter: Queen's Gambit – Isolani
       - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
       - Feature: isolani, isolated pawn
-      - All found aliases: blockade, combination, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
     - Chapter: Queen's Gambit – hanging pawns
       - Chapter URL: https://lichess.org/study/B5upGe9A/RKTpe7x7
       - Feature: isolani
@@ -5021,7 +5116,7 @@ Appears In:
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Feature: isolated
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -5039,7 +5134,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: isolated pawn
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Isolated Pawn
       - Chapter URL: https://lichess.org/study/6AnWFDzO/E1qIQ286
       - Feature: isolated, isolated pawn, isolated pawns
@@ -5084,7 +5179,7 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Feature: isolated, isolated pawns
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
     - Chapter: Kevitz, Alexander - Kotov, Alexander
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/kGo10UKZ
       - Feature: isolated
@@ -5122,7 +5217,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Feature: isolani
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
     - Chapter: Raymond Keene - Anthony Miles
       - Chapter URL: https://lichess.org/study/LHmryePD/z2KNlURj
       - Feature: isolani, isolated pawn
@@ -5166,7 +5261,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Feature: isolated
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
     - Chapter: Capablanca, Jose Raul  - Teichmann, Richard
       - Chapter URL: https://lichess.org/study/h181m9yo/Re6QroZa
       - Feature: isolani
@@ -5177,7 +5272,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Feature: isolated
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -5399,14 +5494,14 @@ Appears In:
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: king is safe
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
 
   - Study: Intermediate: Features Determined by Pawn Structure
     - Study URL: https://lichess.org/study/6AnWFDzO
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Found: king safety
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: King Safety
       - Chapter URL: https://lichess.org/study/6AnWFDzO/U1PAPypP
       - Found: king safety
@@ -5456,7 +5551,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Found: king safety
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 5
       - Chapter URL: https://lichess.org/study/JRibbCDy/u21MELry
       - Found: king safety
@@ -5464,11 +5559,11 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Found: king safety
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 40
       - Chapter URL: https://lichess.org/study/JRibbCDy/H9sQs3CY
       - Found: king safety
-      - All found aliases: center, develop, fork, king safety, mobility, planning, plans, threatening
+      - All found aliases: center, develop, development, fork, king safety, mobility, planning, plans, threatening
     - Chapter: Summary
       - Chapter URL: https://lichess.org/study/JRibbCDy/tNtifW2B
       - Found: king safety
@@ -5512,7 +5607,7 @@ Appears In:
 
 ## Concept: Liquidation
 
-Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
+Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, liquidation, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
 
 Appears In:
 
@@ -5522,6 +5617,17 @@ Appears In:
       - Chapter URL: https://lichess.org/study/l1syl1IJ/sDPFWayO
       - Found: simplifying to
       - All found aliases: backward pawn, bishop pair, blockade, blockades, box mate, closed, counter-attack, counter-play, discovered attack, evaluation, exchange of, exchanges, forking, formation, isolate, knight outpost, majority, not exchange, passed, passed pawn, pawn structure, pinned, plan, planned, retreat, retreating, silman's imbalances, simplifying to, tempi, threat, threatening, trades
+
+  - Study: Intermediate: Control of the Center
+    - Study URL: https://lichess.org/study/mj8UtUBc
+    - Chapter: Liquidation
+      - Chapter URL: https://lichess.org/study/mj8UtUBc/z8DTrwhF
+      - Found: liquidation
+      - All found aliases: center, development, liquidation, retreat, tempo, tension, threatened, threatening
+    - Chapter: Paulsen, Louis  - Anderssen, Adolf
+      - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
+      - Found: liquidation
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -5661,7 +5767,7 @@ Appears In:
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Found: maneuvers
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -5696,7 +5802,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: maneuver
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
 
   - Study: Intermediate: Outpost Station
     - Study URL: https://lichess.org/study/eUChNfwg
@@ -5813,15 +5919,15 @@ Appears In:
     - Chapter: Advance of the Enemy Center III
       - Chapter URL: https://lichess.org/study/mj8UtUBc/8qAUWiNR
       - Found: material
-      - All found aliases: center, material, pin, tempo, threat, threatening
+      - All found aliases: center, development, material, pin, tempo, threat, threatening
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: material
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: material
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Curriculum
     - Study URL: https://lichess.org/study/QjfpcMCD
@@ -5858,11 +5964,11 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Found: material
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Found: material
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: Illustrative Game I
       - Chapter URL: https://lichess.org/study/6AnWFDzO/q6MVKDdP
       - Found: material
@@ -5870,14 +5976,14 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: material
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
 
   - Study: Intermediate: Hanging Phalanx
     - Study URL: https://lichess.org/study/vJTD9Iyi
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Found: material
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
 
   - Study: Intermediate: Isolated Pawn
     - Study URL: https://lichess.org/study/LHmryePD
@@ -5888,7 +5994,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Found: material
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
     - Chapter: Raymond Keene - Anthony Miles
       - Chapter URL: https://lichess.org/study/LHmryePD/z2KNlURj
       - Found: material
@@ -5913,7 +6019,7 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: material
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
 
   - Study: Intermediate: Outpost Station
     - Study URL: https://lichess.org/study/eUChNfwg
@@ -6076,7 +6182,7 @@ Appears In:
     - Chapter: Introduction
       - Chapter URL: https://lichess.org/study/JRibbCDy/sAsdffCJ
       - Found: material
-      - All found aliases: calculate, classical school, five principles of chess, material, opposition, scholar's mate
+      - All found aliases: calculate, classical school, development, five principles of chess, material, opposition, scholar's mate
     - Chapter: Attacking Style: Early Queen Attack III
       - Chapter URL: https://lichess.org/study/JRibbCDy/jJmowKfL
       - Found: material
@@ -6084,7 +6190,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Found: material
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 1
       - Chapter URL: https://lichess.org/study/JRibbCDy/v3IzCXhz
       - Found: material
@@ -6092,7 +6198,7 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Found: material
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 50
       - Chapter URL: https://lichess.org/study/JRibbCDy/ZblOYswo
       - Found: material
@@ -6100,7 +6206,7 @@ Appears In:
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Found: material
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
     - Chapter: Attacking Style: Level 80
       - Chapter URL: https://lichess.org/study/JRibbCDy/TZZSF90s
       - Found: material
@@ -6248,7 +6354,7 @@ Appears In:
     - Chapter: The Powerful Queen
       - Chapter URL: https://lichess.org/study/n6g9kuxT/DlplBokX
       - Tactical Motif: mating net
-      - All found aliases: calculation, candidate, candidates, fork, is hanging, mating net, restricted, triangulation
+      - All found aliases: calculation, candidate, candidate move, candidates, fork, is hanging, mating net, restricted, triangulation
     - Chapter: Surprising Resource
       - Chapter URL: https://lichess.org/study/n6g9kuxT/3uMNcxuZ
       - Tactical Motif: mating net
@@ -6295,7 +6401,7 @@ Appears In:
 
 ## Concept: Monster Pawn
 
-Aliases: monster
+Aliases: monster, monster pawn
 
 Appears In:
 
@@ -6303,29 +6409,29 @@ Appears In:
     - Study URL: https://lichess.org/study/m0LDLCIA
     - Chapter: Zuccaro, Guido - Buglisi, Massimo
       - Chapter URL: https://lichess.org/study/m0LDLCIA/LdQ30Knd
-      - Feature: monster
-      - All found aliases: bad bishop, monster, pawn chain, plans, threat, threatening
+      - Feature: monster pawn
+      - All found aliases: bad bishop, monster pawn, pawn chain, plans, threat, threatening
 
   - Study: Intermediate: Pawn Islands
     - Study URL: https://lichess.org/study/h181m9yo
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
-      - Feature: monster
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - Feature: monster pawn
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
 
   - Study: Intermediate: Tactics I
     - Study URL: https://lichess.org/study/n6g9kuxT
     - Chapter: Kingside Attack II
       - Chapter URL: https://lichess.org/study/n6g9kuxT/vjJIRcTP
-      - Feature: monster
-      - All found aliases: greek gift sacrifice, monster, sacrifice, sacrifices, threatened, threatening, two bishops
+      - Feature: monster pawn
+      - All found aliases: greek gift sacrifice, monster pawn, sacrifice, sacrifices, threatened, threatening, two bishops
 
   - Study: KIA
     - Study URL: https://lichess.org/study/drEQ8cYo
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
-      - Feature: monster
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - Feature: monster pawn
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
 
 
 ## Concept: Named Pawn Feature
@@ -6459,15 +6565,15 @@ Appears In:
     - Chapter: Introduction
       - Chapter URL: https://lichess.org/study/JRibbCDy/sAsdffCJ
       - Found: opposition
-      - All found aliases: calculate, classical school, five principles of chess, material, opposition, scholar's mate
+      - All found aliases: calculate, classical school, development, five principles of chess, material, opposition, scholar's mate
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Found: opposition
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Found: opposition
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
 
   - Study: Intermediate: Tactics: Discovered Attack/Check
     - Study URL: https://lichess.org/study/OqvmgOXT
@@ -6669,7 +6775,7 @@ Appears In:
     - Chapter: F-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
       - Feature: outpost station
-      - All found aliases: formation, outpost station, trapped piece
+      - All found aliases: development, formation, outpost station, trapped piece
     - Chapter: H-
       - Chapter URL: https://lichess.org/study/ahfHflNX/P4BNopnu
       - Feature: outpost station
@@ -6700,7 +6806,7 @@ Appears In:
     - Chapter: Queen's Gambit – Isolani
       - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
       - Feature: outpost
-      - All found aliases: blockade, combination, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
     - Chapter: Panov formation
       - Chapter URL: https://lichess.org/study/B5upGe9A/Y293dN1F
       - Feature: outpost
@@ -6715,7 +6821,7 @@ Appears In:
     - Chapter: The Benoni d5-Pawn
       - Chapter URL: https://lichess.org/study/HU8KOi8j/WOpminEa
       - Feature: outpost
-      - All found aliases: center, control the center, outpost, passed pawn, plan, restricting, threat
+      - All found aliases: center, control the center, development, outpost, passed pawn, plan, restricting, threat
     - Chapter: Nimzowitsch, Aron  - Marshall, Frank James
       - Chapter URL: https://lichess.org/study/HU8KOi8j/ZoSTWNmH
       - Feature: knight outpost
@@ -6751,7 +6857,7 @@ Appears In:
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Feature: outpost
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -6780,7 +6886,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: outpost station
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Outpost Station
       - Chapter URL: https://lichess.org/study/6AnWFDzO/gmUNY3cw
       - Feature: outpost, outpost station
@@ -6800,7 +6906,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Feature: knight outpost, outpost
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VIII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/PWiwoccT
       - Feature: knight outpost, outpost
@@ -7029,7 +7135,7 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Tactical Motif: overworked
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
 
 
 ## Concept: Overprotection
@@ -7050,7 +7156,7 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Found: overprotection
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
 
 
 ## Concept: Passed Pawn
@@ -7110,14 +7216,14 @@ Appears In:
     - Chapter: Queen's Gambit – Isolani
       - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
       - Feature: passed pawn, passer
-      - All found aliases: blockade, combination, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
 
   - Study: Intermediate: Advanced Pawn
     - Study URL: https://lichess.org/study/HU8KOi8j
     - Chapter: The Benoni d5-Pawn
       - Chapter URL: https://lichess.org/study/HU8KOi8j/WOpminEa
       - Feature: passed pawn
-      - All found aliases: center, control the center, outpost, passed pawn, plan, restricting, threat
+      - All found aliases: center, control the center, development, outpost, passed pawn, plan, restricting, threat
     - Chapter: Beliavsky, Alexander G. - Portisch, Lajos
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bddWOEa7
       - Feature: passed, passed pawn, passer
@@ -7161,7 +7267,7 @@ Appears In:
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Feature: passed pawn
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Curriculum
     - Study URL: https://lichess.org/study/QjfpcMCD
@@ -7194,7 +7300,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: passed pawn
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Isolated Pawn
       - Chapter URL: https://lichess.org/study/6AnWFDzO/E1qIQ286
       - Feature: passed pawn
@@ -7222,7 +7328,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Feature: passed
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game XI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/Ky1NhBjD
       - Feature: passed pawn
@@ -7275,7 +7381,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Feature: passed pawn, passer
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
 
   - Study: Intermediate: Minor Pieces
     - Study URL: https://lichess.org/study/HGTQWdMt
@@ -7342,7 +7448,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Feature: passed, passed pawn
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
     - Chapter: Kingside Attack I
       - Chapter URL: https://lichess.org/study/dHRYxcop/tWHsnFF1
       - Feature: passed pawn, passed pawns
@@ -7649,7 +7755,7 @@ Appears In:
     - Chapter: Zuccaro, Guido - Buglisi, Massimo
       - Chapter URL: https://lichess.org/study/m0LDLCIA/LdQ30Knd
       - Feature: pawn chain
-      - All found aliases: bad bishop, monster, pawn chain, plans, threat, threatening
+      - All found aliases: bad bishop, monster pawn, pawn chain, plans, threat, threatening
     - Chapter: Cohn, Erich - Burn, Amos
       - Chapter URL: https://lichess.org/study/m0LDLCIA/SyYQx9lK
       - Feature: chain
@@ -7664,14 +7770,14 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Feature: pawn chain
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
 
   - Study: Intermediate: Features Determined by Pawn Structure
     - Study URL: https://lichess.org/study/6AnWFDzO
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: chain
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Control of the Center
       - Chapter URL: https://lichess.org/study/6AnWFDzO/5xylH7k6
       - Feature: chain
@@ -7691,7 +7797,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Feature: pawn chains
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/73ZSNhNB
       - Feature: chain
@@ -7795,7 +7901,7 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Feature: pawn chain
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
     - Chapter: Playing the KIA, 1.Nf3 Nf6 2.g3 d5
       - Chapter URL: https://lichess.org/study/drEQ8cYo/2c6A9ZSZ
       - Feature: pawn chain
@@ -7838,7 +7944,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Feature: pawn islands
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
     - Chapter: Capablanca, Jose Raul  - Teichmann, Richard
       - Chapter URL: https://lichess.org/study/h181m9yo/Re6QroZa
       - Feature: pawn islands
@@ -7919,7 +8025,7 @@ Appears In:
     - Chapter: The Benoni
       - Chapter URL: https://lichess.org/study/HU8KOi8j/4bHhN3dh
       - Feature: majority
-      - All found aliases: center, controls the center, cramps, develop, exchanging, formations, majority, pressure, space
+      - All found aliases: center, controls the center, cramps, develop, development, exchanging, formations, majority, pressure, space
     - Chapter: Beliavsky, Alexander G. - Portisch, Lajos
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bddWOEa7
       - Feature: majority
@@ -7949,14 +8055,14 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Feature: majority
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
 
   - Study: Intermediate: Features Determined by Pawn Structure
     - Study URL: https://lichess.org/study/6AnWFDzO
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: majority, pawn majority, qualitative pawn majority
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Qualitative Pawn Majority
       - Chapter URL: https://lichess.org/study/6AnWFDzO/q8awK0oW
       - Feature: majority, pawn majority, qualitative pawn majority
@@ -7986,7 +8092,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Feature: pawn majority
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
 
   - Study: Intermediate: Passed Pawn
     - Study URL: https://lichess.org/study/A0fSLRgx
@@ -8163,7 +8269,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Feature: connected passed
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
 
   - Study: Intermediate: Opening: Non Rote
     - Study URL: https://lichess.org/study/hnwliF9Y
@@ -8250,7 +8356,7 @@ Appears In:
     - Chapter: F-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
       - Found: formation
-      - All found aliases: formation, outpost station, trapped piece
+      - All found aliases: development, formation, outpost station, trapped piece
     - Chapter: H-
       - Chapter URL: https://lichess.org/study/ahfHflNX/P4BNopnu
       - Found: pawn structure
@@ -8348,7 +8454,7 @@ Appears In:
     - Chapter: The Benoni
       - Chapter URL: https://lichess.org/study/HU8KOi8j/4bHhN3dh
       - Found: formations
-      - All found aliases: center, controls the center, cramps, develop, exchanging, formations, majority, pressure, space
+      - All found aliases: center, controls the center, cramps, develop, development, exchanging, formations, majority, pressure, space
 
   - Study: Intermediate: Advanced Pawn Chain
     - Study URL: https://lichess.org/study/D2A7wMDE
@@ -8396,7 +8502,7 @@ Appears In:
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: pawn formation
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -8430,7 +8536,7 @@ Appears In:
     - Chapter: Opening
       - Chapter URL: https://lichess.org/study/QjfpcMCD/sasUC3zG
       - Found: pawn structure, pawn structures, structures
-      - All found aliases: center, closed, counter-attack, pawn structure, pawn structures, plans, rules of thumb, structures
+      - All found aliases: center, closed, counter-attack, development, pawn structure, pawn structures, plans, rules of thumb, structures
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -8452,7 +8558,7 @@ Appears In:
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Found: pawn structure
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: Hanging Phalanx
       - Chapter URL: https://lichess.org/study/6AnWFDzO/diGMXHky
       - Found: formation
@@ -8492,7 +8598,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: pawn structure
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
 
   - Study: Intermediate: Half-open File
     - Study URL: https://lichess.org/study/uAoxRRUf
@@ -8629,11 +8735,11 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: formation, pawn structure
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: pawn structure
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: 1.e4  c6: Caro-Kann Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/1kspONpc
       - Found: formation, pawn formation, pawn structure
@@ -8645,7 +8751,7 @@ Appears In:
     - Chapter: 1.e4 c5: Sicilian Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/wtPDv0Hi
       - Found: formation, pawn formations
-      - All found aliases: center, classical school, formation, pawn formations, plans, pressure
+      - All found aliases: center, classical school, development, formation, pawn formations, plans, pressure
     - Chapter: Colle System II
       - Chapter URL: https://lichess.org/study/hnwliF9Y/qpknNItU
       - Found: pawn formation
@@ -8797,7 +8903,7 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Found: formation
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
 
 
 ## Concept: Pawn Structure Transformation
@@ -8825,7 +8931,7 @@ Appears In:
     - Chapter: Liquidation
       - Chapter URL: https://lichess.org/study/mj8UtUBc/z8DTrwhF
       - Feature: tension
-      - All found aliases: center, retreat, tempo, tension, threatened, threatening
+      - All found aliases: center, development, liquidation, retreat, tempo, tension, threatened, threatening
 
   - Study: Intermediate: Hanging Phalanx
     - Study URL: https://lichess.org/study/vJTD9Iyi
@@ -8839,7 +8945,7 @@ Appears In:
     - Chapter: Playing the KIA, 1.Nf3
       - Chapter URL: https://lichess.org/study/drEQ8cYo/PbllxPOV
       - Feature: tension
-      - All found aliases: center, imbalances, initiative, plan, tension, threatening
+      - All found aliases: center, development, imbalances, initiative, plan, tension, threatening
 
 
 ## Concept: Pawn Weakness
@@ -8864,11 +8970,11 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: weak pawns
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Feature: pawn weaknesses
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: Illustrative Game I
       - Chapter URL: https://lichess.org/study/6AnWFDzO/q6MVKDdP
       - Feature: weak pawns
@@ -8922,7 +9028,7 @@ Appears In:
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Feature: weak pawns
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
     - Chapter: Attacking Style: Level 80
       - Chapter URL: https://lichess.org/study/JRibbCDy/TZZSF90s
       - Feature: pawn weaknesses
@@ -8944,7 +9050,7 @@ Appears In:
     - Chapter: Pawnless Advance
       - Chapter URL: https://lichess.org/study/mj8UtUBc/IeF75y96
       - Found: pawnless advance
-      - All found aliases: center, cramped, developed, hypermodern, lose a tempo, mobile, pawnless advance
+      - All found aliases: center, cramped, developed, development, hypermodern, lose a tempo, mobile, pawnless advance
 
 
 ## Concept: Perpetual Check
@@ -8958,7 +9064,7 @@ Appears In:
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Tactical Motif: perpetual check
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -9042,7 +9148,7 @@ Appears In:
     - Chapter: The Benoni d5-Pawn
       - Chapter URL: https://lichess.org/study/HU8KOi8j/WOpminEa
       - Found: restricting
-      - All found aliases: center, control the center, outpost, passed pawn, plan, restricting, threat
+      - All found aliases: center, control the center, development, outpost, passed pawn, plan, restricting, threat
     - Chapter: Beliavsky, Alexander G. - Portisch, Lajos
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bddWOEa7
       - Found: mobilize
@@ -9071,11 +9177,11 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Found: mobility
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
     - Chapter: Pawnless Advance
       - Chapter URL: https://lichess.org/study/mj8UtUBc/IeF75y96
       - Found: mobile
-      - All found aliases: center, cramped, developed, hypermodern, lose a tempo, mobile, pawnless advance
+      - All found aliases: center, cramped, developed, development, hypermodern, lose a tempo, mobile, pawnless advance
     - Chapter: Advance of the Enemy Center II
       - Chapter URL: https://lichess.org/study/mj8UtUBc/jGBDoZqF
       - Found: mobile
@@ -9083,7 +9189,7 @@ Appears In:
     - Chapter: Surrender of the Center
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JzuIbLH8
       - Found: mobile
-      - All found aliases: center, develop, evaluation, mobile, plan, tempi, tempo
+      - All found aliases: center, develop, development, evaluation, mobile, plan, tempi, tempo
     - Chapter: Black's Attempt at the Danish Reversed
       - Chapter URL: https://lichess.org/study/mj8UtUBc/1bYw8AoQ
       - Found: mobile
@@ -9091,7 +9197,7 @@ Appears In:
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Found: mobile
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -9124,7 +9230,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Found: mobile
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Qualitative Pawn Majority
       - Chapter URL: https://lichess.org/study/6AnWFDzO/q8awK0oW
       - Found: mobile
@@ -9213,7 +9319,7 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: mobility
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
 
   - Study: Intermediate: Playing It Out
     - Study URL: https://lichess.org/study/dHRYxcop
@@ -9260,7 +9366,7 @@ Appears In:
     - Chapter: The Powerful Queen
       - Chapter URL: https://lichess.org/study/n6g9kuxT/DlplBokX
       - Found: restricted
-      - All found aliases: calculation, candidate, candidates, fork, is hanging, mating net, restricted, triangulation
+      - All found aliases: calculation, candidate, candidate move, candidates, fork, is hanging, mating net, restricted, triangulation
     - Chapter: Surprise I
       - Chapter URL: https://lichess.org/study/n6g9kuxT/Oc70Ztdg
       - Found: restricting
@@ -9300,7 +9406,7 @@ Appears In:
     - Chapter: Attacking Style: Level 40
       - Chapter URL: https://lichess.org/study/JRibbCDy/H9sQs3CY
       - Found: mobility
-      - All found aliases: center, develop, fork, king safety, mobility, planning, plans, threatening
+      - All found aliases: center, develop, development, fork, king safety, mobility, planning, plans, threatening
     - Chapter: Attacking Style: Level 90
       - Chapter URL: https://lichess.org/study/JRibbCDy/yNfil7qd
       - Found: mobility
@@ -9383,7 +9489,7 @@ Appears In:
 
 ## Concept: Piece Trade
 
-Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, reasonable exchange, the exchanges, trade, traded, trades, trading
+Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, piece trade, reasonable exchange, the exchanges, trade, traded, trades, trading
 
 Appears In:
 
@@ -9458,7 +9564,7 @@ Appears In:
     - Chapter: Queen's Gambit – Isolani
       - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
       - Found: trade
-      - All found aliases: blockade, combination, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
     - Chapter: Closed Sicilian formation
       - Chapter URL: https://lichess.org/study/B5upGe9A/MS57OETV
       - Found: exchanges
@@ -9469,7 +9575,7 @@ Appears In:
     - Chapter: The Benoni
       - Chapter URL: https://lichess.org/study/HU8KOi8j/4bHhN3dh
       - Found: exchanging
-      - All found aliases: center, controls the center, cramps, develop, exchanging, formations, majority, pressure, space
+      - All found aliases: center, controls the center, cramps, develop, development, exchanging, formations, majority, pressure, space
     - Chapter: Beliavsky, Alexander G. - Portisch, Lajos
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bddWOEa7
       - Found: exchanged, exchanging
@@ -9502,19 +9608,19 @@ Appears In:
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: trades
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Found: exchanges
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: exchange on, exchanging
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: exchange pieces
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -9570,7 +9676,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: exchanges
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/73ZSNhNB
       - Found: exchange of, exchanged, exchanges
@@ -9603,7 +9709,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Found: exchanging
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
     - Chapter: Cohn, Erich - Rubinstein, Akiba: Endgame
       - Chapter URL: https://lichess.org/study/LHmryePD/4oWjSUZI
       - Found: exchanged
@@ -9636,7 +9742,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: exchanges
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: 1.e4  c6: Caro-Kann Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/1kspONpc
       - Found: exchange on
@@ -9692,7 +9798,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Found: trade
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -9792,7 +9898,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Found: exchange rules, trade
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 1
       - Chapter URL: https://lichess.org/study/JRibbCDy/v3IzCXhz
       - Found: exchange pieces, not exchange
@@ -9865,7 +9971,7 @@ Appears In:
     - Chapter: Playing the KIA with 1.e4 Connections II
       - Chapter URL: https://lichess.org/study/drEQ8cYo/6ItDtYV4
       - Found: exchange of, exchange pieces, exchanges
-      - All found aliases: center, exchange of, exchange pieces, exchanges, pinning, tempo
+      - All found aliases: center, development, exchange of, exchange pieces, exchanges, pinning, tempo
 
   - Study: Non Pawn Endgames
     - Study URL: https://lichess.org/study/DksNR7Bv
@@ -9897,7 +10003,7 @@ Appears In:
     - Chapter: F-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
       - Tactical Motif: trapped piece
-      - All found aliases: formation, outpost station, trapped piece
+      - All found aliases: development, formation, outpost station, trapped piece
     - Chapter: G-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ve7e5YYi
       - Tactical Motif: trapped piece
@@ -9916,7 +10022,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Tactical Motif: trapped bishop
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
 
   - Study: Intermediate: Table of Contents
     - Study URL: https://lichess.org/study/jYFVKp2Y
@@ -10016,11 +10122,11 @@ Appears In:
     - Chapter: Advance of the Enemy Center III
       - Chapter URL: https://lichess.org/study/mj8UtUBc/8qAUWiNR
       - Tactical Motif: pin
-      - All found aliases: center, material, pin, tempo, threat, threatening
+      - All found aliases: center, development, material, pin, tempo, threat, threatening
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Tactical Motif: pin
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Black's Attempt at the Danish Reversed
       - Chapter URL: https://lichess.org/study/mj8UtUBc/1bYw8AoQ
       - Tactical Motif: pin
@@ -10028,11 +10134,11 @@ Appears In:
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Tactical Motif: pinning, pins
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Tactical Motif: pin
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -10050,7 +10156,7 @@ Appears In:
     - Chapter: Speed Chess
       - Chapter URL: https://lichess.org/study/QjfpcMCD/mhGboogI
       - Tactical Motif: pinned
-      - All found aliases: center, pinned, pressure, threats
+      - All found aliases: center, development, pinned, pressure, threats
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -10090,7 +10196,7 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Tactical Motif: pinned, pinning
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
     - Chapter: Roedl, Ludwig  - Hermann, Hans
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/eO4pUsLd
       - Tactical Motif: pins
@@ -10105,7 +10211,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Tactical Motif: pinned, pinning
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
     - Chapter: Raymond Keene - Anthony Miles
       - Chapter URL: https://lichess.org/study/LHmryePD/z2KNlURj
       - Tactical Motif: pins
@@ -10134,7 +10240,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Tactical Motif: pin, pinned
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Alekhine's Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/cK8j08pK
       - Tactical Motif: pin, pinned, pinning
@@ -10176,7 +10282,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Tactical Motif: pin
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
     - Chapter: Capablanca, Jose Raul  - Teichmann, Richard
       - Chapter URL: https://lichess.org/study/h181m9yo/Re6QroZa
       - Tactical Motif: pin, pinned
@@ -10195,7 +10301,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Tactical Motif: pins
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -10271,7 +10377,7 @@ Appears In:
     - Chapter: Pin
       - Chapter URL: https://lichess.org/study/wzFrgluQ/idQPqUJu
       - Tactical Motif: pin, pinned, pins
-      - All found aliases: candidate, pin, pinned, pins
+      - All found aliases: candidate move, pin, pinned, pins
     - Chapter: Discovered Attack/Check
       - Chapter URL: https://lichess.org/study/wzFrgluQ/h82X8FEC
       - Tactical Motif: pin
@@ -10375,7 +10481,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Tactical Motif: pin, pinned, pinning
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 1
       - Chapter URL: https://lichess.org/study/JRibbCDy/v3IzCXhz
       - Tactical Motif: pinned
@@ -10387,7 +10493,7 @@ Appears In:
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Tactical Motif: pin, pinned
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
     - Chapter: Attacking Style: Level 70
       - Chapter URL: https://lichess.org/study/JRibbCDy/K6Ay0PmT
       - Tactical Motif: pin
@@ -10458,7 +10564,7 @@ Appears In:
     - Chapter: Playing the KIA with 1.e4 Connections II
       - Chapter URL: https://lichess.org/study/drEQ8cYo/6ItDtYV4
       - Tactical Motif: pinning
-      - All found aliases: center, exchange of, exchange pieces, exchanges, pinning, tempo
+      - All found aliases: center, development, exchange of, exchange pieces, exchanges, pinning, tempo
 
   - Study: King and Pawn Endgames I
     - Study URL: https://lichess.org/study/kbSEH1nW
@@ -10557,7 +10663,7 @@ Appears In:
     - Chapter: The Benoni d5-Pawn
       - Chapter URL: https://lichess.org/study/HU8KOi8j/WOpminEa
       - Found: plan
-      - All found aliases: center, control the center, outpost, passed pawn, plan, restricting, threat
+      - All found aliases: center, control the center, development, outpost, passed pawn, plan, restricting, threat
     - Chapter: Capablanca, Jose Raul  - Janowski, David
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bFx12lRE
       - Found: plan
@@ -10587,7 +10693,7 @@ Appears In:
     - Chapter: Zuccaro, Guido - Buglisi, Massimo
       - Chapter URL: https://lichess.org/study/m0LDLCIA/LdQ30Knd
       - Found: plans
-      - All found aliases: bad bishop, monster, pawn chain, plans, threat, threatening
+      - All found aliases: bad bishop, monster pawn, pawn chain, plans, threat, threatening
     - Chapter: Cohn, Erich - Burn, Amos
       - Chapter URL: https://lichess.org/study/m0LDLCIA/SyYQx9lK
       - Found: plan
@@ -10617,15 +10723,15 @@ Appears In:
     - Chapter: Surrender of the Center
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JzuIbLH8
       - Found: plan
-      - All found aliases: center, develop, evaluation, mobile, plan, tempi, tempo
+      - All found aliases: center, develop, development, evaluation, mobile, plan, tempi, tempo
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Found: plan, planned
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: plan
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -10647,7 +10753,7 @@ Appears In:
     - Chapter: Opening
       - Chapter URL: https://lichess.org/study/QjfpcMCD/sasUC3zG
       - Found: plans
-      - All found aliases: center, closed, counter-attack, pawn structure, pawn structures, plans, rules of thumb, structures
+      - All found aliases: center, closed, counter-attack, development, pawn structure, pawn structures, plans, rules of thumb, structures
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -10681,7 +10787,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: plan
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VIII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/PWiwoccT
       - Found: plans
@@ -10735,11 +10841,11 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: plan, planning
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: planned, plans
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: 1.e4  c6: Caro-Kann Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/1kspONpc
       - Found: plan, plans
@@ -10755,7 +10861,7 @@ Appears In:
     - Chapter: 1.e4 c5: Sicilian Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/wtPDv0Hi
       - Found: plans
-      - All found aliases: center, classical school, formation, pawn formations, plans, pressure
+      - All found aliases: center, classical school, development, formation, pawn formations, plans, pressure
     - Chapter: Sicilian Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/lJLctjsk
       - Found: planning
@@ -10784,7 +10890,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Found: plan
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
     - Chapter: An Endgame on the Edge
       - Chapter URL: https://lichess.org/study/h181m9yo/Z1wQFHI7
       - Found: plans
@@ -10811,7 +10917,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Found: plan, plans
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
     - Chapter: Kingside Attack I
       - Chapter URL: https://lichess.org/study/dHRYxcop/tWHsnFF1
       - Found: plan
@@ -10915,7 +11021,7 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Found: plan, plans
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 10
       - Chapter URL: https://lichess.org/study/JRibbCDy/VdVAOfEL
       - Found: plan
@@ -10923,7 +11029,7 @@ Appears In:
     - Chapter: Attacking Style: Level 40
       - Chapter URL: https://lichess.org/study/JRibbCDy/H9sQs3CY
       - Found: planning, plans
-      - All found aliases: center, develop, fork, king safety, mobility, planning, plans, threatening
+      - All found aliases: center, develop, development, fork, king safety, mobility, planning, plans, threatening
     - Chapter: Attacking Style: Level 50
       - Chapter URL: https://lichess.org/study/JRibbCDy/ZblOYswo
       - Found: planning, plans
@@ -10931,7 +11037,7 @@ Appears In:
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Found: plans
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
     - Chapter: Attacking Style: Level 70
       - Chapter URL: https://lichess.org/study/JRibbCDy/K6Ay0PmT
       - Found: plan
@@ -10984,11 +11090,11 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Found: plans
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
     - Chapter: Playing the KIA, 1.Nf3
       - Chapter URL: https://lichess.org/study/drEQ8cYo/PbllxPOV
       - Found: plan
-      - All found aliases: center, imbalances, initiative, plan, tension, threatening
+      - All found aliases: center, development, imbalances, initiative, plan, tension, threatening
 
   - Study: King and Pawn Endgames I
     - Study URL: https://lichess.org/study/kbSEH1nW
@@ -11106,7 +11212,7 @@ Appears In:
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: very flexible
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: KIA
     - Study URL: https://lichess.org/study/drEQ8cYo
@@ -11176,14 +11282,14 @@ Appears In:
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Tactical Motif: removing the guard
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
 
   - Study: Intermediate: Opening: Non Rote
     - Study URL: https://lichess.org/study/hnwliF9Y
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Tactical Motif: removing the defender
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
 
   - Study: Intermediate: Passed Pawn
     - Study URL: https://lichess.org/study/A0fSLRgx
@@ -11222,14 +11328,14 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Found: rooks active
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
 
   - Study: Intermediate: Playing It Out
     - Study URL: https://lichess.org/study/dHRYxcop
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Found: rook active
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Tactics Internalized
     - Study URL: https://lichess.org/study/wzFrgluQ
@@ -11271,7 +11377,7 @@ Appears In:
     - Chapter: Opening
       - Chapter URL: https://lichess.org/study/QjfpcMCD/sasUC3zG
       - Found: rules of thumb
-      - All found aliases: center, closed, counter-attack, pawn structure, pawn structures, plans, rules of thumb, structures
+      - All found aliases: center, closed, counter-attack, development, pawn structure, pawn structures, plans, rules of thumb, structures
 
   - Study: Intermediate: Features Determined by Pawn Structure
     - Study URL: https://lichess.org/study/6AnWFDzO
@@ -11336,7 +11442,7 @@ Appears In:
     - Chapter: Queen's Gambit – Isolani
       - Chapter URL: https://lichess.org/study/B5upGe9A/jm0dkxQD
       - Tactical Motif: sacrificing
-      - All found aliases: blockade, combination, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
+      - All found aliases: blockade, combination, development, isolani, isolated pawn, outpost, passed pawn, passer, sacrificing, trade
 
   - Study: Intermediate: Advanced Pawn
     - Study URL: https://lichess.org/study/HU8KOi8j
@@ -11376,7 +11482,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Tactical Motif: sacrifice
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game XI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/Ky1NhBjD
       - Tactical Motif: sac, sacrifice, sacrifices
@@ -11398,7 +11504,7 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Tactical Motif: sacrifice
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
     - Chapter: Kevitz, Alexander - Kotov, Alexander
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/kGo10UKZ
       - Tactical Motif: sacrificed
@@ -11427,11 +11533,11 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Tactical Motif: sacrifice, sacrificed, sacrificing
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Tactical Motif: sacrifice, sacrifices
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: French Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/bbgxUWMB
       - Tactical Motif: sacrifice
@@ -11468,7 +11574,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Tactical Motif: sacrifice, sacrificed
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Intermediate: Qualitative Pawn Majority
     - Study URL: https://lichess.org/study/InR4tjnm
@@ -11518,7 +11624,7 @@ Appears In:
     - Chapter: Kingside Attack II
       - Chapter URL: https://lichess.org/study/n6g9kuxT/vjJIRcTP
       - Tactical Motif: greek gift sacrifice, sacrifice, sacrifices
-      - All found aliases: greek gift sacrifice, monster, sacrifice, sacrifices, threatened, threatening, two bishops
+      - All found aliases: greek gift sacrifice, monster pawn, sacrifice, sacrifices, threatened, threatening, two bishops
     - Chapter: Kingside Attack III
       - Chapter URL: https://lichess.org/study/n6g9kuxT/juX9cZlg
       - Tactical Motif: sacrifice
@@ -11621,7 +11727,7 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Tactical Motif: sacrifice
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 70
       - Chapter URL: https://lichess.org/study/JRibbCDy/K6Ay0PmT
       - Tactical Motif: sacrifices
@@ -11712,7 +11818,7 @@ Appears In:
     - Chapter: Introduction
       - Chapter URL: https://lichess.org/study/JRibbCDy/sAsdffCJ
       - Named Mate: scholar's mate
-      - All found aliases: calculate, classical school, five principles of chess, material, opposition, scholar's mate
+      - All found aliases: calculate, classical school, development, five principles of chess, material, opposition, scholar's mate
     - Chapter: Attacking Style: Early Queen Attack I
       - Chapter URL: https://lichess.org/study/JRibbCDy/Epl8d6jk
       - Named Mate: scholar's mate
@@ -11752,7 +11858,7 @@ Appears In:
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Found: imbalances, silman imbalance
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: Minor Pieces
       - Chapter URL: https://lichess.org/study/6AnWFDzO/5aIf2QWH
       - Found: silman's imbalances
@@ -11792,7 +11898,7 @@ Appears In:
     - Chapter: Playing the KIA, 1.Nf3
       - Chapter URL: https://lichess.org/study/drEQ8cYo/PbllxPOV
       - Found: imbalances
-      - All found aliases: center, imbalances, initiative, plan, tension, threatening
+      - All found aliases: center, development, imbalances, initiative, plan, tension, threatening
 
 
 ## Concept: Simplification
@@ -11827,11 +11933,11 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: simplification
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Colle System I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/NYVP0Ahd
       - Found: simplified
-      - All found aliases: simplified
+      - All found aliases: development, simplified
 
   - Study: Intermediate: Playing It Out
     - Study URL: https://lichess.org/study/dHRYxcop
@@ -11842,7 +11948,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Found: simplifies
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
 
   - Study: Non Pawn Endgames
     - Study URL: https://lichess.org/study/DksNR7Bv
@@ -11895,7 +12001,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Tactical Motif: skewer, skewers
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
     - Chapter: Kingside Attack I
       - Chapter URL: https://lichess.org/study/dHRYxcop/tWHsnFF1
       - Tactical Motif: skewer, skewers
@@ -12096,7 +12202,7 @@ Appears In:
     - Chapter: The Benoni
       - Chapter URL: https://lichess.org/study/HU8KOi8j/4bHhN3dh
       - Found: cramps, space
-      - All found aliases: center, controls the center, cramps, develop, exchanging, formations, majority, pressure, space
+      - All found aliases: center, controls the center, cramps, develop, development, exchanging, formations, majority, pressure, space
     - Chapter: Beliavsky, Alexander G. - Portisch, Lajos
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bddWOEa7
       - Found: cramped, cramped position, space
@@ -12140,11 +12246,11 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Found: space
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
     - Chapter: Pawnless Advance
       - Chapter URL: https://lichess.org/study/mj8UtUBc/IeF75y96
       - Found: cramped
-      - All found aliases: center, cramped, developed, hypermodern, lose a tempo, mobile, pawnless advance
+      - All found aliases: center, cramped, developed, development, hypermodern, lose a tempo, mobile, pawnless advance
     - Chapter: Tempo Counting in the Opening
       - Chapter URL: https://lichess.org/study/mj8UtUBc/2VtFeXfm
       - Found: space
@@ -12152,15 +12258,15 @@ Appears In:
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: cramped
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Found: cramped
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: cramped
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Cramped Position
     - Study URL: https://lichess.org/study/lmGZTMl3
@@ -12193,11 +12299,11 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Found: cramped position, space
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
     - Chapter: Imbalances
       - Chapter URL: https://lichess.org/study/6AnWFDzO/vZZNFHK7
       - Found: space
-      - All found aliases: bishop vs knight, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
+      - All found aliases: bishop vs knight, development, five principles of chess, imbalances, king safety, material, pawn structure, pawn weaknesses, silman imbalance, space
     - Chapter: Mobility/Space
       - Chapter URL: https://lichess.org/study/6AnWFDzO/oAUFzjiY
       - Found: space
@@ -12312,7 +12418,7 @@ Appears In:
 
 ## Concept: Static vs Dynamic Advantage
 
-Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, transfer the initiative, transfers the initiative
+Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, static vs dynamic advantage, transfer the initiative, transfers the initiative
 
 Appears In:
 
@@ -12344,7 +12450,7 @@ Appears In:
     - Chapter: The Benoni
       - Chapter URL: https://lichess.org/study/HU8KOi8j/4bHhN3dh
       - Found: pressure
-      - All found aliases: center, controls the center, cramps, develop, exchanging, formations, majority, pressure, space
+      - All found aliases: center, controls the center, cramps, develop, development, exchanging, formations, majority, pressure, space
 
   - Study: Intermediate: Advanced Pawn Chain
     - Study URL: https://lichess.org/study/D2A7wMDE
@@ -12365,26 +12471,26 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Found: pressure
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: pressure
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: initiative, pressure
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: initiative
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Curriculum
     - Study URL: https://lichess.org/study/QjfpcMCD
     - Chapter: Speed Chess
       - Chapter URL: https://lichess.org/study/QjfpcMCD/mhGboogI
       - Found: pressure
-      - All found aliases: center, pinned, pressure, threats
+      - All found aliases: center, development, pinned, pressure, threats
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -12406,14 +12512,14 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: initiative
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
 
   - Study: Intermediate: Hanging Phalanx
     - Study URL: https://lichess.org/study/vJTD9Iyi
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Found: pressure
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
 
   - Study: Intermediate: Isolated Pawn
     - Study URL: https://lichess.org/study/LHmryePD
@@ -12434,7 +12540,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: pressure, pressuring
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Alekhine's Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/cK8j08pK
       - Found: pressure
@@ -12454,7 +12560,7 @@ Appears In:
     - Chapter: 1.e4 c5: Sicilian Defense
       - Chapter URL: https://lichess.org/study/hnwliF9Y/wtPDv0Hi
       - Found: pressure
-      - All found aliases: center, classical school, formation, pawn formations, plans, pressure
+      - All found aliases: center, classical school, development, formation, pawn formations, plans, pressure
     - Chapter: Colle, Edgar  - O'Hanlon,  John James
       - Chapter URL: https://lichess.org/study/hnwliF9Y/BxqvKBEP
       - Found: pressure
@@ -12514,7 +12620,7 @@ Appears In:
     - Chapter: Playing the KIA, 1.Nf3
       - Chapter URL: https://lichess.org/study/drEQ8cYo/PbllxPOV
       - Found: initiative
-      - All found aliases: center, imbalances, initiative, plan, tension, threatening
+      - All found aliases: center, development, imbalances, initiative, plan, tension, threatening
     - Chapter: Playing the KIA with 1.e4 Connections I
       - Chapter URL: https://lichess.org/study/drEQ8cYo/a1jIeWZy
       - Found: initiative
@@ -12597,11 +12703,11 @@ Appears In:
     - Chapter: Feud between Tarrasch and Nimzowitsch
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JKMCoqLJ
       - Found: tempo
-      - All found aliases: blockade, center, developing, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
+      - All found aliases: blockade, center, developing, development, hypermodern, majority, mobility, pawn chain, pressure, space, tempo
     - Chapter: Pawnless Advance
       - Chapter URL: https://lichess.org/study/mj8UtUBc/IeF75y96
       - Found: lose a tempo
-      - All found aliases: center, cramped, developed, hypermodern, lose a tempo, mobile, pawnless advance
+      - All found aliases: center, cramped, developed, development, hypermodern, lose a tempo, mobile, pawnless advance
     - Chapter: Advance of the Enemy Center I
       - Chapter URL: https://lichess.org/study/mj8UtUBc/MoivwDl8
       - Found: tempi, tempo
@@ -12613,19 +12719,19 @@ Appears In:
     - Chapter: Liquidation
       - Chapter URL: https://lichess.org/study/mj8UtUBc/z8DTrwhF
       - Found: tempo
-      - All found aliases: center, retreat, tempo, tension, threatened, threatening
+      - All found aliases: center, development, liquidation, retreat, tempo, tension, threatened, threatening
     - Chapter: Advance of the Enemy Center III
       - Chapter URL: https://lichess.org/study/mj8UtUBc/8qAUWiNR
       - Found: tempo
-      - All found aliases: center, material, pin, tempo, threat, threatening
+      - All found aliases: center, development, material, pin, tempo, threat, threatening
     - Chapter: Surrender of the Center
       - Chapter URL: https://lichess.org/study/mj8UtUBc/JzuIbLH8
       - Found: tempi, tempo
-      - All found aliases: center, develop, evaluation, mobile, plan, tempi, tempo
+      - All found aliases: center, develop, development, evaluation, mobile, plan, tempi, tempo
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: tempi
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Black's Attempt at the Danish Reversed
       - Chapter URL: https://lichess.org/study/mj8UtUBc/1bYw8AoQ
       - Found: tempo
@@ -12633,15 +12739,15 @@ Appears In:
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Found: tempo
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
     - Chapter: Nimzowitsch, Aron  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ktx25afY
       - Found: tempo
-      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, good bishop, maneuvers, outpost, tempo
+      - All found aliases: backward pawn, counter-attack, counter-play, cramped, develop, development, good bishop, maneuvers, outpost, tempo
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: tempi, tempo
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -12684,7 +12790,7 @@ Appears In:
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: tempo
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
 
   - Study: Intermediate: Outpost Station
     - Study URL: https://lichess.org/study/eUChNfwg
@@ -12755,11 +12861,11 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Found: tempi
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
     - Chapter: Playing the KIA with 1.e4 Connections II
       - Chapter URL: https://lichess.org/study/drEQ8cYo/6ItDtYV4
       - Found: tempo
-      - All found aliases: center, exchange of, exchange pieces, exchanges, pinning, tempo
+      - All found aliases: center, development, exchange of, exchange pieces, exchanges, pinning, tempo
 
   - Study: Piece Versus Pawns
     - Study URL: https://lichess.org/study/8u8uZ7TC
@@ -12844,7 +12950,7 @@ Appears In:
     - Chapter: The Benoni d5-Pawn
       - Chapter URL: https://lichess.org/study/HU8KOi8j/WOpminEa
       - Found: threat
-      - All found aliases: center, control the center, outpost, passed pawn, plan, restricting, threat
+      - All found aliases: center, control the center, development, outpost, passed pawn, plan, restricting, threat
     - Chapter: Beliavsky, Alexander G. - Portisch, Lajos
       - Chapter URL: https://lichess.org/study/HU8KOi8j/bddWOEa7
       - Found: threatening
@@ -12886,7 +12992,7 @@ Appears In:
     - Chapter: Zuccaro, Guido - Buglisi, Massimo
       - Chapter URL: https://lichess.org/study/m0LDLCIA/LdQ30Knd
       - Found: threat, threatening
-      - All found aliases: bad bishop, monster, pawn chain, plans, threat, threatening
+      - All found aliases: bad bishop, monster pawn, pawn chain, plans, threat, threatening
     - Chapter: Cohn, Erich - Burn, Amos
       - Chapter URL: https://lichess.org/study/m0LDLCIA/SyYQx9lK
       - Found: threatening
@@ -12912,15 +13018,15 @@ Appears In:
     - Chapter: Liquidation
       - Chapter URL: https://lichess.org/study/mj8UtUBc/z8DTrwhF
       - Found: threatened, threatening
-      - All found aliases: center, retreat, tempo, tension, threatened, threatening
+      - All found aliases: center, development, liquidation, retreat, tempo, tension, threatened, threatening
     - Chapter: Advance of the Enemy Center III
       - Chapter URL: https://lichess.org/study/mj8UtUBc/8qAUWiNR
       - Found: threat, threatening
-      - All found aliases: center, material, pin, tempo, threat, threatening
+      - All found aliases: center, development, material, pin, tempo, threat, threatening
     - Chapter: Blackburne, Joseph Henry  - Steinitz, William
       - Chapter URL: https://lichess.org/study/mj8UtUBc/ltjNIriT
       - Found: threatening, threats
-      - All found aliases: counter-attack, cramped, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
+      - All found aliases: counter-attack, cramped, development, discovered check, king is safe, material, pin, pressure, removing the guard, tempi, threatening, threats, trades
     - Chapter: Black's Attempt at the Danish Reversed
       - Chapter URL: https://lichess.org/study/mj8UtUBc/1bYw8AoQ
       - Found: threatening
@@ -12928,22 +13034,22 @@ Appears In:
     - Chapter: Mieses, Jacques - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/sHkiK18m
       - Found: threatening
-      - All found aliases: box mate, center, combination, developed, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
+      - All found aliases: box mate, center, combination, developed, development, exchanges, mobile, pinning, pins, plan, planned, tempo, threatening
     - Chapter: Schiffers, Emmanuel  - Tarrasch, Siegbert
       - Chapter URL: https://lichess.org/study/mj8UtUBc/Sr6jjofy
       - Found: threat, threatened, threatening
-      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
+      - All found aliases: bishop pair, center, classical school, counterattacks, cramped, development, exchange on, exchanging, fork, good bishop, hypermodern, initiative, isolated, pin, plan, pressure, retreat, tempi, tempo, threat, threatened, threatening, very flexible
     - Chapter: Paulsen, Louis  - Anderssen, Adolf
       - Chapter URL: https://lichess.org/study/mj8UtUBc/4iW2IoBY
       - Found: threat, threatening
-      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, material, passed pawn, pawn formation, perpetual check, threat, threatening
+      - All found aliases: center, counterplay, exchange pieces, improves his, initiative, liquidation, material, passed pawn, pawn formation, perpetual check, threat, threatening
 
   - Study: Intermediate: Curriculum
     - Study URL: https://lichess.org/study/QjfpcMCD
     - Chapter: Speed Chess
       - Chapter URL: https://lichess.org/study/QjfpcMCD/mhGboogI
       - Found: threats
-      - All found aliases: center, pinned, pressure, threats
+      - All found aliases: center, development, pinned, pressure, threats
 
   - Study: Intermediate: Doubled Pawns
     - Study URL: https://lichess.org/study/ChLIRMuv
@@ -12989,7 +13095,7 @@ Appears In:
     - Chapter: Illustrative Game VI
       - Chapter URL: https://lichess.org/study/6AnWFDzO/JcqYgepM
       - Found: threat, threatening
-      - All found aliases: active bishops, bad bishop, bishop pair, center, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
+      - All found aliases: active bishops, bad bishop, bishop pair, center, development, doubling, exchanges, initiative, knight outpost, material, outpost, passed, pawn chains, pawn structure, plan, retreats, sacrifice, threat, threatening, trapped bishop, two bishops, undoubles
     - Chapter: Illustrative Game VII
       - Chapter URL: https://lichess.org/study/6AnWFDzO/73ZSNhNB
       - Found: threat, threatened, threatening
@@ -13066,7 +13172,7 @@ Appears In:
     - Chapter: Denker, Arnold Sheldon - Siff,  Boris
       - Chapter URL: https://lichess.org/study/LHmryePD/m1TCnqlb
       - Found: threat, threatening
-      - All found aliases: backward pawn, combination, connected passed, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
+      - All found aliases: backward pawn, combination, connected passed, development, discovered attack, double attack, exchanging, isolani, material, passed pawn, passer, pawn majority, pinned, pinning, threat, threatening
     - Chapter: Raymond Keene - Anthony Miles
       - Chapter URL: https://lichess.org/study/LHmryePD/z2KNlURj
       - Found: threat, threatening
@@ -13098,11 +13204,11 @@ Appears In:
     - Chapter: 1.e4 and Black attacks immediately
       - Chapter URL: https://lichess.org/study/hnwliF9Y/HGF6imYD
       - Found: threat, threatening
-      - All found aliases: center, classical school, classical school's, compensation, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
+      - All found aliases: center, classical school, classical school's, compensation, development, develops, formation, hypermodern, material, mobility, pawn structure, plan, planning, sacrifice, sacrificed, sacrificing, threat, threatening
     - Chapter: Center Counter Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/IG7Kg03C
       - Found: threat, threatening
-      - All found aliases: center, center control, combination, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
+      - All found aliases: center, center control, combination, development, double attack, exchanges, fork, good bishop, maneuver, pawn structure, pin, pinned, planned, plans, pressure, pressuring, removing the defender, sacrifice, sacrifices, simplification, tempo, threat, threatening, two bishops
     - Chapter: Alekhine's Defense Example I
       - Chapter URL: https://lichess.org/study/hnwliF9Y/cK8j08pK
       - Found: threatening
@@ -13175,7 +13281,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Found: threatening, threats
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
     - Chapter: Capablanca, Jose Raul  - Teichmann, Richard
       - Chapter URL: https://lichess.org/study/h181m9yo/Re6QroZa
       - Found: threat, threatened, threatening
@@ -13202,7 +13308,7 @@ Appears In:
     - Chapter: Interference III
       - Chapter URL: https://lichess.org/study/dHRYxcop/iQIkvg8F
       - Found: threatening
-      - All found aliases: blockade, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
+      - All found aliases: blockade, development, fork, forks, interference, isolated, passed, passed pawn, pins, plan, plans, rook active, sacrifice, sacrificed, simplifies, skewer, skewers, threatening, trade
     - Chapter: Kingside Attack I
       - Chapter URL: https://lichess.org/study/dHRYxcop/tWHsnFF1
       - Found: threatening
@@ -13287,7 +13393,7 @@ Appears In:
     - Chapter: Kingside Attack II
       - Chapter URL: https://lichess.org/study/n6g9kuxT/vjJIRcTP
       - Found: threatened, threatening
-      - All found aliases: greek gift sacrifice, monster, sacrifice, sacrifices, threatened, threatening, two bishops
+      - All found aliases: greek gift sacrifice, monster pawn, sacrifice, sacrifices, threatened, threatening, two bishops
     - Chapter: Kingside Attack IV
       - Chapter URL: https://lichess.org/study/n6g9kuxT/pb2ukfM4
       - Found: threat, threatening
@@ -13351,7 +13457,7 @@ Appears In:
     - Chapter: Early Queen Development Punished
       - Chapter URL: https://lichess.org/study/BBcV7dAo/eFrb3S63
       - Found: threatening
-      - All found aliases: center, developing, discovered attack, retreat, threatening
+      - All found aliases: center, developing, development, discovered attack, retreat, threatening
 
   - Study: Intermediate: Tactics Internalized: Windmill
     - Study URL: https://lichess.org/study/ippZXsrW
@@ -13391,7 +13497,7 @@ Appears In:
     - Chapter: Lack of Board Vision II
       - Chapter URL: https://lichess.org/study/JRibbCDy/7qu2XOej
       - Found: threatening
-      - All found aliases: calculation, candidate, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
+      - All found aliases: calculation, candidate, candidate move, candidate moves, center, discovery, exchange rules, king safety, material, pin, pinned, pinning, retreats, threatening, trade
     - Chapter: Attacking Style: Level 1
       - Chapter URL: https://lichess.org/study/JRibbCDy/v3IzCXhz
       - Found: threatening
@@ -13403,7 +13509,7 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Found: threatening
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
     - Chapter: Attacking Style: Level 20
       - Chapter URL: https://lichess.org/study/JRibbCDy/m6TW9eW0
       - Found: threat, threatening
@@ -13411,7 +13517,7 @@ Appears In:
     - Chapter: Attacking Style: Level 40
       - Chapter URL: https://lichess.org/study/JRibbCDy/H9sQs3CY
       - Found: threatening
-      - All found aliases: center, develop, fork, king safety, mobility, planning, plans, threatening
+      - All found aliases: center, develop, development, fork, king safety, mobility, planning, plans, threatening
     - Chapter: Attacking Style: Level 50
       - Chapter URL: https://lichess.org/study/JRibbCDy/ZblOYswo
       - Found: threat, threatening
@@ -13419,7 +13525,7 @@ Appears In:
     - Chapter: Attacking Style: Level 60
       - Chapter URL: https://lichess.org/study/JRibbCDy/VBaEkDCm
       - Found: threatening
-      - All found aliases: candidate, candidate moves, center, develop, developing, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
+      - All found aliases: candidate, candidate moves, center, develop, developing, development, double attacks, material, opposition, pin, pinned, plans, retreat, retreated, threatening, weak pawns
     - Chapter: Attacking Style: Level 70
       - Chapter URL: https://lichess.org/study/JRibbCDy/K6Ay0PmT
       - Found: threat, threatening, threats
@@ -13490,7 +13596,7 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Found: threat, threatening, threats
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
     - Chapter: Mona Lisa
       - Chapter URL: https://lichess.org/study/drEQ8cYo/VjdDOpOG
       - Found: threatening
@@ -13502,7 +13608,7 @@ Appears In:
     - Chapter: Playing the KIA, 1.Nf3
       - Chapter URL: https://lichess.org/study/drEQ8cYo/PbllxPOV
       - Found: threatening
-      - All found aliases: center, imbalances, initiative, plan, tension, threatening
+      - All found aliases: center, development, imbalances, initiative, plan, tension, threatening
     - Chapter: Playing the KIA, 1.Nf3 Nf6 2.g3 d5
       - Chapter URL: https://lichess.org/study/drEQ8cYo/2c6A9ZSZ
       - Found: threatening
@@ -13679,7 +13785,7 @@ Appears In:
     - Chapter: The Powerful Queen
       - Chapter URL: https://lichess.org/study/n6g9kuxT/DlplBokX
       - Found: triangulation
-      - All found aliases: calculation, candidate, candidates, fork, is hanging, mating net, restricted, triangulation
+      - All found aliases: calculation, candidate, candidate move, candidates, fork, is hanging, mating net, restricted, triangulation
 
   - Study: King and Pawn Endgames I
     - Study URL: https://lichess.org/study/kbSEH1nW
@@ -13828,7 +13934,7 @@ Appears In:
     - Chapter: Point Count Chess
       - Chapter URL: https://lichess.org/study/6AnWFDzO/MKNxxAoE
       - Feature: weak squares
-      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
+      - All found aliases: backward pawn, bad bishop, center, chain, cramped position, development, doubled, isolated pawn, majority, material, mobile, outpost station, passed pawn, pawn majority, qualitative pawn majority, space, weak pawns, weak squares
 
   - Study: Intermediate: Weak-square Complex
     - Study URL: https://lichess.org/study/wD1391z2
@@ -13842,7 +13948,7 @@ Appears In:
     - Chapter: Fischer at Sousse
       - Chapter URL: https://lichess.org/study/drEQ8cYo/B4GJXDEG
       - Feature: weak squares
-      - All found aliases: counter-play, formation, monster, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
+      - All found aliases: counter-play, formation, monster pawn, overprotection, overworked, pawn chain, plans, tempi, threat, threatening, threats, weak squares
 
 
 ## Concept: Weakness Creation
@@ -13877,7 +13983,7 @@ Appears In:
     - Chapter: Byrne, Donald  - Fischer, Robert James
       - Chapter URL: https://lichess.org/study/vJTD9Iyi/0wwOVyI4
       - Tactical Motif: windmill
-      - All found aliases: center, develop, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
+      - All found aliases: center, develop, development, doubled, hypermodern, is hanging, isolated, isolated pawns, material, pinned, pinning, pressure, sacrifice, the hanging, windmill
 
   - Study: Intermediate: Table of Contents
     - Study URL: https://lichess.org/study/jYFVKp2Y
@@ -13913,7 +14019,7 @@ Appears In:
     - Chapter: Attacking Style: Level 8
       - Chapter URL: https://lichess.org/study/JRibbCDy/kFRrQllf
       - Tactical Motif: windmill
-      - All found aliases: classical school, develop, developing, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
+      - All found aliases: classical school, develop, developing, development, develops, discovered attack, discovered check, double attack, double attacks, double check, fork, king safety, material, opposition, plan, plans, sacrifice, threatening, windmill
 
 
 ## Concept: X-Ray Attack/Defense
@@ -14024,7 +14130,7 @@ Appears In:
     - Chapter: Capablanca, Jose Raul  - Kupchik, Abraham
       - Chapter URL: https://lichess.org/study/h181m9yo/VduAszof
       - Found: zugzwang
-      - All found aliases: center, counter-play, isolated, monster, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
+      - All found aliases: center, counter-play, isolated, monster pawn, pawn islands, pin, plan, rooks active, threatening, threats, undoubled, zugzwang
     - Chapter: Capablanca, Jose Raul  - Teichmann, Richard
       - Chapter URL: https://lichess.org/study/h181m9yo/Re6QroZa
       - Found: zugzwang

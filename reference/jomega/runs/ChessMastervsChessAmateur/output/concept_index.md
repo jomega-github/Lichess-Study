@@ -21,7 +21,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: accumulation of power, accumulation of tempi
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
 
 
 ## Concept: Backward Move (Retreat)
@@ -35,7 +35,7 @@ Appears In:
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Found: retreated
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 13 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/kxusydZ2
       - Found: retreat
@@ -43,7 +43,7 @@ Appears In:
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Found: retreats
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 16 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C4Qw8FwA
       - Found: retreat
@@ -75,7 +75,7 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Found: bad bishop
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 21 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/JRZ4PTeN
       - Found: bad bishop
@@ -91,11 +91,11 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: strong bishop
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Found: bad bishop, good bishop
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Bishop Pair
@@ -149,7 +149,7 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Found: calculate, evaluation
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 18 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/54jgHTuJ
       - Found: calculate
@@ -174,7 +174,7 @@ Appears In:
 
 ## Concept: Candidate Moves
 
-Aliases: candidate, candidate moves, candidates
+Aliases: candidate, candidate move, candidate moves, candidates
 
 Appears In:
 
@@ -213,27 +213,27 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Found: center
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Found: center
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Found: center
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 9 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/4ZFG5vrW
       - Found: center
-      - All found aliases: center, pinned, tempi, tension, threatening
+      - All found aliases: center, development, pinned, tempi, tension, threatening
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
       - Found: center
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 11 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LlHgKeh7
       - Found: center
-      - All found aliases: center, compensated, developed, mating net, pawn structure, tempi
+      - All found aliases: center, compensated, developed, development, mating net, pawn structure, tempi
     - Chapter: Game 13 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/kxusydZ2
       - Found: center
@@ -265,7 +265,7 @@ Appears In:
     - Chapter: Game 24 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Y8dR0ccX
       - Found: center
-      - All found aliases: center, compensation, deflect, exchanging, threatening
+      - All found aliases: center, compensation, deflect, development, exchanging, threatening
     - Chapter: Game 25 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LqEVSQb9
       - Found: center
@@ -281,11 +281,11 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: center
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Found: center
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Combination
@@ -299,7 +299,7 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Tactical Motif: combination
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 18 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/54jgHTuJ
       - Tactical Motif: combination
@@ -329,11 +329,11 @@ Appears In:
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
       - Found: compensation
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 11 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LlHgKeh7
       - Found: compensated
-      - All found aliases: center, compensated, developed, mating net, pawn structure, tempi
+      - All found aliases: center, compensated, developed, development, mating net, pawn structure, tempi
     - Chapter: Game 20 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/X4QTrDqc
       - Found: compensate
@@ -341,11 +341,11 @@ Appears In:
     - Chapter: Game 24 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Y8dR0ccX
       - Found: compensation
-      - All found aliases: center, compensation, deflect, exchanging, threatening
+      - All found aliases: center, compensation, deflect, development, exchanging, threatening
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: compensation
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
 
 
 ## Concept: Counterattack
@@ -363,7 +363,7 @@ Appears In:
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Found: counterattack
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 22 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/3qQfpFzw
       - Found: counterattack
@@ -399,16 +399,16 @@ Appears In:
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Tactical Motif: deflection
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 24 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Y8dR0ccX
       - Tactical Motif: deflect
-      - All found aliases: center, compensation, deflect, exchanging, threatening
+      - All found aliases: center, compensation, deflect, development, exchanging, threatening
 
 
 ## Concept: Development
 
-Aliases: develop, developed, developing, develops, undevelop, undeveloped, undeveloping, undevelops
+Aliases: develop, developed, developing, development, develops, undevelop, undeveloped, undeveloping, undevelops
 
 Appears In:
 
@@ -418,30 +418,42 @@ Appears In:
       - Chapter URL: https://lichess.org/study/0YKgx0L1/kjOgGtMc
       - Found: developing
       - All found aliases: developing, pin, threatening, threats
+    - Chapter: Game 4 - Amateur vs. Master
+      - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
+      - Found: development
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 6 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/WZeNScKh
       - Found: developing
       - All found aliases: battery, developing, double attack, material, mating net
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
-      - Found: developing
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - Found: developing, development
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
-      - Found: developed
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - Found: developed, development
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+    - Chapter: Game 9 - Amateur vs. Master
+      - Chapter URL: https://lichess.org/study/0YKgx0L1/4ZFG5vrW
+      - Found: development
+      - All found aliases: center, development, pinned, tempi, tension, threatening
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
-      - Found: develop
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - Found: develop, development
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 11 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LlHgKeh7
-      - Found: developed
-      - All found aliases: center, compensated, developed, mating net, pawn structure, tempi
+      - Found: developed, development
+      - All found aliases: center, compensated, developed, development, mating net, pawn structure, tempi
+    - Chapter: Game 14 - Master vs. Amateur
+      - Chapter URL: https://lichess.org/study/0YKgx0L1/jJGKCiKn
+      - Found: development
+      - All found aliases: development, exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
-      - Found: developed, develops
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - Found: developed, development, develops
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 16 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C4Qw8FwA
       - Found: develop, developed, developing
@@ -450,6 +462,10 @@ Appears In:
       - Chapter URL: https://lichess.org/study/0YKgx0L1/3qQfpFzw
       - Found: developing
       - All found aliases: activating the rook, bishop pair, break the pin, center, counterattack, developing, doubling, pin, pinned, plan, pressure, tempo, threatening, tripled pawns, waiting move
+    - Chapter: Game 24 - Master vs. Amateur
+      - Chapter URL: https://lichess.org/study/0YKgx0L1/Y8dR0ccX
+      - Found: development
+      - All found aliases: center, compensation, deflect, development, exchanging, threatening
     - Chapter: Game 25 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LqEVSQb9
       - Found: developing
@@ -458,6 +474,14 @@ Appears In:
       - Chapter URL: https://lichess.org/study/0YKgx0L1/2eihVPGr
       - Found: developing
       - All found aliases: center, center control, developing, discovered check, double check, exchanging, fork, fork trick, in-between move, initiative, loose piece, maneuvering, material, opening lines, opening the position, pin, pinning, pressure, restricting, sacrifice, space, tempi, tempo, tension, threat, transforming
+    - Chapter: Elements per game in CMCA: 11-20
+      - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
+      - Found: development
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+    - Chapter: Elements per game in CMCA: 21-25
+      - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
+      - Found: development
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Discovered Attack
@@ -471,11 +495,11 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Tactical Motif: discovered attack
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Tactical Motif: discovered checks
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Descriptive notation
       - Chapter URL: https://lichess.org/study/0YKgx0L1/IOHsUext
       - Tactical Motif: discovered check
@@ -488,7 +512,7 @@ Appears In:
 
 ## Concept: Domination
 
-Aliases: dominate, dominated, dominates, dominating
+Aliases: dominate, dominated, dominates, dominating, domination
 
 Appears In:
 
@@ -497,7 +521,7 @@ Appears In:
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Found: dominate
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 21 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/JRZ4PTeN
       - Found: dominates
@@ -515,7 +539,7 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Tactical Motif: double attack
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 6 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/WZeNScKh
       - Tactical Motif: double attack
@@ -559,7 +583,7 @@ Appears In:
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Feature: doubled, doubled pawns
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 22 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/3qQfpFzw
       - Feature: doubling, tripled pawns
@@ -603,7 +627,7 @@ Appears In:
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Tactical Motif: fork trick
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 20 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/X4QTrDqc
       - Tactical Motif: forking
@@ -625,12 +649,12 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Tactical Motif: the hanging
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
 
 
 ## Concept: Improving the Worst-Placed Piece
 
-Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece
+Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece, improving the worst-placed piece
 
 Appears In:
 
@@ -671,7 +695,7 @@ Appears In:
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Feature: isolated pawns
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 16 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C4Qw8FwA
       - Feature: isolani
@@ -683,7 +707,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Feature: isolated pawns
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
 
 
 ## Concept: King Safety
@@ -697,7 +721,7 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Found: king is safer
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
 
 
 ## Concept: Knight (Good/Bad)
@@ -716,7 +740,7 @@ Appears In:
 
 ## Concept: Liquidation
 
-Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
+Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, liquidation, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
 
 Appears In:
 
@@ -767,7 +791,7 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Found: material
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 6 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/WZeNScKh
       - Found: material
@@ -775,11 +799,11 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Found: material
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
       - Found: material
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 16 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C4Qw8FwA
       - Found: material
@@ -799,7 +823,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: material
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
 
 
 ## Concept: Mating Net
@@ -817,15 +841,15 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Tactical Motif: mating net
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 11 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LlHgKeh7
       - Tactical Motif: mating net
-      - All found aliases: center, compensated, developed, mating net, pawn structure, tempi
+      - All found aliases: center, compensated, developed, development, mating net, pawn structure, tempi
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Tactical Motif: mating net
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 16 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C4Qw8FwA
       - Tactical Motif: mating net
@@ -833,7 +857,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Tactical Motif: mating net
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Named Pawn Feature
@@ -935,7 +959,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Feature: chain
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Pawn Majority
@@ -967,7 +991,7 @@ Appears In:
     - Chapter: Game 11 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LlHgKeh7
       - Found: pawn structure
-      - All found aliases: center, compensated, developed, mating net, pawn structure, tempi
+      - All found aliases: center, compensated, developed, development, mating net, pawn structure, tempi
     - Chapter: Game 12 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/cnGhvhIE
       - Found: pawn structure
@@ -1011,11 +1035,11 @@ Appears In:
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Feature: tension
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 9 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/4ZFG5vrW
       - Feature: tension
-      - All found aliases: center, pinned, tempi, tension, threatening
+      - All found aliases: center, development, pinned, tempi, tension, threatening
     - Chapter: Game 12 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/cnGhvhIE
       - Feature: tension
@@ -1037,7 +1061,7 @@ Appears In:
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Feature: weak pawns
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
 
 
 ## Concept: Perpetual Check (Positional Context)
@@ -1073,12 +1097,12 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: mobility
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
 
 
 ## Concept: Piece Trade
 
-Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, reasonable exchange, the exchanges, trade, traded, trades, trading
+Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, piece trade, reasonable exchange, the exchanges, trade, traded, trades, trading
 
 Appears In:
 
@@ -1091,7 +1115,7 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Found: trade
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 5 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/dz5XCr8y
       - Found: trade, trading
@@ -1099,11 +1123,11 @@ Appears In:
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Found: traded
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
       - Found: trade
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 12 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/cnGhvhIE
       - Found: exchanged
@@ -1115,11 +1139,11 @@ Appears In:
     - Chapter: Game 14 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/jJGKCiKn
       - Found: exchange of
-      - All found aliases: exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
+      - All found aliases: development, exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Found: exchanges, exchanging
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 18 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/54jgHTuJ
       - Found: exchanging
@@ -1139,7 +1163,7 @@ Appears In:
     - Chapter: Game 24 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Y8dR0ccX
       - Found: exchanging
-      - All found aliases: center, compensation, deflect, exchanging, threatening
+      - All found aliases: center, compensation, deflect, development, exchanging, threatening
     - Chapter: Game 25 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LqEVSQb9
       - Found: exchanged, exchanges, exchanging
@@ -1177,7 +1201,7 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Tactical Motif: pinning
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 5 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/dz5XCr8y
       - Tactical Motif: pin, pins
@@ -1185,15 +1209,15 @@ Appears In:
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Tactical Motif: pin
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 9 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/4ZFG5vrW
       - Tactical Motif: pinned
-      - All found aliases: center, pinned, tempi, tension, threatening
+      - All found aliases: center, development, pinned, tempi, tension, threatening
     - Chapter: Game 14 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/jJGKCiKn
       - Tactical Motif: pinning
-      - All found aliases: exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
+      - All found aliases: development, exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
     - Chapter: Game 20 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/X4QTrDqc
       - Tactical Motif: pin
@@ -1209,7 +1233,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Tactical Motif: pin
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Plan vs Move Distinction
@@ -1243,11 +1267,11 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: planning
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Found: planning
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Rook Activity
@@ -1291,7 +1315,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: rule of thumb
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
 
 
 ## Concept: Sacrifice
@@ -1309,11 +1333,11 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Tactical Motif: sacrifice
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
       - Tactical Motif: sacrifice
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 13 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/kxusydZ2
       - Tactical Motif: sacrifice, sacrifices
@@ -1321,7 +1345,7 @@ Appears In:
     - Chapter: Game 14 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/jJGKCiKn
       - Tactical Motif: sacrifice, sacrificed, sacrifices
-      - All found aliases: exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
+      - All found aliases: development, exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
     - Chapter: Game 16 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C4Qw8FwA
       - Tactical Motif: sacrifices
@@ -1337,11 +1361,11 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Tactical Motif: sacrifice
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Tactical Motif: sacrifice
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Scholar's Mate
@@ -1355,7 +1379,7 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Named Mate: scholar's mate
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
 
 
 ## Concept: Space
@@ -1381,12 +1405,12 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: space
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
 
 
 ## Concept: Static vs Dynamic Advantage
 
-Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, transfer the initiative, transfers the initiative
+Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, static vs dynamic advantage, transfer the initiative, transfers the initiative
 
 Appears In:
 
@@ -1395,15 +1419,15 @@ Appears In:
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Found: initiative
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 14 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/jJGKCiKn
       - Found: pressure
-      - All found aliases: exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
+      - All found aliases: development, exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Found: initiative
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 21 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/JRZ4PTeN
       - Found: pressure
@@ -1431,11 +1455,11 @@ Appears In:
     - Chapter: Elements per game in CMCA: 11-20
       - Chapter URL: https://lichess.org/study/0YKgx0L1/fzZx3VLo
       - Found: pressure
-      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
+      - All found aliases: accumulation of power, accumulation of tempi, center, compensation, development, isolated pawns, material, mobility, planning, pressure, rule of thumb, sacrifice, space, strong bishop
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Found: pressure
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Tempo
@@ -1453,19 +1477,19 @@ Appears In:
     - Chapter: Game 9 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/4ZFG5vrW
       - Found: tempi
-      - All found aliases: center, pinned, tempi, tension, threatening
+      - All found aliases: center, development, pinned, tempi, tension, threatening
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
       - Found: tempi, tempo
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 11 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LlHgKeh7
       - Found: tempi
-      - All found aliases: center, compensated, developed, mating net, pawn structure, tempi
+      - All found aliases: center, compensated, developed, development, mating net, pawn structure, tempi
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Found: tempi, tempo
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 19 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/unqa17GD
       - Found: tempi
@@ -1485,7 +1509,7 @@ Appears In:
     - Chapter: Elements per game in CMCA: 21-25
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C6QxF4v0
       - Found: tempo
-      - All found aliases: bad bishop, center, chain, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
+      - All found aliases: bad bishop, center, chain, development, good bishop, mating net, pin, planning, pressure, sacrifice, tempo
 
 
 ## Concept: Threat
@@ -1511,7 +1535,7 @@ Appears In:
     - Chapter: Game 4 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Vw5VpUf5
       - Found: threaten, threatening
-      - All found aliases: bad bishop, center, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
+      - All found aliases: bad bishop, center, development, discovered attack, double attack, material, pinning, the hanging, threaten, threatening, trade
     - Chapter: Game 5 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/dz5XCr8y
       - Found: threatening
@@ -1519,19 +1543,19 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Found: threatening, threats
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
     - Chapter: Game 8 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Rohs4vTT
       - Found: threat, threatening
-      - All found aliases: center, deflection, developed, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
+      - All found aliases: center, deflection, developed, development, fork trick, initiative, pin, retreated, tension, threat, threatening, traded
     - Chapter: Game 9 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/4ZFG5vrW
       - Found: threatening
-      - All found aliases: center, pinned, tempi, tension, threatening
+      - All found aliases: center, development, pinned, tempi, tension, threatening
     - Chapter: Game 10 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/mpAyRBgr
       - Found: threatening, threats
-      - All found aliases: center, compensation, develop, material, sacrifice, tempi, tempo, threatening, threats, trade
+      - All found aliases: center, compensation, develop, development, material, sacrifice, tempi, tempo, threatening, threats, trade
     - Chapter: Game 12 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/cnGhvhIE
       - Found: threatening
@@ -1539,11 +1563,11 @@ Appears In:
     - Chapter: Game 14 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/jJGKCiKn
       - Found: threatening
-      - All found aliases: exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
+      - All found aliases: development, exchange of, pinning, pressure, sacrifice, sacrificed, sacrifices, threatening
     - Chapter: Game 15 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/8Y81ltc3
       - Found: threat, threatening
-      - All found aliases: counterattack, developed, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
+      - All found aliases: counterattack, developed, development, develops, dominate, doubled, doubled pawns, exchanges, exchanging, initiative, isolated pawns, mating net, retreats, tempi, tempo, threat, threatening, weak pawns
     - Chapter: Game 16 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/C4Qw8FwA
       - Found: threat, threatening
@@ -1571,7 +1595,7 @@ Appears In:
     - Chapter: Game 24 - Master vs. Amateur
       - Chapter URL: https://lichess.org/study/0YKgx0L1/Y8dR0ccX
       - Found: threatening
-      - All found aliases: center, compensation, deflect, exchanging, threatening
+      - All found aliases: center, compensation, deflect, development, exchanging, threatening
     - Chapter: Game 25 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/LqEVSQb9
       - Found: threatening, threats
@@ -1621,7 +1645,7 @@ Appears In:
     - Chapter: Game 7 - Amateur vs. Master
       - Chapter URL: https://lichess.org/study/0YKgx0L1/ecDYTHpX
       - Tactical Motif: windmill
-      - All found aliases: calculate, center, combination, developing, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
+      - All found aliases: calculate, center, combination, developing, development, discovered checks, evaluation, king is safer, material, mating net, sacrifice, scholar's mate, threatening, threats, windmill
 
 
 ## Concept: Zugzwang

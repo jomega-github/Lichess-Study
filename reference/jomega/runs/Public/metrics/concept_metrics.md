@@ -2,7 +2,7 @@
 
 | Concept | Studies | Chapters |
 |---------|---------|----------|
-| **Concepts** | **4679** | **13570** |
+| **Concepts** | **4716** | **13747** |
 | Accumulate Small Advantages | 10 | 15 |
 | Advantage Conversion | 3 | 5 |
 | Anastasia's Mate | 8 | 12 |
@@ -29,7 +29,7 @@
 | Candidate Moves | 53 | 139 |
 | Cat-and-Mouse Technique | 9 | 11 |
 | Center Control | 176 | 801 |
-| Centralization | 18 | 38 |
+| Centralization | 21 | 45 |
 | Classical School | 45 | 74 |
 | Clearance | 23 | 29 |
 | Closed Position | 56 | 151 |
@@ -48,9 +48,9 @@
 | David and Goliath Mate | 2 | 2 |
 | Decoy | 35 | 60 |
 | Deflection | 32 | 59 |
-| Development | 101 | 352 |
+| Development | 124 | 504 |
 | Discovered Attack | 60 | 157 |
-| Domination | 19 | 28 |
+| Domination | 24 | 37 |
 | Double Attack | 53 | 88 |
 | Double Bishop Mate | 1 | 2 |
 | Double Check | 25 | 32 |
@@ -77,7 +77,7 @@
 | King Safety | 39 | 80 |
 | Knight (Good/Bad) | 8 | 13 |
 | Legal's Mate | 5 | 19 |
-| Liquidation | 23 | 30 |
+| Liquidation | 29 | 39 |
 | Lolli's Mate | 4 | 4 |
 | Loose Piece | 13 | 16 |
 | Lucena Position | 4 | 11 |
@@ -191,6 +191,7 @@ All concepts have at least one hit.
 
 | Alias | Hits |
 |-------|------|
+| advantage conversion | 0 |
 | advantage converted | 0 |
 | advantages converted | 0 |
 | convert the advantage | 0 |
@@ -208,6 +209,7 @@ All concepts have at least one hit.
 | transforming the "file" | 0 |
 
 ### Aliases With No Hits
+- advantage conversion
 - advantage converted
 - advantages converted
 - convert the advantage
@@ -473,7 +475,8 @@ All aliases have at least one hit.
 
 | Alias | Hits |
 |-------|------|
-| candidate | 85 |
+| candidate | 74 |
+| candidate move | 15 |
 | candidate moves | 53 |
 | candidates | 47 |
 
@@ -508,6 +511,7 @@ All aliases have at least one hit.
 
 | Alias | Hits |
 |-------|------|
+| centralization | 10 |
 | centralize | 4 |
 | centralized | 23 |
 | centralizes | 6 |
@@ -535,7 +539,6 @@ All aliases have at least one hit.
 | classical or hypermodern | 0 |
 | classical pawn | 3 |
 | classical response | 5 |
-| classical school | 46 |
 | classical school | 46 |
 | classical school's | 11 |
 | classical sequence | 5 |
@@ -713,12 +716,14 @@ All aliases have at least one hit.
 | cuts off the black king | 2 |
 | cuts off the king | 0 |
 | cuts off the white king | 1 |
+| cutting off the king | 0 |
 | king cut off | 5 |
 
 ### Aliases With No Hits
 - cut off the king
 - cut off the white king
 - cuts off the king
+- cutting off the king
 
 ## Damiano's Mate
 
@@ -771,6 +776,7 @@ All aliases have at least one hit.
 | develop | 147 |
 | developed | 155 |
 | developing | 128 |
+| development | 262 |
 | develops | 96 |
 | undevelop | 0 |
 | undeveloped | 7 |
@@ -811,6 +817,7 @@ All aliases have at least one hit.
 | dominated | 2 |
 | dominates | 4 |
 | dominating | 11 |
+| domination | 10 |
 
 ### Aliases With No Hits
 All aliases have at least one hit.
@@ -1017,6 +1024,7 @@ All aliases have at least one hit.
 | improving moves | 1 |
 | improving the | 8 |
 | improving the worst piece | 0 |
+| improving the worst-placed piece | 0 |
 
 ### Aliases With No Hits
 - improve the worst piece
@@ -1025,6 +1033,7 @@ All aliases have at least one hit.
 - improving her
 - improving move
 - improving the worst piece
+- improving the worst-placed piece
 
 ## Interference
 
@@ -1158,6 +1167,7 @@ All aliases have at least one hit.
 | liquidated | 2 |
 | liquidates | 3 |
 | liquidating | 0 |
+| liquidation | 10 |
 | now simplify | 1 |
 | purposefully simplifying | 0 |
 | simplify into | 0 |
@@ -1263,7 +1273,8 @@ All aliases have at least one hit.
 
 | Alias | Hits |
 |-------|------|
-| monster | 12 |
+| monster | 5 |
+| monster pawn | 8 |
 
 ### Aliases With No Hits
 All aliases have at least one hit.
@@ -1627,7 +1638,8 @@ All aliases have at least one hit.
 |-------|------|
 | coordinate the pieces | 0 |
 | coordinated pieces | 0 |
-| coordination | 3 |
+| coordination | 2 |
+| piece coordination | 1 |
 
 ### Aliases With No Hits
 - coordinate the pieces
@@ -1645,6 +1657,7 @@ All aliases have at least one hit.
 | exchanges | 163 |
 | exchanging | 98 |
 | not exchange | 23 |
+| piece trade | 0 |
 | reasonable exchange | 1 |
 | the exchanges | 27 |
 | trade | 179 |
@@ -1653,7 +1666,7 @@ All aliases have at least one hit.
 | trading | 82 |
 
 ### Aliases With No Hits
-All aliases have at least one hit.
+- piece trade
 
 ## Piece Trapped
 
@@ -2050,12 +2063,14 @@ All aliases have at least one hit.
 | pressuring | 15 |
 | seize the initiative | 3 |
 | static advantage | 1 |
+| static vs dynamic advantage | 0 |
 | transfer the initiative | 0 |
 | transfers the initiative | 0 |
 
 ### Aliases With No Hits
 - dynamic advantage
 - pressured
+- static vs dynamic advantage
 - transfer the initiative
 - transfers the initiative
 

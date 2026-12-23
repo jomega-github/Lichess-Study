@@ -2,7 +2,7 @@
 
 | Concept | Studies | Chapters |
 |---------|---------|----------|
-| **Concepts** | **127** | **400** |
+| **Concepts** | **127** | **402** |
 | Accumulate Small Advantages | 0 | 0 |
 | Advantage Conversion | 0 | 0 |
 | Anastasia's Mate | 0 | 0 |
@@ -48,7 +48,7 @@
 | David and Goliath Mate | 0 | 0 |
 | Decoy | 0 | 0 |
 | Deflection | 0 | 0 |
-| Development | 2 | 5 |
+| Development | 2 | 7 |
 | Discovered Attack | 0 | 0 |
 | Domination | 1 | 1 |
 | Double Attack | 0 | 0 |
@@ -312,6 +312,7 @@
 
 | Alias | Hits |
 |-------|------|
+| advantage conversion | 0 |
 | advantage converted | 0 |
 | advantages converted | 0 |
 | convert the advantage | 0 |
@@ -329,6 +330,7 @@
 | transforming the "file" | 0 |
 
 ### Aliases With No Hits
+- advantage conversion
 - advantage converted
 - advantages converted
 - convert the advantage
@@ -638,11 +640,13 @@
 | Alias | Hits |
 |-------|------|
 | candidate | 0 |
+| candidate move | 0 |
 | candidate moves | 0 |
 | candidates | 0 |
 
 ### Aliases With No Hits
 - candidate
+- candidate move
 - candidate moves
 - candidates
 
@@ -678,12 +682,14 @@
 
 | Alias | Hits |
 |-------|------|
+| centralization | 0 |
 | centralize | 0 |
 | centralized | 0 |
 | centralizes | 0 |
 | centralizing | 0 |
 
 ### Aliases With No Hits
+- centralization
 - centralize
 - centralized
 - centralizes
@@ -708,7 +714,6 @@
 | classical or hypermodern | 0 |
 | classical pawn | 0 |
 | classical response | 0 |
-| classical school | 0 |
 | classical school | 0 |
 | classical school's | 0 |
 | classical sequence | 0 |
@@ -922,6 +927,7 @@
 | cuts off the black king | 0 |
 | cuts off the king | 0 |
 | cuts off the white king | 0 |
+| cutting off the king | 0 |
 | king cut off | 0 |
 
 ### Aliases With No Hits
@@ -931,6 +937,7 @@
 - cuts off the black king
 - cuts off the king
 - cuts off the white king
+- cutting off the king
 - king cut off
 
 ## Damiano's Mate
@@ -992,6 +999,7 @@
 | develop | 2 |
 | developed | 2 |
 | developing | 0 |
+| development | 2 |
 | develops | 2 |
 | undevelop | 0 |
 | undeveloped | 0 |
@@ -1040,11 +1048,13 @@
 | dominated | 0 |
 | dominates | 0 |
 | dominating | 0 |
+| domination | 0 |
 
 ### Aliases With No Hits
 - dominated
 - dominates
 - dominating
+- domination
 
 ## Double Attack
 
@@ -1283,6 +1293,7 @@
 | improving moves | 0 |
 | improving the | 0 |
 | improving the worst piece | 0 |
+| improving the worst-placed piece | 0 |
 
 ### Aliases With No Hits
 - improve the worst piece
@@ -1298,6 +1309,7 @@
 - improving moves
 - improving the
 - improving the worst piece
+- improving the worst-placed piece
 
 ## Interference
 
@@ -1454,6 +1466,7 @@
 | liquidated | 0 |
 | liquidates | 0 |
 | liquidating | 0 |
+| liquidation | 0 |
 | now simplify | 0 |
 | purposefully simplifying | 0 |
 | simplify into | 0 |
@@ -1476,6 +1489,7 @@
 - liquidated
 - liquidates
 - liquidating
+- liquidation
 - now simplify
 - purposefully simplifying
 - simplify into
@@ -1574,9 +1588,11 @@
 | Alias | Hits |
 |-------|------|
 | monster | 0 |
+| monster pawn | 0 |
 
 ### Aliases With No Hits
 - monster
+- monster pawn
 
 ## Morphy's Mate
 
@@ -1989,11 +2005,13 @@ All aliases have at least one hit.
 | coordinate the pieces | 0 |
 | coordinated pieces | 0 |
 | coordination | 0 |
+| piece coordination | 0 |
 
 ### Aliases With No Hits
 - coordinate the pieces
 - coordinated pieces
 - coordination
+- piece coordination
 
 ## Piece Trade
 
@@ -2007,6 +2025,7 @@ All aliases have at least one hit.
 | exchanges | 2 |
 | exchanging | 1 |
 | not exchange | 0 |
+| piece trade | 0 |
 | reasonable exchange | 0 |
 | the exchanges | 0 |
 | trade | 15 |
@@ -2020,6 +2039,7 @@ All aliases have at least one hit.
 - exchange rules
 - exchanged
 - not exchange
+- piece trade
 - reasonable exchange
 - the exchanges
 
@@ -2494,6 +2514,7 @@ All aliases have at least one hit.
 | pressuring | 1 |
 | seize the initiative | 0 |
 | static advantage | 0 |
+| static vs dynamic advantage | 0 |
 | transfer the initiative | 0 |
 | transfers the initiative | 0 |
 
@@ -2503,6 +2524,7 @@ All aliases have at least one hit.
 - pressures
 - seize the initiative
 - static advantage
+- static vs dynamic advantage
 - transfer the initiative
 - transfers the initiative
 

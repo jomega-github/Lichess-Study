@@ -124,14 +124,14 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Feature: backwardness
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IV
     - Study URL: https://lichess.org/study/izyugXAJ
     - Chapter: Chapter IV Pawns and Knights
       - Chapter URL: https://lichess.org/study/izyugXAJ/MEO8y8OG
       - Feature: backwardness
-      - All found aliases: backwardness, centralized, doubling, mobility, outpost, pawn structures
+      - All found aliases: backwardness, centralization, centralized, doubling, mobility, outpost, pawn structures
     - Chapter: Position from Section 1
       - Chapter URL: https://lichess.org/study/izyugXAJ/ioxbC1rN
       - Feature: backwardness
@@ -161,7 +161,7 @@ Appears In:
     - Chapter: Diagram 114: The French formation expanded: Liberation lever urgent
       - Chapter URL: https://lichess.org/study/mGhYXeXs/0BwcuLGB
       - Feature: backwardness
-      - All found aliases: backwardness, candidate, exchanges, formation, pressure, threat
+      - All found aliases: backwardness, candidate, development, exchanges, formation, pressure, threat
     - Chapter: Diagram 124: The Boleslavsky wall: Kings Indian jump formation
       - Chapter URL: https://lichess.org/study/mGhYXeXs/wjD5kEyz
       - Feature: backwardness
@@ -172,7 +172,7 @@ Appears In:
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Feature: backwardness
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
     - Chapter: Brief survey of Franco formations from Ram system of the French
       - Chapter URL: https://lichess.org/study/rzdDzNB4/G9jAVBdy
       - Feature: backwardness
@@ -187,7 +187,7 @@ Appears In:
     - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
       - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
       - Feature: backwardness
-      - All found aliases: backwardness, closed, connected passed, formation, majority, sacrifice, space
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
     - Chapter: Diagram 145: Winning advantage for White: But beware of the twin-lock
       - Chapter URL: https://lichess.org/study/fxEOlxbq/cvK79ZeH
       - Feature: backwardness
@@ -243,7 +243,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Found: active bishop
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Top Study
     - Study URL: https://lichess.org/study/XUdwFcK6
@@ -335,7 +335,7 @@ Appears In:
     - Chapter: Diagram 91: A dream comes true: White brings a Knight to d5
       - Chapter URL: https://lichess.org/study/izyugXAJ/XZHMcNlg
       - Found: bad bishop, good bishop
-      - All found aliases: bad bishop, good bishop, sacrifice
+      - All found aliases: bad bishop, centralization, good bishop, sacrifice
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IX
     - Study URL: https://lichess.org/study/xG5sFI6f
@@ -371,7 +371,7 @@ Appears In:
     - Chapter: Section 2: The Benoni Major c4, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/YVyUSfPU
       - Found: bad bishop
-      - All found aliases: bad bishop, center, dominating, exchange of, formation, space
+      - All found aliases: bad bishop, center, development, dominating, exchange of, formation, space
     - Chapter: Diagram 159: Consequences of 4...c5? showing
       - Chapter URL: https://lichess.org/study/eD6ECZu4/aTmrWjUQ
       - Found: bad bishop, good bishop
@@ -379,7 +379,7 @@ Appears In:
     - Chapter: Diagram 161: Delayed Benoni Major
       - Chapter URL: https://lichess.org/study/eD6ECZu4/Bsh6q4Jf
       - Found: good bishop
-      - All found aliases: exchange of, good bishop, initiative, not exchange, threatening, trading
+      - All found aliases: development, exchange of, good bishop, initiative, not exchange, threatening, trading
     - Chapter: Ivkov, Boris - Bisguier, Arthur, 1950
       - Chapter URL: https://lichess.org/study/eD6ECZu4/MWmtnAVo
       - Found: good bishop
@@ -435,7 +435,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Found: two bishops
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
 
 ## Concept: Blockade
@@ -456,7 +456,7 @@ Appears In:
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Found: blockade
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:12-17
     - Study URL: https://lichess.org/study/rzdDzNB4
@@ -489,14 +489,14 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Found: evaluation
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IV
     - Study URL: https://lichess.org/study/izyugXAJ
     - Chapter: Diagram 73: Centralized Knight; symmetry: Only tactical edge, if any
       - Chapter URL: https://lichess.org/study/izyugXAJ/zlVvUL6Q
       - Found: evaluation
-      - All found aliases: centralized, dominating, evaluation, formation, pawn formation
+      - All found aliases: centralization, centralized, dominating, evaluation, formation, pawn formation
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IX
     - Study URL: https://lichess.org/study/xG5sFI6f
@@ -508,7 +508,7 @@ Appears In:
 
 ## Concept: Candidate Moves
 
-Aliases: candidate, candidate moves, candidates
+Aliases: candidate, candidate move, candidate moves, candidates
 
 Appears In:
 
@@ -598,11 +598,11 @@ Appears In:
     - Chapter: Diagram 114: The French formation expanded: Liberation lever urgent
       - Chapter URL: https://lichess.org/study/mGhYXeXs/0BwcuLGB
       - Found: candidate
-      - All found aliases: backwardness, candidate, exchanges, formation, pressure, threat
+      - All found aliases: backwardness, candidate, development, exchanges, formation, pressure, threat
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Found: candidate
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
     - Chapter: Diagram 124: The Boleslavsky wall: Kings Indian jump formation
       - Chapter URL: https://lichess.org/study/mGhYXeXs/wjD5kEyz
       - Found: candidates
@@ -723,7 +723,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Found: center
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IX
     - Study URL: https://lichess.org/study/xG5sFI6f
@@ -745,7 +745,7 @@ Appears In:
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Found: center
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
     - Chapter: Diagram 119: Gruenfeld's Blitz formation: Approximate equality
       - Chapter URL: https://lichess.org/study/mGhYXeXs/wPd6tmC3
       - Found: center
@@ -802,7 +802,7 @@ Appears In:
     - Chapter: Section 2: The fork trick re d4, e4 vs d6, e5
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/FtnWjvn9
       - Found: center
-      - All found aliases: center, fork, fork trick, formation, pin, plans, threat
+      - All found aliases: center, development, fork, fork trick, formation, pin, plans, threat
     - Chapter: Section 3: The fork trick re d4, e4 vs d6, e7
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/sJfnln7g
       - Found: center
@@ -825,7 +825,7 @@ Appears In:
     - Chapter: Section 2: The Benoni Major c4, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/YVyUSfPU
       - Found: center
-      - All found aliases: bad bishop, center, dominating, exchange of, formation, space
+      - All found aliases: bad bishop, center, development, dominating, exchange of, formation, space
     - Chapter: Diagram 159: Consequences of 4...c5? showing
       - Chapter URL: https://lichess.org/study/eD6ECZu4/aTmrWjUQ
       - Found: center
@@ -881,7 +881,7 @@ Appears In:
 
 ## Concept: Centralization
 
-Aliases: centralize, centralized, centralizes, centralizing
+Aliases: centralization, centralize, centralized, centralizes, centralizing
 
 Appears In:
 
@@ -893,12 +893,12 @@ Appears In:
       - All found aliases: centralized
     - Chapter: Chapter IV Pawns and Knights
       - Chapter URL: https://lichess.org/study/izyugXAJ/MEO8y8OG
-      - Found: centralized
-      - All found aliases: backwardness, centralized, doubling, mobility, outpost, pawn structures
+      - Found: centralization, centralized
+      - All found aliases: backwardness, centralization, centralized, doubling, mobility, outpost, pawn structures
     - Chapter: Diagram 73: Centralized Knight; symmetry: Only tactical edge, if any
       - Chapter URL: https://lichess.org/study/izyugXAJ/zlVvUL6Q
-      - Found: centralized
-      - All found aliases: centralized, dominating, evaluation, formation, pawn formation
+      - Found: centralization, centralized
+      - All found aliases: centralization, centralized, dominating, evaluation, formation, pawn formation
     - Chapter: Diagram 76: Hanging pawns stopped: A particularly great advantage
       - Chapter URL: https://lichess.org/study/izyugXAJ/guOwKE59
       - Found: centralized
@@ -911,10 +911,18 @@ Appears In:
       - Chapter URL: https://lichess.org/study/izyugXAJ/7rYtRpt9
       - Found: centralized
       - All found aliases: centralized, isolated, sacrifices
+    - Chapter: Diagram 84: Hole and stronghold: Ideal for a Knight
+      - Chapter URL: https://lichess.org/study/izyugXAJ/7xBKMUSU
+      - Found: centralization
+      - All found aliases: centralization, weak square
     - Chapter: Diagram 90: Centralized Knight and lever: Sponsors of annihilation
       - Chapter URL: https://lichess.org/study/izyugXAJ/L0b0VxF8
       - Found: centralized
       - All found aliases: centralized, developed, threats
+    - Chapter: Diagram 91: A dream comes true: White brings a Knight to d5
+      - Chapter URL: https://lichess.org/study/izyugXAJ/XZHMcNlg
+      - Found: centralization
+      - All found aliases: bad bishop, centralization, good bishop, sacrifice
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:1-11
     - Study URL: https://lichess.org/study/mGhYXeXs
@@ -924,8 +932,8 @@ Appears In:
       - All found aliases: centralize, formation, isolates, majority, maneuvering, minority, pawn formation, plans
     - Chapter: Diagram 122: Sicilian Dragon system: Focus d5
       - Chapter URL: https://lichess.org/study/mGhYXeXs/ZV2nYZBk
-      - Found: centralized
-      - All found aliases: centralized, compensates, critical square, improves his, trading
+      - Found: centralization, centralized
+      - All found aliases: centralization, centralized, compensates, critical square, improves his, trading
 
   - Study: Pawn Power in Chess: Hans Kmoch: Top Study
     - Study URL: https://lichess.org/study/XUdwFcK6
@@ -941,7 +949,7 @@ Appears In:
 
 ## Concept: Classical School
 
-Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
+Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
 
 Appears In:
 
@@ -950,7 +958,7 @@ Appears In:
     - Chapter: Section 5: The Blitz Benoni d5, e4 vs c5, d6
       - Chapter URL: https://lichess.org/study/eD6ECZu4/4etX81lW
       - Found: classical concept
-      - All found aliases: classical concept, formation, tempo
+      - All found aliases: classical concept, development, formation, tempo
     - Chapter: Tartakower, Savielly - Lasker, Emanuel, 1924
       - Chapter URL: https://lichess.org/study/eD6ECZu4/bibLql37
       - Found: classical way
@@ -968,7 +976,7 @@ Appears In:
     - Chapter: Section 5: The Night attack
       - Chapter URL: https://lichess.org/study/fxEOlxbq/G9eDhROJ
       - Tactical Motif: clearance
-      - All found aliases: clearance
+      - All found aliases: clearance, development
 
 
 ## Concept: Closed Position
@@ -1013,7 +1021,7 @@ Appears In:
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Found: closed
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
     - Chapter: Diagram 124: The Boleslavsky wall: Kings Indian jump formation
       - Chapter URL: https://lichess.org/study/mGhYXeXs/wjD5kEyz
       - Found: closed
@@ -1032,7 +1040,7 @@ Appears In:
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Found: closed
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
     - Chapter: Section 13: Closed formations - Benoni preview
       - Chapter URL: https://lichess.org/study/rzdDzNB4/6Mx0R2ol
       - Found: closed
@@ -1079,7 +1087,7 @@ Appears In:
     - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
       - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
       - Found: closed
-      - All found aliases: backwardness, closed, connected passed, formation, majority, sacrifice, space
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
     - Chapter: Bronstein, David I. - Byrne, Robert E, 1952
       - Chapter URL: https://lichess.org/study/fxEOlxbq/pyJrjWCf
       - Found: closed
@@ -1347,7 +1355,7 @@ Appears In:
     - Chapter: Diagram 122: Sicilian Dragon system: Focus d5
       - Chapter URL: https://lichess.org/study/mGhYXeXs/ZV2nYZBk
       - Found: compensates
-      - All found aliases: centralized, compensates, critical square, improves his, trading
+      - All found aliases: centralization, centralized, compensates, critical square, improves his, trading
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:12-17
     - Study URL: https://lichess.org/study/rzdDzNB4
@@ -1408,7 +1416,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Found: counterattack
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VII
     - Study URL: https://lichess.org/study/rgKjJhUJ
@@ -1437,7 +1445,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Found: counterplay
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IV
     - Study URL: https://lichess.org/study/izyugXAJ
@@ -1527,12 +1535,12 @@ Appears In:
     - Chapter: Diagram 122: Sicilian Dragon system: Focus d5
       - Chapter URL: https://lichess.org/study/mGhYXeXs/ZV2nYZBk
       - Found: critical square
-      - All found aliases: centralized, compensates, critical square, improves his, trading
+      - All found aliases: centralization, centralized, compensates, critical square, improves his, trading
 
 
 ## Concept: Development
 
-Aliases: develop, developed, developing, develops, undevelop, undeveloped, undeveloping, undevelops
+Aliases: develop, developed, developing, development, develops, undevelop, undeveloped, undeveloping, undevelops
 
 Appears In:
 
@@ -1544,8 +1552,8 @@ Appears In:
       - All found aliases: centralized, developed, threats
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
-      - Found: develop, developed
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - Found: develop, developed, development
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:1-11
     - Study URL: https://lichess.org/study/mGhYXeXs
@@ -1553,13 +1561,62 @@ Appears In:
       - Chapter URL: https://lichess.org/study/mGhYXeXs/1n1YG6uE
       - Found: developed
       - All found aliases: developed, exchange of, exchanges, formation, space, threat
+    - Chapter: Diagram 113: The French formation: Liberation lever indicated
+      - Chapter URL: https://lichess.org/study/mGhYXeXs/tmF43mGW
+      - Found: development
+      - All found aliases: development, formation, pawn formation
+    - Chapter: Diagram 114: The French formation expanded: Liberation lever urgent
+      - Chapter URL: https://lichess.org/study/mGhYXeXs/0BwcuLGB
+      - Found: development
+      - All found aliases: backwardness, candidate, development, exchanges, formation, pressure, threat
+    - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
+      - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
+      - Found: development
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
+    - Chapter: Diagram 123: The Maroczy bind: Span control improved by c4
+      - Chapter URL: https://lichess.org/study/mGhYXeXs/N2b018zE
+      - Found: development
+      - All found aliases: development, space
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:12-17
     - Study URL: https://lichess.org/study/rzdDzNB4
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
-      - Found: developed
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - Found: developed, development
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
+    - Chapter: Keres, Paul - Euwe, Max, 1935
+      - Chapter URL: https://lichess.org/study/rzdDzNB4/O9RsyRDB
+      - Found: development
+      - All found aliases: development
+
+  - Study: Pawn Power in Chess: Hans Kmoch: Chapter VI
+    - Study URL: https://lichess.org/study/fxEOlxbq
+    - Chapter: Section 5: The Night attack
+      - Chapter URL: https://lichess.org/study/fxEOlxbq/G9eDhROJ
+      - Found: development
+      - All found aliases: clearance, development
+
+  - Study: Pawn Power in Chess: Hans Kmoch: Chapter VII
+    - Study URL: https://lichess.org/study/rgKjJhUJ
+    - Chapter: Section 2: The fork trick re d4, e4 vs d6, e5
+      - Chapter URL: https://lichess.org/study/rgKjJhUJ/FtnWjvn9
+      - Found: development
+      - All found aliases: center, development, fork, fork trick, formation, pin, plans, threat
+
+  - Study: Pawn Power in Chess: Hans Kmoch: Chapter VIII
+    - Study URL: https://lichess.org/study/eD6ECZu4
+    - Chapter: Section 2: The Benoni Major c4, d5, e4 vs c5, d6, e5
+      - Chapter URL: https://lichess.org/study/eD6ECZu4/YVyUSfPU
+      - Found: development
+      - All found aliases: bad bishop, center, development, dominating, exchange of, formation, space
+    - Chapter: Diagram 161: Delayed Benoni Major
+      - Chapter URL: https://lichess.org/study/eD6ECZu4/Bsh6q4Jf
+      - Found: development
+      - All found aliases: development, exchange of, good bishop, initiative, not exchange, threatening, trading
+    - Chapter: Section 5: The Blitz Benoni d5, e4 vs c5, d6
+      - Chapter URL: https://lichess.org/study/eD6ECZu4/4etX81lW
+      - Found: development
+      - All found aliases: classical concept, development, formation, tempo
 
 
 ## Concept: Discovered Attack
@@ -1578,7 +1635,7 @@ Appears In:
 
 ## Concept: Domination
 
-Aliases: dominate, dominated, dominates, dominating
+Aliases: dominate, dominated, dominates, dominating, domination
 
 Appears In:
 
@@ -1587,7 +1644,7 @@ Appears In:
     - Chapter: Diagram 73: Centralized Knight; symmetry: Only tactical edge, if any
       - Chapter URL: https://lichess.org/study/izyugXAJ/zlVvUL6Q
       - Found: dominating
-      - All found aliases: centralized, dominating, evaluation, formation, pawn formation
+      - All found aliases: centralization, centralized, dominating, evaluation, formation, pawn formation
     - Chapter: Diagram 75: Straggler with neighbor open file: great advantage for White
       - Chapter URL: https://lichess.org/study/izyugXAJ/7AN2b9GI
       - Found: dominating
@@ -1598,7 +1655,7 @@ Appears In:
     - Chapter: Section 2: The Benoni Major c4, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/YVyUSfPU
       - Found: dominating
-      - All found aliases: bad bishop, center, dominating, exchange of, formation, space
+      - All found aliases: bad bishop, center, development, dominating, exchange of, formation, space
     - Chapter: Ivkov, Boris - Bisguier, Arthur, 1950
       - Chapter URL: https://lichess.org/study/eD6ECZu4/MWmtnAVo
       - Found: dominating
@@ -1694,7 +1751,7 @@ Appears In:
     - Chapter: Chapter IV Pawns and Knights
       - Chapter URL: https://lichess.org/study/izyugXAJ/MEO8y8OG
       - Feature: doubling
-      - All found aliases: backwardness, centralized, doubling, mobility, outpost, pawn structures
+      - All found aliases: backwardness, centralization, centralized, doubling, mobility, outpost, pawn structures
     - Chapter: Diagram 76: Hanging pawns stopped: A particularly great advantage
       - Chapter URL: https://lichess.org/study/izyugXAJ/guOwKE59
       - Feature: doubles
@@ -1836,14 +1893,14 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Tactical Motif: fork
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:12-17
     - Study URL: https://lichess.org/study/rzdDzNB4
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Tactical Motif: fork
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
     - Chapter: Brief survey of Franco formations from Ram system of the French
       - Chapter URL: https://lichess.org/study/rzdDzNB4/G9jAVBdy
       - Tactical Motif: forking
@@ -1874,7 +1931,7 @@ Appears In:
     - Chapter: Section 2: The fork trick re d4, e4 vs d6, e5
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/FtnWjvn9
       - Tactical Motif: fork, fork trick
-      - All found aliases: center, fork, fork trick, formation, pin, plans, threat
+      - All found aliases: center, development, fork, fork trick, formation, pin, plans, threat
     - Chapter: Section 3: The fork trick re d4, e4 vs d6, e7
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/sJfnln7g
       - Tactical Motif: fork, fork trick
@@ -1943,7 +2000,7 @@ Appears In:
 
 ## Concept: Improving the Worst-Placed Piece
 
-Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece
+Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece, improving the worst-placed piece
 
 Appears In:
 
@@ -1959,7 +2016,7 @@ Appears In:
     - Chapter: Diagram 122: Sicilian Dragon system: Focus d5
       - Chapter URL: https://lichess.org/study/mGhYXeXs/ZV2nYZBk
       - Found: improves his
-      - All found aliases: centralized, compensates, critical square, improves his, trading
+      - All found aliases: centralization, centralized, compensates, critical square, improves his, trading
 
 
 ## Concept: Interference
@@ -2096,7 +2153,7 @@ Appears In:
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Feature: isolates
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VIII
     - Study URL: https://lichess.org/study/eD6ECZu4
@@ -2159,6 +2216,27 @@ Appears In:
       - Chapter URL: https://lichess.org/study/XUdwFcK6/Xz5zqRVC
       - Found: key squares
       - All found aliases: active bishop, centralized, closed, formation, isolated, key squares, passer
+
+
+## Concept: Liquidation
+
+Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, liquidation, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
+
+Appears In:
+
+  - Study: Pawn Power in Chess: Hans Kmoch: Chapter III
+    - Study URL: https://lichess.org/study/uUaMniQc
+    - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
+      - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
+      - Found: liquidation
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+
+  - Study: Pawn Power in Chess: Hans Kmoch: Chapter VI
+    - Study URL: https://lichess.org/study/fxEOlxbq
+    - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
+      - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
+      - Found: liquidation
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
 
 
 ## Concept: Maneuvering
@@ -2304,7 +2382,7 @@ Appears In:
     - Chapter: Chapter IV Pawns and Knights
       - Chapter URL: https://lichess.org/study/izyugXAJ/MEO8y8OG
       - Feature: outpost
-      - All found aliases: backwardness, centralized, doubling, mobility, outpost, pawn structures
+      - All found aliases: backwardness, centralization, centralized, doubling, mobility, outpost, pawn structures
     - Chapter: Diagram 75: Straggler with neighbor open file: great advantage for White
       - Chapter URL: https://lichess.org/study/izyugXAJ/7AN2b9GI
       - Feature: knight outpost
@@ -2348,7 +2426,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Tactical Motif: overworked
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
 
 ## Concept: Passed Pawn
@@ -2480,7 +2558,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Feature: passer
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IV
     - Study URL: https://lichess.org/study/izyugXAJ
@@ -2650,7 +2728,7 @@ Appears In:
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Feature: chain
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VI
     - Study URL: https://lichess.org/study/fxEOlxbq
@@ -2781,7 +2859,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Feature: majority
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:1-11
     - Study URL: https://lichess.org/study/mGhYXeXs
@@ -2796,7 +2874,7 @@ Appears In:
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Feature: majority
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
     - Chapter: Diagram 119: Gruenfeld's Blitz formation: Approximate equality
       - Chapter URL: https://lichess.org/study/mGhYXeXs/wPd6tmC3
       - Feature: majority
@@ -2811,7 +2889,7 @@ Appears In:
     - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
       - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
       - Feature: majority
-      - All found aliases: backwardness, closed, connected passed, formation, majority, sacrifice, space
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VIII
     - Study URL: https://lichess.org/study/eD6ECZu4
@@ -2898,7 +2976,7 @@ Appears In:
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Feature: minority
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
     - Chapter: Brief survey of Franco formations from Ram system of the French
       - Chapter URL: https://lichess.org/study/rzdDzNB4/G9jAVBdy
       - Feature: minority
@@ -2930,7 +3008,7 @@ Appears In:
     - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
       - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
       - Feature: connected passed
-      - All found aliases: backwardness, closed, connected passed, formation, majority, sacrifice, space
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
 
 
 ## Concept: Pawn Structure
@@ -3109,11 +3187,11 @@ Appears In:
     - Chapter: Chapter IV Pawns and Knights
       - Chapter URL: https://lichess.org/study/izyugXAJ/MEO8y8OG
       - Found: pawn structures
-      - All found aliases: backwardness, centralized, doubling, mobility, outpost, pawn structures
+      - All found aliases: backwardness, centralization, centralized, doubling, mobility, outpost, pawn structures
     - Chapter: Diagram 73: Centralized Knight; symmetry: Only tactical edge, if any
       - Chapter URL: https://lichess.org/study/izyugXAJ/zlVvUL6Q
       - Found: formation, pawn formation
-      - All found aliases: centralized, dominating, evaluation, formation, pawn formation
+      - All found aliases: centralization, centralized, dominating, evaluation, formation, pawn formation
     - Chapter: Diagram 86: On lever duty: Covering the key squares
       - Chapter URL: https://lichess.org/study/izyugXAJ/yiE6VnxW
       - Found: pawn formation
@@ -3121,7 +3199,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Found: pawn formation
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IX
     - Study URL: https://lichess.org/study/xG5sFI6f
@@ -3251,11 +3329,11 @@ Appears In:
     - Chapter: Diagram 113: The French formation: Liberation lever indicated
       - Chapter URL: https://lichess.org/study/mGhYXeXs/tmF43mGW
       - Found: formation, pawn formation
-      - All found aliases: formation, pawn formation
+      - All found aliases: development, formation, pawn formation
     - Chapter: Diagram 114: The French formation expanded: Liberation lever urgent
       - Chapter URL: https://lichess.org/study/mGhYXeXs/0BwcuLGB
       - Found: formation
-      - All found aliases: backwardness, candidate, exchanges, formation, pressure, threat
+      - All found aliases: backwardness, candidate, development, exchanges, formation, pressure, threat
     - Chapter: Diagram 115: The Caro-Kann formation: No liberation problems; no tension
       - Chapter URL: https://lichess.org/study/mGhYXeXs/hSOqAIOg
       - Found: formation, pawn formation
@@ -3263,7 +3341,7 @@ Appears In:
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Found: formation
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
     - Chapter: Diagram 117: The Slav formation: No Liberation problems but tension
       - Chapter URL: https://lichess.org/study/mGhYXeXs/OzI7Ro1c
       - Found: formation
@@ -3322,7 +3400,7 @@ Appears In:
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Found: formation, formations, pawn formation
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
     - Chapter: Detailed indications for action
       - Chapter URL: https://lichess.org/study/rzdDzNB4/8unOpzcg
       - Found: pawn formation
@@ -3389,7 +3467,7 @@ Appears In:
     - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
       - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
       - Found: formation
-      - All found aliases: backwardness, closed, connected passed, formation, majority, sacrifice, space
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VII
     - Study URL: https://lichess.org/study/rgKjJhUJ
@@ -3404,7 +3482,7 @@ Appears In:
     - Chapter: Section 2: The fork trick re d4, e4 vs d6, e5
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/FtnWjvn9
       - Found: formation
-      - All found aliases: center, fork, fork trick, formation, pin, plans, threat
+      - All found aliases: center, development, fork, fork trick, formation, pin, plans, threat
     - Chapter: Section 3: The fork trick re d4, e4 vs d6, e7
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/sJfnln7g
       - Found: formation
@@ -3463,7 +3541,7 @@ Appears In:
     - Chapter: Section 2: The Benoni Major c4, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/YVyUSfPU
       - Found: formation
-      - All found aliases: bad bishop, center, dominating, exchange of, formation, space
+      - All found aliases: bad bishop, center, development, dominating, exchange of, formation, space
     - Chapter: Diagram 160: Thanks to the exchangeability of e4
       - Chapter URL: https://lichess.org/study/eD6ECZu4/sZZbFACW
       - Found: formation
@@ -3475,7 +3553,7 @@ Appears In:
     - Chapter: Section 5: The Blitz Benoni d5, e4 vs c5, d6
       - Chapter URL: https://lichess.org/study/eD6ECZu4/4etX81lW
       - Found: formation
-      - All found aliases: classical concept, formation, tempo
+      - All found aliases: classical concept, development, formation, tempo
     - Chapter: Section 6: The Wing Benoni d5 vs b5, c5, d6, e7
       - Chapter URL: https://lichess.org/study/eD6ECZu4/4gYVeBnP
       - Found: formation
@@ -3679,7 +3757,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Tactical Motif: perpetual check
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VI
     - Study URL: https://lichess.org/study/fxEOlxbq
@@ -3730,14 +3808,14 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Found: mobility
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IV
     - Study URL: https://lichess.org/study/izyugXAJ
     - Chapter: Chapter IV Pawns and Knights
       - Chapter URL: https://lichess.org/study/izyugXAJ/MEO8y8OG
       - Found: mobility
-      - All found aliases: backwardness, centralized, doubling, mobility, outpost, pawn structures
+      - All found aliases: backwardness, centralization, centralized, doubling, mobility, outpost, pawn structures
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:1-11
     - Study URL: https://lichess.org/study/mGhYXeXs
@@ -3774,7 +3852,7 @@ Appears In:
 
 ## Concept: Piece Trade
 
-Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, reasonable exchange, the exchanges, trade, traded, trades, trading
+Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, piece trade, reasonable exchange, the exchanges, trade, traded, trades, trading
 
 Appears In:
 
@@ -3880,7 +3958,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Found: the exchanges
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IX
     - Study URL: https://lichess.org/study/xG5sFI6f
@@ -3938,7 +4016,7 @@ Appears In:
     - Chapter: Diagram 114: The French formation expanded: Liberation lever urgent
       - Chapter URL: https://lichess.org/study/mGhYXeXs/0BwcuLGB
       - Found: exchanges
-      - All found aliases: backwardness, candidate, exchanges, formation, pressure, threat
+      - All found aliases: backwardness, candidate, development, exchanges, formation, pressure, threat
     - Chapter: Diagram 115: The Caro-Kann formation: No liberation problems; no tension
       - Chapter URL: https://lichess.org/study/mGhYXeXs/hSOqAIOg
       - Found: exchange of
@@ -3946,11 +4024,11 @@ Appears In:
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Found: exchange of
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
     - Chapter: Diagram 122: Sicilian Dragon system: Focus d5
       - Chapter URL: https://lichess.org/study/mGhYXeXs/ZV2nYZBk
       - Found: trading
-      - All found aliases: centralized, compensates, critical square, improves his, trading
+      - All found aliases: centralization, centralized, compensates, critical square, improves his, trading
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:12-17
     - Study URL: https://lichess.org/study/rzdDzNB4
@@ -4022,7 +4100,7 @@ Appears In:
     - Chapter: Section 2: The Benoni Major c4, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/YVyUSfPU
       - Found: exchange of
-      - All found aliases: bad bishop, center, dominating, exchange of, formation, space
+      - All found aliases: bad bishop, center, development, dominating, exchange of, formation, space
     - Chapter: Diagram 159: Consequences of 4...c5? showing
       - Chapter URL: https://lichess.org/study/eD6ECZu4/aTmrWjUQ
       - Found: trade
@@ -4030,7 +4108,7 @@ Appears In:
     - Chapter: Diagram 161: Delayed Benoni Major
       - Chapter URL: https://lichess.org/study/eD6ECZu4/Bsh6q4Jf
       - Found: exchange of, not exchange, trading
-      - All found aliases: exchange of, good bishop, initiative, not exchange, threatening, trading
+      - All found aliases: development, exchange of, good bishop, initiative, not exchange, threatening, trading
     - Chapter: Taimanov, Mark E - Trifunovic, Petar, 1957
       - Chapter URL: https://lichess.org/study/eD6ECZu4/PouDU3zr
       - Found: exchange of
@@ -4079,7 +4157,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Tactical Motif: pinned, pins
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IV
     - Study URL: https://lichess.org/study/izyugXAJ
@@ -4114,7 +4192,7 @@ Appears In:
     - Chapter: Section 2: The fork trick re d4, e4 vs d6, e5
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/FtnWjvn9
       - Tactical Motif: pin
-      - All found aliases: center, fork, fork trick, formation, pin, plans, threat
+      - All found aliases: center, development, fork, fork trick, formation, pin, plans, threat
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VIII
     - Study URL: https://lichess.org/study/eD6ECZu4
@@ -4142,7 +4220,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Found: planning
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IX
     - Study URL: https://lichess.org/study/xG5sFI6f
@@ -4179,14 +4257,14 @@ Appears In:
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Found: plan
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VII
     - Study URL: https://lichess.org/study/rgKjJhUJ
     - Chapter: Section 2: The fork trick re d4, e4 vs d6, e5
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/FtnWjvn9
       - Found: plans
-      - All found aliases: center, fork, fork trick, formation, pin, plans, threat
+      - All found aliases: center, development, fork, fork trick, formation, pin, plans, threat
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VIII
     - Study URL: https://lichess.org/study/eD6ECZu4
@@ -4291,7 +4369,7 @@ Appears In:
     - Chapter: Diagram 91: A dream comes true: White brings a Knight to d5
       - Chapter URL: https://lichess.org/study/izyugXAJ/XZHMcNlg
       - Tactical Motif: sacrifice
-      - All found aliases: bad bishop, good bishop, sacrifice
+      - All found aliases: bad bishop, centralization, good bishop, sacrifice
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:1-11
     - Study URL: https://lichess.org/study/mGhYXeXs
@@ -4325,7 +4403,7 @@ Appears In:
     - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
       - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
       - Tactical Motif: sacrifice
-      - All found aliases: backwardness, closed, connected passed, formation, majority, sacrifice, space
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
     - Chapter: Bronstein, David I. - Byrne, Robert E, 1952
       - Chapter URL: https://lichess.org/study/fxEOlxbq/pyJrjWCf
       - Tactical Motif: sacrifice
@@ -4435,7 +4513,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Found: space
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
     - Chapter: Glossary for Chapter III
       - Chapter URL: https://lichess.org/study/uUaMniQc/ryeK47sI
       - Found: space
@@ -4462,7 +4540,7 @@ Appears In:
     - Chapter: Diagram 123: The Maroczy bind: Span control improved by c4
       - Chapter URL: https://lichess.org/study/mGhYXeXs/N2b018zE
       - Found: space
-      - All found aliases: space
+      - All found aliases: development, space
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:12-17
     - Study URL: https://lichess.org/study/rzdDzNB4
@@ -4488,7 +4566,7 @@ Appears In:
     - Chapter: Diagram 144: Sweeper-sealer twist: Decisive
       - Chapter URL: https://lichess.org/study/fxEOlxbq/Km2ZYekm
       - Found: space
-      - All found aliases: backwardness, closed, connected passed, formation, majority, sacrifice, space
+      - All found aliases: backwardness, closed, connected passed, formation, liquidation, majority, sacrifice, space
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter VIII
     - Study URL: https://lichess.org/study/eD6ECZu4
@@ -4499,7 +4577,7 @@ Appears In:
     - Chapter: Section 2: The Benoni Major c4, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/YVyUSfPU
       - Found: space
-      - All found aliases: bad bishop, center, dominating, exchange of, formation, space
+      - All found aliases: bad bishop, center, development, dominating, exchange of, formation, space
     - Chapter: Section 3: The Benoni Minor c2, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/uspKyBR0
       - Found: cramped
@@ -4541,7 +4619,7 @@ Appears In:
 
 ## Concept: Static vs Dynamic Advantage
 
-Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, transfer the initiative, transfers the initiative
+Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, static vs dynamic advantage, transfer the initiative, transfers the initiative
 
 Appears In:
 
@@ -4613,7 +4691,7 @@ Appears In:
     - Chapter: Diagram 114: The French formation expanded: Liberation lever urgent
       - Chapter URL: https://lichess.org/study/mGhYXeXs/0BwcuLGB
       - Found: pressure
-      - All found aliases: backwardness, candidate, exchanges, formation, pressure, threat
+      - All found aliases: backwardness, candidate, development, exchanges, formation, pressure, threat
     - Chapter: Diagram 118: Alekhine's Blitz formation: Rather favoring White
       - Chapter URL: https://lichess.org/study/mGhYXeXs/qvWocez0
       - Found: pressure
@@ -4632,7 +4710,7 @@ Appears In:
     - Chapter: Diagram 126: Stonewall (Dutch type): Ripe formation
       - Chapter URL: https://lichess.org/study/rzdDzNB4/EBDMQ89Y
       - Found: pressure
-      - All found aliases: backwardness, chain, closed, developed, fork, formation, formations, minority, pawn formation, plan, pressure
+      - All found aliases: backwardness, chain, closed, developed, development, fork, formation, formations, minority, pawn formation, plan, pressure
     - Chapter: Brief survey of Franco formations from Ram system of the French
       - Chapter URL: https://lichess.org/study/rzdDzNB4/G9jAVBdy
       - Found: pressure
@@ -4677,7 +4755,7 @@ Appears In:
     - Chapter: Diagram 161: Delayed Benoni Major
       - Chapter URL: https://lichess.org/study/eD6ECZu4/Bsh6q4Jf
       - Found: initiative
-      - All found aliases: exchange of, good bishop, initiative, not exchange, threatening, trading
+      - All found aliases: development, exchange of, good bishop, initiative, not exchange, threatening, trading
     - Chapter: Section 3: The Benoni Minor c2, d5, e4 vs c5, d6, e5
       - Chapter URL: https://lichess.org/study/eD6ECZu4/uspKyBR0
       - Found: pressure
@@ -4757,7 +4835,7 @@ Appears In:
     - Chapter: Section 5: The Blitz Benoni d5, e4 vs c5, d6
       - Chapter URL: https://lichess.org/study/eD6ECZu4/4etX81lW
       - Found: tempo
-      - All found aliases: classical concept, formation, tempo
+      - All found aliases: classical concept, development, formation, tempo
 
 
 ## Concept: Threat
@@ -4806,7 +4884,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Found: threat, threatening
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IV
     - Study URL: https://lichess.org/study/izyugXAJ
@@ -4825,7 +4903,7 @@ Appears In:
     - Chapter: Section 5: Knights stronger than Bishops
       - Chapter URL: https://lichess.org/study/izyugXAJ/FZ4BsIOJ
       - Found: threat, threatening
-      - All found aliases: center, develop, developed, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
+      - All found aliases: center, develop, developed, development, fork, overworked, pawn formation, perpetual check, planning, the exchanges, threat, threatening, two bishops
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter IX
     - Study URL: https://lichess.org/study/xG5sFI6f
@@ -4855,11 +4933,11 @@ Appears In:
     - Chapter: Diagram 114: The French formation expanded: Liberation lever urgent
       - Chapter URL: https://lichess.org/study/mGhYXeXs/0BwcuLGB
       - Found: threat
-      - All found aliases: backwardness, candidate, exchanges, formation, pressure, threat
+      - All found aliases: backwardness, candidate, development, exchanges, formation, pressure, threat
     - Chapter: Diagram 116: The Orthodox formation: Liberation lever necessary
       - Chapter URL: https://lichess.org/study/mGhYXeXs/UEGuqZzm
       - Found: threatening
-      - All found aliases: blockade, candidate, center, closed, exchange of, formation, isolates, majority, threatening
+      - All found aliases: blockade, candidate, center, closed, development, exchange of, formation, isolates, majority, threatening
 
   - Study: Pawn Power in Chess: Hans Kmoch: Chapter V:12-17
     - Study URL: https://lichess.org/study/rzdDzNB4
@@ -4912,7 +4990,7 @@ Appears In:
     - Chapter: Section 2: The fork trick re d4, e4 vs d6, e5
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/FtnWjvn9
       - Found: threat
-      - All found aliases: center, fork, fork trick, formation, pin, plans, threat
+      - All found aliases: center, development, fork, fork trick, formation, pin, plans, threat
     - Chapter: Section 4: The fork trick re d4, e4 vs d6
       - Chapter URL: https://lichess.org/study/rgKjJhUJ/eShN6P6o
       - Found: threatening
@@ -4931,7 +5009,7 @@ Appears In:
     - Chapter: Diagram 161: Delayed Benoni Major
       - Chapter URL: https://lichess.org/study/eD6ECZu4/Bsh6q4Jf
       - Found: threatening
-      - All found aliases: exchange of, good bishop, initiative, not exchange, threatening, trading
+      - All found aliases: development, exchange of, good bishop, initiative, not exchange, threatening, trading
     - Chapter: Ivkov, Boris - Bisguier, Arthur, 1950
       - Chapter URL: https://lichess.org/study/eD6ECZu4/MWmtnAVo
       - Found: threaten
@@ -5004,7 +5082,7 @@ Appears In:
     - Chapter: Diagram 84: Hole and stronghold: Ideal for a Knight
       - Chapter URL: https://lichess.org/study/izyugXAJ/7xBKMUSU
       - Feature: weak square
-      - All found aliases: weak square
+      - All found aliases: centralization, weak square
 
 
 ## Concept: Windmill
@@ -5018,7 +5096,7 @@ Appears In:
     - Chapter: Diagram 72: Extra pawn and active Bishop: Black should win
       - Chapter URL: https://lichess.org/study/uUaMniQc/14kHVyEK
       - Tactical Motif: windmill
-      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
+      - All found aliases: active bishop, backwardness, counterattack, counterplay, evaluation, liquidation, majority, mobility, passer, pinned, pins, space, threat, threatening, windmill
 
 
 ## Concept: Zugzwang

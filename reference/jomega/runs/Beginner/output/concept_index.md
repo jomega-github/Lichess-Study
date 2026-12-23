@@ -117,7 +117,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: retreat, retreats
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -318,7 +318,7 @@ Appears In:
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Found: bad bishop
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -354,7 +354,7 @@ Appears In:
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: bishop pair, two bishop, two bishops
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
     - Chapter: Test 39
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/MAbh9GZy
       - Found: bishop pair
@@ -397,7 +397,7 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: two bishops
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
     - Chapter: A Pin Indirect Defense
       - Chapter URL: https://lichess.org/study/s3iOCawc/NTDgGJzw
       - Found: two bishops
@@ -408,14 +408,14 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: two bishops
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: two bishops
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Checkmate Patterns Named
     - Study URL: https://lichess.org/study/oPxjkkDa
@@ -480,7 +480,7 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: superior minor piece
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
 
 ## Concept: Blackburne's Mate
@@ -718,7 +718,7 @@ Appears In:
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: calculation
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
 
   - Study: Beginner: Basic Roles Part 1
     - Study URL: https://lichess.org/study/mG0bCXXs
@@ -747,11 +747,11 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: calculating
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Found: calculate, calculation
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -781,7 +781,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: calculate
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
     - Chapter: References I [A-M]
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/xEKJ6WbA
       - Found: calculate
@@ -826,7 +826,7 @@ Appears In:
     - Chapter: Silman’s Thinking Process
       - Chapter URL: https://lichess.org/study/TRHyiL1w/YhEGEQww
       - Found: calculate
-      - All found aliases: calculate, candidate, candidate moves, center, develop, gain space, imbalances
+      - All found aliases: calculate, candidate move, candidate moves, center, develop, gain space, imbalances
 
   - Study: Beginner: Opposition
     - Study URL: https://lichess.org/study/iXh5F2y8
@@ -844,7 +844,7 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: evaluation
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
     - Chapter: Take for nothing: Visualization is key
       - Chapter URL: https://lichess.org/study/s3iOCawc/wGYDP2F1
       - Found: evaluate
@@ -860,7 +860,7 @@ Appears In:
     - Chapter: Visualizing Piece Moves is Key
       - Chapter URL: https://lichess.org/study/s3iOCawc/tI1lI0sw
       - Found: calculation
-      - All found aliases: calculation, candidate moves, center, developed, material, pin, pins
+      - All found aliases: calculation, candidate moves, center, developed, development, material, pin, pins
     - Chapter: Calculation required?
       - Chapter URL: https://lichess.org/study/s3iOCawc/uLOMJ7cw
       - Found: calculation
@@ -890,7 +890,7 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: calculate, evaluate
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
     - Chapter: Tactics I: Foundation
       - Chapter URL: https://lichess.org/study/Iof6LzcT/GxIl7P3l
       - Found: calculation
@@ -905,7 +905,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: calculate, calculation, evaluate
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -932,7 +932,7 @@ Appears In:
 
 ## Concept: Candidate Moves
 
-Aliases: candidate, candidate moves, candidates
+Aliases: candidate, candidate move, candidate moves, candidates
 
 Appears In:
 
@@ -953,7 +953,7 @@ Appears In:
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: candidate moves
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
 
   - Study: Beginner: Basic Roles Part 1
     - Study URL: https://lichess.org/study/mG0bCXXs
@@ -981,8 +981,8 @@ Appears In:
       - All found aliases: calculation, candidate moves, exchanges, material, plan, restrict
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
-      - Found: candidate, candidate moves
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - Found: candidate move, candidate moves
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
     - Chapter: References I [A-M]
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/xEKJ6WbA
       - Found: candidate
@@ -1019,8 +1019,8 @@ Appears In:
       - All found aliases: calculate, candidate moves, candidates, exchange rules, king is safe, king safety, planning, the exchanges
     - Chapter: Silman’s Thinking Process
       - Chapter URL: https://lichess.org/study/TRHyiL1w/YhEGEQww
-      - Found: candidate, candidate moves
-      - All found aliases: calculate, candidate, candidate moves, center, develop, gain space, imbalances
+      - Found: candidate move, candidate moves
+      - All found aliases: calculate, candidate move, candidate moves, center, develop, gain space, imbalances
 
   - Study: Beginner: Opposition
     - Study URL: https://lichess.org/study/iXh5F2y8
@@ -1034,7 +1034,7 @@ Appears In:
     - Chapter: Visualizing Piece Moves is Key
       - Chapter URL: https://lichess.org/study/s3iOCawc/tI1lI0sw
       - Found: candidate moves
-      - All found aliases: calculation, candidate moves, center, developed, material, pin, pins
+      - All found aliases: calculation, candidate moves, center, developed, development, material, pin, pins
 
   - Study: Beginner: Simple Tactics II
     - Study URL: https://lichess.org/study/6JAUFQ5p
@@ -1058,12 +1058,12 @@ Appears In:
       - All found aliases: calculate, candidate moves, candidates, evaluate, exchange rules, king is safe, king safety, plan, the exchanges
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
-      - Found: candidate, candidate moves, candidates
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - Found: candidate, candidate move, candidate moves, candidates
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: candidate
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Checkmate Patterns Named
     - Study URL: https://lichess.org/study/oPxjkkDa
@@ -1141,7 +1141,7 @@ Appears In:
     - Chapter: Test 19
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/byFyOPvF
       - Found: center
-      - All found aliases: center, compensation, space
+      - All found aliases: center, compensation, development, space
     - Chapter: Test 21
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/tn3PjoI5
       - Found: center
@@ -1153,11 +1153,11 @@ Appears In:
     - Chapter: Test 36
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/oH65yAAX
       - Found: center
-      - All found aliases: center, classical school, classical school's, developed, tempi
+      - All found aliases: center, classical school, classical school's, developed, development, tempi
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: center, control the center
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
 
   - Study: Beginner: Basic Roles Part 5
     - Study URL: https://lichess.org/study/0CieXEUk
@@ -1171,7 +1171,7 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: center
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
     - Chapter: The pawn as defender
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/XyoHnbj4
       - Found: center
@@ -1179,7 +1179,7 @@ Appears In:
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Found: center
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -1197,7 +1197,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: center, center control
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
     - Chapter: References I [A-M]
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/xEKJ6WbA
       - Found: center
@@ -1245,7 +1245,7 @@ Appears In:
     - Chapter: Silman’s Thinking Process
       - Chapter URL: https://lichess.org/study/TRHyiL1w/YhEGEQww
       - Found: center
-      - All found aliases: calculate, candidate, candidate moves, center, develop, gain space, imbalances
+      - All found aliases: calculate, candidate move, candidate moves, center, develop, gain space, imbalances
     - Chapter: Features Determined by Pawn Structure
       - Chapter URL: https://lichess.org/study/TRHyiL1w/vHDNmJOF
       - Found: center
@@ -1260,7 +1260,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Found: center
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Liubarski - Soultanbeieff
       - Chapter URL: https://lichess.org/study/Fya8BLe7/ePjQZRFY
       - Found: center
@@ -1268,7 +1268,7 @@ Appears In:
     - Chapter: Two Knights Defense
       - Chapter URL: https://lichess.org/study/Fya8BLe7/jEcusvmS
       - Found: center
-      - All found aliases: center, develop, fork trick, pinned, sacrifice, space, threatening
+      - All found aliases: center, develop, development, fork trick, pinned, sacrifice, space, threatening
 
   - Study: Beginner: Opposition
     - Study URL: https://lichess.org/study/iXh5F2y8
@@ -1308,7 +1308,7 @@ Appears In:
     - Chapter: Visualizing Piece Moves is Key
       - Chapter URL: https://lichess.org/study/s3iOCawc/tI1lI0sw
       - Found: center
-      - All found aliases: calculation, candidate moves, center, developed, material, pin, pins
+      - All found aliases: calculation, candidate moves, center, developed, development, material, pin, pins
 
   - Study: Beginner: Simple Tactics II
     - Study URL: https://lichess.org/study/6JAUFQ5p
@@ -1322,7 +1322,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: center
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -1340,7 +1340,7 @@ Appears In:
     - Chapter: Legal's Mate III
       - Chapter URL: https://lichess.org/study/oPxjkkDa/w4pPIsdv
       - Found: center
-      - All found aliases: center, legal's mate iii, pinning, weak squares
+      - All found aliases: center, development, legal's mate iii, pinning, weak squares
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -1398,7 +1398,7 @@ Appears In:
 
 ## Concept: Centralization
 
-Aliases: centralize, centralized, centralizes, centralizing
+Aliases: centralization, centralize, centralized, centralizes, centralizing
 
 Appears In:
 
@@ -1419,7 +1419,7 @@ Appears In:
 
 ## Concept: Classical School
 
-Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
+Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
 
 Appears In:
 
@@ -1432,11 +1432,11 @@ Appears In:
     - Chapter: Test 36
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/oH65yAAX
       - Found: classical school, classical school's
-      - All found aliases: center, classical school, classical school's, developed, tempi
+      - All found aliases: center, classical school, classical school's, developed, development, tempi
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: classical school
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
 
   - Study: Beginner: Basic Roles Part 6
     - Study URL: https://lichess.org/study/1Yk5e4wA
@@ -1454,7 +1454,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: classical school
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
     - Chapter: References I [A-M]
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/xEKJ6WbA
       - Found: classical school
@@ -1476,7 +1476,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Found: classical school
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Liubarski - Soultanbeieff
       - Chapter URL: https://lichess.org/study/Fya8BLe7/ePjQZRFY
       - Found: classical school's
@@ -1494,7 +1494,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: classical school, classical style
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: King and Pawn Endgames I
     - Study URL: https://lichess.org/study/kbSEH1nW
@@ -1522,7 +1522,7 @@ Appears In:
     - Chapter: Damiano's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/fbA0vNRQ
       - Tactical Motif: clearance
-      - All found aliases: clearance, damiano's mate, monster, sacrifice, sacrifices
+      - All found aliases: clearance, damiano's mate, monster pawn, sacrifice, sacrifices
 
 
 ## Concept: Closed Position
@@ -1617,14 +1617,14 @@ Appears In:
     - Chapter: Test 19
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/byFyOPvF
       - Found: compensation
-      - All found aliases: center, compensation, space
+      - All found aliases: center, compensation, development, space
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
     - Chapter: Time - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
       - Found: compensation
-      - All found aliases: compensation, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
 
   - Study: Beginner: Ruy Lopez Exchange Variation
     - Study URL: https://lichess.org/study/IB6tbWsz
@@ -1638,7 +1638,7 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: compensation
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -1851,7 +1851,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: counter-attacks
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -1931,11 +1931,11 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: counter-attack, counter-attacks
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: counter-attack
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: King and Pawn Endgames I
     - Study URL: https://lichess.org/study/kbSEH1nW
@@ -1982,7 +1982,7 @@ Appears In:
 
 ## Concept: Cutting Off the King
 
-Aliases: cut off the black king, cut off the king, cut off the white king, cuts off the black king, cuts off the king, cuts off the white king, king cut off
+Aliases: cut off the black king, cut off the king, cut off the white king, cuts off the black king, cuts off the king, cuts off the white king, cutting off the king, king cut off
 
 Appears In:
 
@@ -2035,7 +2035,7 @@ Appears In:
     - Chapter: Damiano's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/fbA0vNRQ
       - Named Mate: damiano's mate
-      - All found aliases: clearance, damiano's mate, monster, sacrifice, sacrifices
+      - All found aliases: clearance, damiano's mate, monster pawn, sacrifice, sacrifices
     - Chapter: Damiano's Bishop Helper Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/mu2I4aKV
       - Named Mate: damiano's bishop helper mate, damiano's mate
@@ -2131,7 +2131,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Tactical Motif: deflect
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Giuoco Piano: Four Knights - 4
       - Chapter URL: https://lichess.org/study/Fya8BLe7/JtVkbL8A
       - Tactical Motif: deflection
@@ -2157,12 +2157,12 @@ Appears In:
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Tactical Motif: deflect, deflection
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
 
 ## Concept: Development
 
-Aliases: develop, developed, developing, develops, undevelop, undeveloped, undeveloping, undevelops
+Aliases: develop, developed, developing, development, develops, undevelop, undeveloped, undeveloping, undevelops
 
 Appears In:
 
@@ -2172,22 +2172,30 @@ Appears In:
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/m4ug5Lb5
       - Found: developing, develops
       - All found aliases: center, classical school's, developing, develops, discovering, king safety, threatening
+    - Chapter: Test 19
+      - Chapter URL: https://lichess.org/study/1Eo7d6Ap/byFyOPvF
+      - Found: development
+      - All found aliases: center, compensation, development, space
     - Chapter: Test 21
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/tn3PjoI5
       - Found: developed
       - All found aliases: bishop pair, calculate, candidate moves, candidates, center, developed, exchange of, initiative, king safety, mobility, pawn structure, pawn weaknesses, pinned, principles, retreats, space, threat
+    - Chapter: Test 23
+      - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
+      - Found: development
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 36
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/oH65yAAX
-      - Found: developed
-      - All found aliases: center, classical school, classical school's, developed, tempi
+      - Found: developed, development
+      - All found aliases: center, classical school, classical school's, developed, development, tempi
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
-      - Found: develop, develops
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - Found: develop, development, develops
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
-      - Found: developed
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - Found: developed, development
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
 
   - Study: Beginner: Basic Roles Part 1
     - Study URL: https://lichess.org/study/mG0bCXXs
@@ -2200,16 +2208,16 @@ Appears In:
     - Study URL: https://lichess.org/study/1Yk5e4wA
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
-      - Found: develop, developed, developing, develops
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - Found: develop, developed, developing, development, develops
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
     - Chapter: The pawn as defender
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/XyoHnbj4
       - Found: develop
       - All found aliases: center, develop, exchange of, material, quiet move
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
-      - Found: develop, develops
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - Found: develop, development, develops
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -2238,11 +2246,15 @@ Appears In:
       - All found aliases: accumulate small advantages, center, center control, classical school, classical school's, counter-attack, developed, five principles, king safety, material, mobility, pawn structure, principles, small advantages, space
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
-      - Found: develop
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - Found: develop, development
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
+    - Chapter: King Safety - 1
+      - Chapter URL: https://lichess.org/study/1itBBE8P/R2LVWXCV
+      - Found: development
+      - All found aliases: development, double attack, five principles of chess, king safety, plan
     - Chapter: King Safety - 4
       - Chapter URL: https://lichess.org/study/1itBBE8P/wjqbW2yM
       - Found: developed
@@ -2251,6 +2263,10 @@ Appears In:
       - Chapter URL: https://lichess.org/study/1itBBE8P/Lq22GtW5
       - Found: developed
       - All found aliases: center, closed, developed, five principles of chess, king safety, mobility, outpost, pawn chain, pawn chains, plan, pressure, retreat, space
+    - Chapter: Time - 1
+      - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
+      - Found: development
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
 
   - Study: Beginner: Foundation
     - Study URL: https://lichess.org/study/CcsmiWgH
@@ -2268,7 +2284,7 @@ Appears In:
     - Chapter: Silman’s Thinking Process
       - Chapter URL: https://lichess.org/study/TRHyiL1w/YhEGEQww
       - Found: develop
-      - All found aliases: calculate, candidate, candidate moves, center, develop, gain space, imbalances
+      - All found aliases: calculate, candidate move, candidate moves, center, develop, gain space, imbalances
 
   - Study: Beginner: Opening I
     - Study URL: https://lichess.org/study/Fya8BLe7
@@ -2276,18 +2292,22 @@ Appears In:
       - Chapter URL: https://lichess.org/study/Fya8BLe7/9uKLoNSZ
       - Found: develop, developed, developing
       - All found aliases: center, develop, developed, developing, sacrifice
+    - Chapter: Giuoco Piano: Four Knights - 1
+      - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
+      - Found: development
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Giuoco Piano: Four Knights - 2
       - Chapter URL: https://lichess.org/study/Fya8BLe7/vkBg7QcT
       - Found: developed
       - All found aliases: developed, pin, pinned, pinning, retreats
     - Chapter: Dubious moves for Black
       - Chapter URL: https://lichess.org/study/Fya8BLe7/vbvTWlee
-      - Found: developed
-      - All found aliases: developed, threatening
+      - Found: developed, development
+      - All found aliases: developed, development, threatening
     - Chapter: Two Knights Defense
       - Chapter URL: https://lichess.org/study/Fya8BLe7/jEcusvmS
-      - Found: develop
-      - All found aliases: center, develop, fork trick, pinned, sacrifice, space, threatening
+      - Found: develop, development
+      - All found aliases: center, develop, development, fork trick, pinned, sacrifice, space, threatening
 
   - Study: Beginner: Puzzle Test 2
     - Study URL: https://lichess.org/study/ya0U7aAC
@@ -2298,10 +2318,14 @@ Appears In:
 
   - Study: Beginner: Simple Tactics I
     - Study URL: https://lichess.org/study/s3iOCawc
+    - Chapter: King Safety and Force: The First Two Principles
+      - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
+      - Found: development
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
     - Chapter: Visualizing Piece Moves is Key
       - Chapter URL: https://lichess.org/study/s3iOCawc/tI1lI0sw
-      - Found: developed
-      - All found aliases: calculation, candidate moves, center, developed, material, pin, pins
+      - Found: developed, development
+      - All found aliases: calculation, candidate moves, center, developed, development, material, pin, pins
 
   - Study: Beginner: Simple Tactics II
     - Study URL: https://lichess.org/study/6JAUFQ5p
@@ -2314,27 +2338,53 @@ Appears In:
       - Found: develop
       - All found aliases: center, develop, fork, mobility, planned, quiet move
 
+  - Study: Beginner: Tactics
+    - Study URL: https://lichess.org/study/Iof6LzcT
+    - Chapter: Prerequisites
+      - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
+      - Found: development
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
-      - Found: develop, developed, developing, develops
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - Found: develop, developed, developing, development, develops
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
-      - Found: develop, developing
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - Found: develop, developing, development
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Checkmate Patterns Named
     - Study URL: https://lichess.org/study/oPxjkkDa
+    - Chapter: Fool's Mate II
+      - Chapter URL: https://lichess.org/study/oPxjkkDa/gFe3EqQX
+      - Found: development
+      - All found aliases: development, fool's mate, fool's mate ii
     - Chapter: Legal's Mate I
       - Chapter URL: https://lichess.org/study/oPxjkkDa/PpyYVXTE
       - Found: develop
       - All found aliases: develop, legal's mate, legal's mate i, pin, threatening
+    - Chapter: Legal's Mate III
+      - Chapter URL: https://lichess.org/study/oPxjkkDa/w4pPIsdv
+      - Found: development
+      - All found aliases: center, development, legal's mate iii, pinning, weak squares
+    - Chapter: Scholar's Mate I
+      - Chapter URL: https://lichess.org/study/oPxjkkDa/uKRkeFbx
+      - Found: development
+      - All found aliases: development, scholar's mate, scholar's mate i, threatening
     - Chapter: Scholar's Mate II
       - Chapter URL: https://lichess.org/study/oPxjkkDa/Ouc3SXu9
-      - Found: develops
-      - All found aliases: develops, scholar's mate, scholar's mate ii, threatened
+      - Found: development, develops
+      - All found aliases: development, develops, scholar's mate, scholar's mate ii, threatened
+
+  - Study: Index of Games for My Courses
+    - Study URL: https://lichess.org/study/ahfHflNX
+    - Chapter: F-
+      - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
+      - Found: development
+      - All found aliases: development, formation, outpost station, trapped piece
 
 
 ## Concept: Discovered Attack
@@ -2415,7 +2465,7 @@ Appears In:
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Tactical Motif: discovered check
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Checkmate Patterns Named
     - Study URL: https://lichess.org/study/oPxjkkDa
@@ -2438,7 +2488,7 @@ Appears In:
 
 ## Concept: Domination
 
-Aliases: dominate, dominated, dominates, dominating
+Aliases: dominate, dominated, dominates, dominating, domination
 
 Appears In:
 
@@ -2461,7 +2511,7 @@ Appears In:
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: dominating
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -2511,14 +2561,14 @@ Appears In:
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Tactical Motif: double attack
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
     - Chapter: King Safety - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/R2LVWXCV
       - Tactical Motif: double attack
-      - All found aliases: double attack, five principles of chess, king safety, plan
+      - All found aliases: development, double attack, five principles of chess, king safety, plan
 
   - Study: Beginner: Lists
     - Study URL: https://lichess.org/study/TRHyiL1w
@@ -2553,7 +2603,7 @@ Appears In:
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Tactical Motif: double attack
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -2648,7 +2698,7 @@ Appears In:
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Feature: doubled
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
     - Chapter: Test 39
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/MAbh9GZy
       - Feature: doubled
@@ -2666,7 +2716,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Feature: doubled
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Endgame Rule 8
     - Study URL: https://lichess.org/study/ZKVgyPVR
@@ -2712,7 +2762,7 @@ Appears In:
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Feature: doubled
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -2788,7 +2838,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Tactical Motif: exchange sacrifice
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
 
 
 ## Concept: Five Principles of Chess
@@ -2806,7 +2856,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: five principles, five principles of chess
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -2817,7 +2867,7 @@ Appears In:
     - Chapter: King Safety - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/R2LVWXCV
       - Found: five principles of chess
-      - All found aliases: double attack, five principles of chess, king safety, plan
+      - All found aliases: development, double attack, five principles of chess, king safety, plan
     - Chapter: Force - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/RpbOI8iK
       - Found: five principles of chess
@@ -2829,7 +2879,7 @@ Appears In:
     - Chapter: Time - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
       - Found: five principles of chess
-      - All found aliases: compensation, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
     - Chapter: Pawn Structure - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/9Vjtu51D
       - Found: five principles of chess
@@ -2854,7 +2904,7 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: five principles of chess
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
 
   - Study: Beginner: Table of Contents
     - Study URL: https://lichess.org/study/otqEtXkg
@@ -2868,7 +2918,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: five principles of chess
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
 
 ## Concept: Fool's Mate
@@ -2886,7 +2936,7 @@ Appears In:
     - Chapter: Fool's Mate II
       - Chapter URL: https://lichess.org/study/oPxjkkDa/gFe3EqQX
       - Named Mate: fool's mate, fool's mate ii
-      - All found aliases: fool's mate, fool's mate ii
+      - All found aliases: development, fool's mate, fool's mate ii
     - Chapter: Fool's Mate III
       - Chapter URL: https://lichess.org/study/oPxjkkDa/dlQCJD4Z
       - Named Mate: fool's mate, fool's mate iii
@@ -2924,7 +2974,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Tactical Motif: fork
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 24
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/3hl2Dheh
       - Tactical Motif: fork
@@ -2957,7 +3007,7 @@ Appears In:
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Tactical Motif: fork
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -3005,7 +3055,7 @@ Appears In:
     - Chapter: Two Knights Defense
       - Chapter URL: https://lichess.org/study/Fya8BLe7/jEcusvmS
       - Tactical Motif: fork trick
-      - All found aliases: center, develop, fork trick, pinned, sacrifice, space, threatening
+      - All found aliases: center, develop, development, fork trick, pinned, sacrifice, space, threatening
 
   - Study: Beginner: Simple Tactics I
     - Study URL: https://lichess.org/study/s3iOCawc
@@ -3121,18 +3171,18 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Tactical Motif: fork
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Tactical Motif: fork
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Tactical Motif: fork
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Checkmate Patterns Named
     - Study URL: https://lichess.org/study/oPxjkkDa
@@ -3267,7 +3317,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Tactical Motif: is hanging
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -3316,19 +3366,19 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: hypermodern
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: hypermodern
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
 
 ## Concept: Improving the Worst-Placed Piece
 
-Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece
+Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece, improving the worst-placed piece
 
 Appears In:
 
@@ -3453,7 +3503,7 @@ Appears In:
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Feature: isolated
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -3714,7 +3764,7 @@ Appears In:
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: king safety
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
 
   - Study: Beginner: Basic Roles Part 2
     - Study URL: https://lichess.org/study/5zlcIIR5
@@ -3732,7 +3782,7 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: king safety
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
 
   - Study: Beginner: Curriculum <--- START HERE
     - Study URL: https://lichess.org/study/Ztgx3vJq
@@ -3754,7 +3804,7 @@ Appears In:
     - Chapter: King Safety - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/R2LVWXCV
       - Found: king safety
-      - All found aliases: double attack, five principles of chess, king safety, plan
+      - All found aliases: development, double attack, five principles of chess, king safety, plan
     - Chapter: King Safety - 2
       - Chapter URL: https://lichess.org/study/1itBBE8P/4ekMYylZ
       - Found: king safety
@@ -3814,14 +3864,14 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: king safety
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
 
   - Study: Beginner: Tactics
     - Study URL: https://lichess.org/study/Iof6LzcT
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: king safety
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
     - Chapter: Tactics I: Foundation
       - Chapter URL: https://lichess.org/study/Iof6LzcT/GxIl7P3l
       - Found: king safety
@@ -3836,7 +3886,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: king safety
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Non Pawn Endgames
     - Study URL: https://lichess.org/study/DksNR7Bv
@@ -3872,7 +3922,21 @@ Appears In:
     - Chapter: Legal's Mate III
       - Chapter URL: https://lichess.org/study/oPxjkkDa/w4pPIsdv
       - Named Mate: legal's mate iii
-      - All found aliases: center, legal's mate iii, pinning, weak squares
+      - All found aliases: center, development, legal's mate iii, pinning, weak squares
+
+
+## Concept: Liquidation
+
+Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, liquidation, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
+
+Appears In:
+
+  - Study: Beginner: The Move Selection Process
+    - Study URL: https://lichess.org/study/17K9yQRL
+    - Chapter: Novice Level I
+      - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
+      - Found: liquidation
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
 
 ## Concept: Lolli's Mate
@@ -3893,7 +3957,7 @@ Appears In:
     - Chapter: Lolli's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/aVYGsJ1C
       - Named Mate: lolli's mate
-      - All found aliases: lolli's mate, monster, pinned, threat
+      - All found aliases: lolli's mate, monster, monster pawn, pinned, threat
 
 
 ## Concept: Loose Piece
@@ -4082,7 +4146,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: material
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 24
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/3hl2Dheh
       - Found: material
@@ -4094,7 +4158,7 @@ Appears In:
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: material
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
     - Chapter: Test 44
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/nOqoVlKC
       - Found: material
@@ -4134,7 +4198,7 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: material
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
     - Chapter: The pawn as defender
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/XyoHnbj4
       - Found: material
@@ -4168,7 +4232,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: material
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
     - Chapter: References I [A-M]
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/xEKJ6WbA
       - Found: material
@@ -4246,7 +4310,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Found: material
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Giuoco Piano: Four Knights - 3
       - Chapter URL: https://lichess.org/study/Fya8BLe7/FfVDHD7r
       - Found: material
@@ -4289,7 +4353,7 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: material
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
     - Chapter: An Invaluable Knight
       - Chapter URL: https://lichess.org/study/s3iOCawc/5aVfHx60
       - Found: material
@@ -4333,7 +4397,7 @@ Appears In:
     - Chapter: Visualizing Piece Moves is Key
       - Chapter URL: https://lichess.org/study/s3iOCawc/tI1lI0sw
       - Found: material
-      - All found aliases: calculation, candidate moves, center, developed, material, pin, pins
+      - All found aliases: calculation, candidate moves, center, developed, development, material, pin, pins
     - Chapter: A Simple Calculation
       - Chapter URL: https://lichess.org/study/s3iOCawc/HZz4pjOR
       - Found: material
@@ -4386,7 +4450,7 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: material
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
     - Chapter: Tactics I: Foundation
       - Chapter URL: https://lichess.org/study/Iof6LzcT/GxIl7P3l
       - Found: material
@@ -4397,11 +4461,11 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: material
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: material
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -4580,7 +4644,7 @@ Appears In:
 
 ## Concept: Monster Pawn
 
-Aliases: monster
+Aliases: monster, monster pawn
 
 Appears In:
 
@@ -4595,16 +4659,16 @@ Appears In:
     - Study URL: https://lichess.org/study/oPxjkkDa
     - Chapter: Damiano's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/fbA0vNRQ
-      - Feature: monster
-      - All found aliases: clearance, damiano's mate, monster, sacrifice, sacrifices
+      - Feature: monster pawn
+      - All found aliases: clearance, damiano's mate, monster pawn, sacrifice, sacrifices
     - Chapter: Damiano's Bishop Helper Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/mu2I4aKV
       - Feature: monster
       - All found aliases: damiano's bishop helper mate, damiano's mate, discovered check, monster
     - Chapter: Lolli's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/aVYGsJ1C
-      - Feature: monster
-      - All found aliases: lolli's mate, monster, pinned, threat
+      - Feature: monster, monster pawn
+      - All found aliases: lolli's mate, monster, monster pawn, pinned, threat
 
 
 ## Concept: Morphy's Mate
@@ -4653,7 +4717,7 @@ Appears In:
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Feature: pawn feature, pawn features
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
 
 ## Concept: Opera Mate
@@ -4951,7 +5015,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Feature: outpost
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -4980,7 +5044,7 @@ Appears In:
     - Chapter: F-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
       - Feature: outpost station
-      - All found aliases: formation, outpost station, trapped piece
+      - All found aliases: development, formation, outpost station, trapped piece
     - Chapter: H-
       - Chapter URL: https://lichess.org/study/ahfHflNX/P4BNopnu
       - Feature: outpost station
@@ -5006,7 +5070,7 @@ Appears In:
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Tactical Motif: overworked
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -5038,7 +5102,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Feature: passed pawn
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 47
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/JrRgGAnI
       - Feature: passed pawn
@@ -5142,7 +5206,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Feature: passed
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Endgames
     - Study URL: https://lichess.org/study/vMmllPNw
@@ -5255,14 +5319,14 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Feature: chain
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
 
   - Study: Beginner: Basic Roles Part 6
     - Study URL: https://lichess.org/study/1Yk5e4wA
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Feature: pawn chain
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -5347,7 +5411,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Feature: majority
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -5474,11 +5538,11 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: pawn structure
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: pawn structure
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
     - Chapter: Test 39
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/MAbh9GZy
       - Found: pawn structure
@@ -5489,7 +5553,7 @@ Appears In:
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Found: pawn formations, structures
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Curriculum <--- START HERE
     - Study URL: https://lichess.org/study/Ztgx3vJq
@@ -5504,7 +5568,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: pawn structure
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
     - Chapter: References I [A-M]
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/xEKJ6WbA
       - Found: pawn structures, structures
@@ -5548,21 +5612,21 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: pawn structure
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
 
   - Study: Beginner: Tactics
     - Study URL: https://lichess.org/study/Iof6LzcT
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: pawn structure
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: pawn structure
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -5577,7 +5641,7 @@ Appears In:
     - Chapter: F-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
       - Found: formation
-      - All found aliases: formation, outpost station, trapped piece
+      - All found aliases: development, formation, outpost station, trapped piece
     - Chapter: H-
       - Chapter URL: https://lichess.org/study/ahfHflNX/P4BNopnu
       - Found: pawn structure
@@ -5615,7 +5679,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Feature: tension
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
 
 ## Concept: Pawn Weakness
@@ -5633,11 +5697,11 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Feature: pawn weakness
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Feature: weak pawns
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -5676,7 +5740,7 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Tactical Motif: perpetual-check
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
 
 ## Concept: Piece Activity
@@ -5710,15 +5774,15 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: mobility
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: mobility
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: mobility
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
 
   - Study: Beginner: Basic Roles Part 1
     - Study URL: https://lichess.org/study/mG0bCXXs
@@ -5789,11 +5853,11 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: mobility
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Found: mobility, restrict
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -5819,7 +5883,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: mobility
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Endgame Rule 2 and 3
     - Study URL: https://lichess.org/study/5pnpiNci
@@ -5852,7 +5916,7 @@ Appears In:
     - Chapter: Time - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
       - Found: mobility
-      - All found aliases: compensation, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
     - Chapter: Pawn Structure - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/9Vjtu51D
       - Found: mobile
@@ -5921,7 +5985,7 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: mobility
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
     - Chapter: Zugzwang - Disturbing the A/D Network
       - Chapter URL: https://lichess.org/study/s3iOCawc/PdIXWgO8
       - Found: restrict, restricting
@@ -5954,18 +6018,18 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: mobility
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: restrict
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: mobility
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Checkmate Patterns Named
     - Study URL: https://lichess.org/study/oPxjkkDa
@@ -6047,7 +6111,7 @@ Appears In:
 
 ## Concept: Piece Trade
 
-Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, reasonable exchange, the exchanges, trade, traded, trades, trading
+Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, piece trade, reasonable exchange, the exchanges, trade, traded, trades, trading
 
 Appears In:
 
@@ -6084,7 +6148,7 @@ Appears In:
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: trades
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
     - Chapter: Test 40
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/SujSpCSZ
       - Found: trade, trading
@@ -6102,7 +6166,7 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: exchanges
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
     - Chapter: The pawn as defender
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/XyoHnbj4
       - Found: exchange of
@@ -6162,7 +6226,7 @@ Appears In:
     - Chapter: Time - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
       - Found: exchanging
-      - All found aliases: compensation, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
 
   - Study: Beginner: Foundation
     - Study URL: https://lichess.org/study/CcsmiWgH
@@ -6213,7 +6277,7 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: exchange of
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
     - Chapter: Take the more valuable man - 2
       - Chapter URL: https://lichess.org/study/s3iOCawc/bCsMfTdp
       - Found: exchanged, traded
@@ -6285,11 +6349,11 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: exchange rules, exchanges, exchanging
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: exchange rules
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -6377,7 +6441,7 @@ Appears In:
     - Chapter: F-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ug9ArLz2
       - Tactical Motif: trapped piece
-      - All found aliases: formation, outpost station, trapped piece
+      - All found aliases: development, formation, outpost station, trapped piece
     - Chapter: G-
       - Chapter URL: https://lichess.org/study/ahfHflNX/ve7e5YYi
       - Tactical Motif: trapped piece
@@ -6433,7 +6497,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Tactical Motif: pin
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 27
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/7pmQHDWL
       - Tactical Motif: pinned, pins
@@ -6515,7 +6579,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Tactical Motif: pinning
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Giuoco Piano: Four Knights - 2
       - Chapter URL: https://lichess.org/study/Fya8BLe7/vkBg7QcT
       - Tactical Motif: pin, pinned, pinning
@@ -6535,7 +6599,7 @@ Appears In:
     - Chapter: Two Knights Defense
       - Chapter URL: https://lichess.org/study/Fya8BLe7/jEcusvmS
       - Tactical Motif: pinned
-      - All found aliases: center, develop, fork trick, pinned, sacrifice, space, threatening
+      - All found aliases: center, develop, development, fork trick, pinned, sacrifice, space, threatening
 
   - Study: Beginner: Puzzle Test 2
     - Study URL: https://lichess.org/study/ya0U7aAC
@@ -6576,7 +6640,7 @@ Appears In:
     - Chapter: Visualizing Piece Moves is Key
       - Chapter URL: https://lichess.org/study/s3iOCawc/tI1lI0sw
       - Tactical Motif: pin, pins
-      - All found aliases: calculation, candidate moves, center, developed, material, pin, pins
+      - All found aliases: calculation, candidate moves, center, developed, development, material, pin, pins
     - Chapter: Calculation required?
       - Chapter URL: https://lichess.org/study/s3iOCawc/uLOMJ7cw
       - Tactical Motif: pin
@@ -6668,11 +6732,11 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Tactical Motif: pin, pinned
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Tactical Motif: pin, pinned, pinning
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Checkmate Patterns Named
     - Study URL: https://lichess.org/study/oPxjkkDa
@@ -6687,11 +6751,11 @@ Appears In:
     - Chapter: Legal's Mate III
       - Chapter URL: https://lichess.org/study/oPxjkkDa/w4pPIsdv
       - Tactical Motif: pinning
-      - All found aliases: center, legal's mate iii, pinning, weak squares
+      - All found aliases: center, development, legal's mate iii, pinning, weak squares
     - Chapter: Lolli's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/aVYGsJ1C
       - Tactical Motif: pinned
-      - All found aliases: lolli's mate, monster, pinned, threat
+      - All found aliases: lolli's mate, monster, monster pawn, pinned, threat
     - Chapter: Smothered Mate of Damiano
       - Chapter URL: https://lichess.org/study/oPxjkkDa/bpVzw28E
       - Tactical Motif: pinned
@@ -6807,7 +6871,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: plan
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 28
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/fi4m4kDQ
       - Found: plans
@@ -6815,11 +6879,11 @@ Appears In:
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: plan
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: plan, plans
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
     - Chapter: Test 39
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/MAbh9GZy
       - Found: plan, plans
@@ -6865,7 +6929,7 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: plan
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -6895,7 +6959,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: plans
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Endgame Rule 2 and 3
     - Study URL: https://lichess.org/study/5pnpiNci
@@ -6916,7 +6980,7 @@ Appears In:
     - Chapter: King Safety - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/R2LVWXCV
       - Found: plan
-      - All found aliases: double attack, five principles of chess, king safety, plan
+      - All found aliases: development, double attack, five principles of chess, king safety, plan
     - Chapter: Mobility/Space - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/Lq22GtW5
       - Found: plan
@@ -6957,7 +7021,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Found: plans
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Liubarski - Soultanbeieff
       - Chapter URL: https://lichess.org/study/Fya8BLe7/ePjQZRFY
       - Found: plan
@@ -7016,7 +7080,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: plan, planning, plans
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -7150,7 +7214,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: stay flexible
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -7192,7 +7256,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Tactical Motif: removing the guard
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -7256,7 +7320,7 @@ Appears In:
     - Chapter: Time - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
       - Found: principles
-      - All found aliases: compensation, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
 
   - Study: Beginner: Foundation
     - Study URL: https://lichess.org/study/CcsmiWgH
@@ -7303,14 +7367,14 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: principles
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: principles
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -7353,7 +7417,7 @@ Appears In:
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Tactical Motif: sacrifice
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
 
   - Study: Beginner: Basic Roles Part 5
     - Study URL: https://lichess.org/study/0CieXEUk
@@ -7418,7 +7482,7 @@ Appears In:
     - Chapter: Giuoco Piano: Four Knights - 1
       - Chapter URL: https://lichess.org/study/Fya8BLe7/rCN2Sga5
       - Tactical Motif: sacrifice, sacrificed, sacrifices
-      - All found aliases: center, classical school, deflect, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
+      - All found aliases: center, classical school, deflect, development, exchange sacrifice, material, pinning, plans, sacrifice, sacrificed, sacrifices
     - Chapter: Liubarski - Soultanbeieff
       - Chapter URL: https://lichess.org/study/Fya8BLe7/ePjQZRFY
       - Tactical Motif: sacrifice
@@ -7426,7 +7490,7 @@ Appears In:
     - Chapter: Two Knights Defense
       - Chapter URL: https://lichess.org/study/Fya8BLe7/jEcusvmS
       - Tactical Motif: sacrifice
-      - All found aliases: center, develop, fork trick, pinned, sacrifice, space, threatening
+      - All found aliases: center, develop, development, fork trick, pinned, sacrifice, space, threatening
 
   - Study: Beginner: Ruy Lopez Exchange Variation
     - Study URL: https://lichess.org/study/IB6tbWsz
@@ -7474,7 +7538,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Tactical Motif: sacrifice
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -7508,7 +7572,7 @@ Appears In:
     - Chapter: Damiano's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/fbA0vNRQ
       - Tactical Motif: sacrifice, sacrifices
-      - All found aliases: clearance, damiano's mate, monster, sacrifice, sacrifices
+      - All found aliases: clearance, damiano's mate, monster pawn, sacrifice, sacrifices
     - Chapter: Greco's Mate: Example Game
       - Chapter URL: https://lichess.org/study/oPxjkkDa/eMuCgNiA
       - Tactical Motif: sacrificing
@@ -7583,11 +7647,11 @@ Appears In:
     - Chapter: Scholar's Mate I
       - Chapter URL: https://lichess.org/study/oPxjkkDa/uKRkeFbx
       - Named Mate: scholar's mate, scholar's mate i
-      - All found aliases: scholar's mate, scholar's mate i, threatening
+      - All found aliases: development, scholar's mate, scholar's mate i, threatening
     - Chapter: Scholar's Mate II
       - Chapter URL: https://lichess.org/study/oPxjkkDa/Ouc3SXu9
       - Named Mate: scholar's mate, scholar's mate ii
-      - All found aliases: develops, scholar's mate, scholar's mate ii, threatened
+      - All found aliases: development, develops, scholar's mate, scholar's mate ii, threatened
 
 
 ## Concept: Shouldering
@@ -7615,15 +7679,15 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: silman's imbalances
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: imbalances, silman's theory
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: imbalances
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
     - Chapter: Test 39
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/MAbh9GZy
       - Found: imbalances
@@ -7634,7 +7698,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: imbalances, silman imbalance
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
     - Chapter: References II [N-Z]
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/OKK1rB2f
       - Found: silman imbalance
@@ -7652,7 +7716,7 @@ Appears In:
     - Chapter: Silman’s Thinking Process
       - Chapter URL: https://lichess.org/study/TRHyiL1w/YhEGEQww
       - Found: imbalances
-      - All found aliases: calculate, candidate, candidate moves, center, develop, gain space, imbalances
+      - All found aliases: calculate, candidate move, candidate moves, center, develop, gain space, imbalances
 
   - Study: Beginner: Tactics
     - Study URL: https://lichess.org/study/Iof6LzcT
@@ -7663,18 +7727,18 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: imbalances, silman's theory
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: imbalances, silman's imbalances
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: imbalances
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
 
 ## Concept: Simplification
@@ -7875,7 +7939,7 @@ Appears In:
     - Chapter: Test 19
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/byFyOPvF
       - Found: space
-      - All found aliases: center, compensation, space
+      - All found aliases: center, compensation, development, space
     - Chapter: Test 21
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/tn3PjoI5
       - Found: space
@@ -7887,18 +7951,18 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: space
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: cramped, space, space advantage
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
 
   - Study: Beginner: Basic Roles Part 6
     - Study URL: https://lichess.org/study/1Yk5e4wA
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Found: space
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Curriculum <--- START HERE
     - Study URL: https://lichess.org/study/Ztgx3vJq
@@ -7913,7 +7977,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: gain space, space
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -7928,7 +7992,7 @@ Appears In:
     - Chapter: Time - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
       - Found: space
-      - All found aliases: compensation, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
     - Chapter: Pawn Structure - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/9Vjtu51D
       - Found: cramped position
@@ -7947,7 +8011,7 @@ Appears In:
     - Chapter: Silman’s Thinking Process
       - Chapter URL: https://lichess.org/study/TRHyiL1w/YhEGEQww
       - Found: gain space
-      - All found aliases: calculate, candidate, candidate moves, center, develop, gain space, imbalances
+      - All found aliases: calculate, candidate move, candidate moves, center, develop, gain space, imbalances
     - Chapter: Features Determined by Pawn Structure
       - Chapter URL: https://lichess.org/study/TRHyiL1w/vHDNmJOF
       - Found: cramped position
@@ -7962,7 +8026,7 @@ Appears In:
     - Chapter: Two Knights Defense
       - Chapter URL: https://lichess.org/study/Fya8BLe7/jEcusvmS
       - Found: space
-      - All found aliases: center, develop, fork trick, pinned, sacrifice, space, threatening
+      - All found aliases: center, develop, development, fork trick, pinned, sacrifice, space, threatening
 
   - Study: Beginner: Puzzle Test 2
     - Study URL: https://lichess.org/study/ya0U7aAC
@@ -7976,25 +8040,25 @@ Appears In:
     - Chapter: King Safety and Force: The First Two Principles
       - Chapter URL: https://lichess.org/study/s3iOCawc/gr9Oavjx
       - Found: space
-      - All found aliases: compensation, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
+      - All found aliases: compensation, development, evaluation, exchange of, five principles of chess, king safety, material, mobility, pawn structure, space, two bishops
 
   - Study: Beginner: Tactics
     - Study URL: https://lichess.org/study/Iof6LzcT
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: space
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: cramped
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: gain space, space
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX
@@ -8013,7 +8077,7 @@ Appears In:
 
 ## Concept: Static vs Dynamic Advantage
 
-Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, transfer the initiative, transfers the initiative
+Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, static vs dynamic advantage, transfer the initiative, transfers the initiative
 
 Appears In:
 
@@ -8033,7 +8097,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: initiative
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Five Basic Principles
     - Study URL: https://lichess.org/study/1itBBE8P
@@ -8054,14 +8118,14 @@ Appears In:
     - Chapter: Prerequisites
       - Chapter URL: https://lichess.org/study/Iof6LzcT/iTd0Iis9
       - Found: initiative
-      - All found aliases: calculate, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
+      - All found aliases: calculate, development, evaluate, fork, imbalances, initiative, king safety, material, mobility, pawn structure, perpetual-check, principles, silman's theory, space, superior minor piece, two bishops
 
   - Study: Beginner: The Move Selection Process
     - Study URL: https://lichess.org/study/17K9yQRL
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: initiative
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
 
 ## Concept: Swallow's Tail Mate
@@ -8093,11 +8157,11 @@ Appears In:
     - Chapter: Test 36
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/oH65yAAX
       - Found: tempi
-      - All found aliases: center, classical school, classical school's, developed, tempi
+      - All found aliases: center, classical school, classical school's, developed, development, tempi
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: tempo
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
 
   - Study: Beginner: Basic Roles Part 1
     - Study URL: https://lichess.org/study/mG0bCXXs
@@ -8111,7 +8175,7 @@ Appears In:
     - Chapter: Time - 1
       - Chapter URL: https://lichess.org/study/1itBBE8P/4Sc4tIAL
       - Found: tempi, tempo
-      - All found aliases: compensation, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
+      - All found aliases: compensation, development, exchanging, five principles of chess, mobility, principles, space, tempi, tempo
 
   - Study: Beginner: Simple Tactics II
     - Study URL: https://lichess.org/study/6JAUFQ5p
@@ -8129,7 +8193,7 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: tempi, tempo
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
 
   - Study: Piece Versus Pawns
     - Study URL: https://lichess.org/study/8u8uZ7TC
@@ -8209,7 +8273,7 @@ Appears In:
     - Chapter: Test 23
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/M399u7Ji
       - Found: threatening
-      - All found aliases: chain, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
+      - All found aliases: chain, development, fork, is hanging, majority, material, mobility, outpost, passed pawn, pawn structure, pawn weakness, pin, plan, removing the guard, retreat, retreats, silman's imbalances, space, threatening
     - Chapter: Test 28
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/fi4m4kDQ
       - Found: threatening
@@ -8217,11 +8281,11 @@ Appears In:
     - Chapter: Test 37
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/b5RS1ZrZ
       - Found: threatening
-      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
+      - All found aliases: calculation, candidate moves, center, classical school, control the center, develop, development, develops, doubled, imbalances, mobility, plan, sacrifice, silman's theory, threatening
     - Chapter: Test 38
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/q5oush4I
       - Found: threatening
-      - All found aliases: bishop pair, cramped, developed, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
+      - All found aliases: bishop pair, cramped, developed, development, imbalances, king safety, material, mobility, pawn structure, plan, plans, space, space advantage, tempo, threatening, trades, two bishop, two bishops, weak pawns
     - Chapter: Test 39
       - Chapter URL: https://lichess.org/study/1Eo7d6Ap/MAbh9GZy
       - Found: threat
@@ -8243,11 +8307,11 @@ Appears In:
     - Chapter: The pawn as attacker
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/0F5stDzJ
       - Found: threat
-      - All found aliases: calculating, center, develop, developed, developing, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
+      - All found aliases: calculating, center, develop, developed, developing, development, develops, exchanges, hypermodern, king safety, material, mobility, plan, threat
     - Chapter: Pawn Features
       - Chapter URL: https://lichess.org/study/1Yk5e4wA/6pObxY12
       - Found: threatening
-      - All found aliases: bad bishop, calculate, calculation, center, develop, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
+      - All found aliases: bad bishop, calculate, calculation, center, develop, development, develops, double attack, fork, mobility, overworked, pawn chain, pawn feature, pawn features, pawn formations, restrict, space, structures, threatening
 
   - Study: Beginner: Computer Tools
     - Study URL: https://lichess.org/study/x6dQULqp
@@ -8269,7 +8333,7 @@ Appears In:
     - Chapter: Theories on Playing Chess
       - Chapter URL: https://lichess.org/study/Ztgx3vJq/9mLy1bSq
       - Found: threatening, threats
-      - All found aliases: calculate, candidate, candidate moves, center, center control, classical school, counter-attacks, develop, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
+      - All found aliases: calculate, candidate move, candidate moves, center, center control, classical school, counter-attacks, develop, development, doubled, five principles, five principles of chess, gain space, imbalances, initiative, material, mobility, pawn structure, plans, silman imbalance, space, threatening, threats
 
   - Study: Beginner: Endgame Rule 8
     - Study URL: https://lichess.org/study/ZKVgyPVR
@@ -8313,11 +8377,11 @@ Appears In:
     - Chapter: Dubious moves for Black
       - Chapter URL: https://lichess.org/study/Fya8BLe7/vbvTWlee
       - Found: threatening
-      - All found aliases: developed, threatening
+      - All found aliases: developed, development, threatening
     - Chapter: Two Knights Defense
       - Chapter URL: https://lichess.org/study/Fya8BLe7/jEcusvmS
       - Found: threatening
-      - All found aliases: center, develop, fork trick, pinned, sacrifice, space, threatening
+      - All found aliases: center, develop, development, fork trick, pinned, sacrifice, space, threatening
 
   - Study: Beginner: Opposition
     - Study URL: https://lichess.org/study/iXh5F2y8
@@ -8388,11 +8452,11 @@ Appears In:
     - Chapter: Novice Level I
       - Chapter URL: https://lichess.org/study/17K9yQRL/ywVkRwzL
       - Found: threat, threatening
-      - All found aliases: calculate, calculation, candidate, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
+      - All found aliases: calculate, calculation, candidate, candidate move, candidate moves, candidates, center, classical school, classical style, counter-attack, counter-attacks, cramped, develop, developed, developing, development, develops, evaluate, exchange rules, exchanges, exchanging, five principles of chess, fork, hypermodern, imbalances, king safety, liquidation, material, passed, pawn structure, pin, pinned, plan, planning, plans, principles, restrict, sacrifice, silman's imbalances, stay flexible, tempi, tempo, tension, threat, threatening
     - Chapter: Novice Level II
       - Chapter URL: https://lichess.org/study/17K9yQRL/UebZQRdB
       - Found: threat, threatening
-      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
+      - All found aliases: candidate, counter-attack, deflect, deflection, develop, developing, development, discovered check, dominating, double attack, doubled, exchange rules, fork, gain space, imbalances, initiative, isolated, material, mobility, pin, pinned, pinning, space, threat, threatening, two bishops
 
   - Study: Bishop And Pawn Endgames
     - Study URL: https://lichess.org/study/mp0Ct7Vu
@@ -8418,15 +8482,15 @@ Appears In:
     - Chapter: Lolli's Mate
       - Chapter URL: https://lichess.org/study/oPxjkkDa/aVYGsJ1C
       - Found: threat
-      - All found aliases: lolli's mate, monster, pinned, threat
+      - All found aliases: lolli's mate, monster, monster pawn, pinned, threat
     - Chapter: Scholar's Mate I
       - Chapter URL: https://lichess.org/study/oPxjkkDa/uKRkeFbx
       - Found: threatening
-      - All found aliases: scholar's mate, scholar's mate i, threatening
+      - All found aliases: development, scholar's mate, scholar's mate i, threatening
     - Chapter: Scholar's Mate II
       - Chapter URL: https://lichess.org/study/oPxjkkDa/Ouc3SXu9
       - Found: threatened
-      - All found aliases: develops, scholar's mate, scholar's mate ii, threatened
+      - All found aliases: development, develops, scholar's mate, scholar's mate ii, threatened
 
   - Study: Endgames
     - Study URL: https://lichess.org/study/vMmllPNw
@@ -8788,7 +8852,7 @@ Appears In:
     - Chapter: Legal's Mate III
       - Chapter URL: https://lichess.org/study/oPxjkkDa/w4pPIsdv
       - Feature: weak squares
-      - All found aliases: center, legal's mate iii, pinning, weak squares
+      - All found aliases: center, development, legal's mate iii, pinning, weak squares
 
   - Study: Index of Games for My Courses
     - Study URL: https://lichess.org/study/ahfHflNX

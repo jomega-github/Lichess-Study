@@ -53,7 +53,7 @@ Appears In:
     - Chapter: 6. Stonewall
       - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
       - Found: bad bishop
-      - All found aliases: bad bishop, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
     - Chapter: 16.2 KID Type III: Transformation B
       - Chapter URL: https://lichess.org/study/OBCi9Wff/mI5d24CT
       - Found: bad bishop
@@ -335,7 +335,7 @@ Appears In:
 
 ## Concept: Development
 
-Aliases: develop, developed, developing, develops, undevelop, undeveloped, undeveloping, undevelops
+Aliases: develop, developed, developing, development, develops, undevelop, undeveloped, undeveloping, undevelops
 
 Appears In:
 
@@ -352,6 +352,10 @@ Appears In:
       - Chapter URL: https://lichess.org/study/OBCi9Wff/OBxXoM25
       - Found: developed
       - All found aliases: developed, formation, isolani, minority, outpost, pawn chain, plan, plans, space, structure, tension
+    - Chapter: 6. Stonewall
+      - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
+      - Found: development
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
     - Chapter: 7. Grunfeld Center
       - Chapter URL: https://lichess.org/study/OBCi9Wff/Fu4wewPM
       - Found: develops
@@ -364,11 +368,15 @@ Appears In:
       - Chapter URL: https://lichess.org/study/OBCi9Wff/eAs7tsrs
       - Found: developed, develops
       - All found aliases: developed, develops, formation, gain space, pawn formation, plan, plans, pressure, space, trade, trades, transform the structure, transformation
+    - Chapter: 22.4 Scheveningen
+      - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
+      - Found: development
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
 
 
 ## Concept: Domination
 
-Aliases: dominate, dominated, dominates, dominating
+Aliases: dominate, dominated, dominates, dominating, domination
 
 Appears In:
 
@@ -465,7 +473,7 @@ Appears In:
 
 ## Concept: Improving the Worst-Placed Piece
 
-Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece
+Aliases: improve the, improve the worst piece, improved her, improved his, improves black's, improves his, improves the, improves white's, improving her, improving his, improving move, improving moves, improving the, improving the worst piece, improving the worst-placed piece
 
 Appears In:
 
@@ -474,7 +482,7 @@ Appears In:
     - Chapter: 6. Stonewall
       - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
       - Found: improve the
-      - All found aliases: bad bishop, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
 
 
 ## Concept: Isolated Pawn
@@ -560,7 +568,7 @@ Appears In:
 
 ## Concept: Liquidation
 
-Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
+Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, liquidation, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
 
 Appears In:
 
@@ -591,7 +599,7 @@ Appears In:
     - Chapter: 6. Stonewall
       - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
       - Found: maneuver
-      - All found aliases: bad bishop, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
 
 
 ## Concept: Material
@@ -1300,7 +1308,7 @@ Appears In:
     - Chapter: 6. Stonewall
       - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
       - Found: formation, pawn formation, structure
-      - All found aliases: bad bishop, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
     - Chapter: 7. Grunfeld Center
       - Chapter URL: https://lichess.org/study/OBCi9Wff/Fu4wewPM
       - Found: formation
@@ -1388,7 +1396,7 @@ Appears In:
     - Chapter: 22.4 Scheveningen
       - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
       - Found: formation, structure, structures
-      - All found aliases: exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
     - Chapter: 22.5 Benko
       - Chapter URL: https://lichess.org/study/OBCi9Wff/XpqyScNQ
       - Found: structure
@@ -1534,7 +1542,7 @@ Appears In:
     - Chapter: 22.4 Scheveningen
       - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
       - Found: transform
-      - All found aliases: exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
     - Chapter: 22.7 Lopez
       - Chapter URL: https://lichess.org/study/OBCi9Wff/eJlevtGT
       - Found: transformation
@@ -1579,7 +1587,7 @@ Appears In:
     - Chapter: 6. Stonewall
       - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
       - Feature: tension
-      - All found aliases: bad bishop, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
     - Chapter: 7. Grunfeld Center
       - Chapter URL: https://lichess.org/study/OBCi9Wff/Fu4wewPM
       - Feature: tension
@@ -1618,7 +1626,7 @@ Appears In:
 
 ## Concept: Piece Trade
 
-Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, reasonable exchange, the exchanges, trade, traded, trades, trading
+Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, piece trade, reasonable exchange, the exchanges, trade, traded, trades, trading
 
 Appears In:
 
@@ -1667,7 +1675,7 @@ Appears In:
     - Chapter: 6. Stonewall
       - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
       - Found: trade
-      - All found aliases: bad bishop, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
     - Chapter: 7. Grunfeld Center
       - Chapter URL: https://lichess.org/study/OBCi9Wff/Fu4wewPM
       - Found: traded
@@ -1727,7 +1735,7 @@ Appears In:
     - Chapter: 22.4 Scheveningen
       - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
       - Found: exchange on
-      - All found aliases: exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
     - Chapter: 22.5 Benko
       - Chapter URL: https://lichess.org/study/OBCi9Wff/XpqyScNQ
       - Found: trade
@@ -1857,7 +1865,7 @@ Appears In:
     - Chapter: 6. Stonewall
       - Chapter URL: https://lichess.org/study/OBCi9Wff/6PHJd9PV
       - Found: plan, plans
-      - All found aliases: bad bishop, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
+      - All found aliases: bad bishop, development, formation, improve the, maneuver, pawn formation, plan, plans, structure, tension, trade
     - Chapter: 7. Grunfeld Center
       - Chapter URL: https://lichess.org/study/OBCi9Wff/Fu4wewPM
       - Found: plan, plans
@@ -1957,7 +1965,7 @@ Appears In:
     - Chapter: 22.4 Scheveningen
       - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
       - Found: plan, plans
-      - All found aliases: exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
     - Chapter: 22.5 Benko
       - Chapter URL: https://lichess.org/study/OBCi9Wff/XpqyScNQ
       - Found: plan
@@ -2027,7 +2035,7 @@ Appears In:
     - Chapter: 22.4 Scheveningen
       - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
       - Tactical Motif: sacrifice
-      - All found aliases: exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
     - Chapter: 22.5 Benko
       - Chapter URL: https://lichess.org/study/OBCi9Wff/XpqyScNQ
       - Tactical Motif: sacrificing
@@ -2147,7 +2155,7 @@ Appears In:
 
 ## Concept: Static vs Dynamic Advantage
 
-Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, transfer the initiative, transfers the initiative
+Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, static vs dynamic advantage, transfer the initiative, transfers the initiative
 
 Appears In:
 
@@ -2220,7 +2228,7 @@ Appears In:
     - Chapter: 22.4 Scheveningen
       - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
       - Found: pressure
-      - All found aliases: exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
     - Chapter: 22.5 Benko
       - Chapter URL: https://lichess.org/study/OBCi9Wff/XpqyScNQ
       - Found: pressuring
@@ -2284,7 +2292,7 @@ Appears In:
     - Chapter: 22.4 Scheveningen
       - Chapter URL: https://lichess.org/study/OBCi9Wff/oh1mIC7C
       - Tactical Motif: undermine
-      - All found aliases: exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
+      - All found aliases: development, exchange on, formation, plan, plans, pressure, sacrifice, structure, structures, transform, undermine
 
 
 ## Concept: Weakness Creation

@@ -21,7 +21,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: accumulation of attacking power, accumulation of force
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Techniques Index
       - Chapter URL: https://lichess.org/study/IDpn2okt/vs7tvrEF
       - Found: accumulation of power
@@ -47,7 +47,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Named Mate: back-rank mate
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
 
 
 ## Concept: Backward Move (Retreat)
@@ -69,7 +69,7 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: retreat
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
     - Chapter: Game 13: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/O4Ino6R4
       - Found: retreat
@@ -77,7 +77,7 @@ Appears In:
     - Chapter: Game 16: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
       - Found: retreated
-      - All found aliases: cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
     - Chapter: Game 23: Expert - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/LaZXQ267
       - Found: retreat
@@ -147,7 +147,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: active bishops
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
 
 
 ## Concept: Bishop (Good/Bad)
@@ -183,7 +183,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: two bishops
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Techniques Index
       - Chapter URL: https://lichess.org/study/IDpn2okt/vs7tvrEF
       - Found: two bishops
@@ -195,11 +195,11 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: two bishops
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: two bishops
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
     - Chapter: Game 6: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/v8Nlk1XQ
       - Found: two bishops
@@ -215,7 +215,7 @@ Appears In:
     - Chapter: Game 16: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
       - Found: two bishops
-      - All found aliases: cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
     - Chapter: Game 18: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/UR955B8B
       - Found: two bishops
@@ -241,7 +241,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: blockade
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
 
 
 ## Concept: Calculation
@@ -255,7 +255,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: calculated
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Motif by Game III (25)
       - Chapter URL: https://lichess.org/study/IDpn2okt/J8I2Cryk
       - Found: calculation
@@ -293,7 +293,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: center
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Techniques Index
       - Chapter URL: https://lichess.org/study/IDpn2okt/vs7tvrEF
       - Found: center
@@ -305,7 +305,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: center
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 3: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Gu6R37iT
       - Found: center
@@ -321,7 +321,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: center
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 9: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/rElIwfeL
       - Found: center
@@ -364,9 +364,27 @@ Appears In:
       - All found aliases: center, cramp, majority, material, pin, pressure, sacrifice, sacrificing, space, threat, threatening, trade
 
 
+## Concept: Centralization
+
+Aliases: centralization, centralize, centralized, centralizes, centralizing
+
+Appears In:
+
+  - Study: CLONE: Road to Chess Mastery: 1-25: Max Euwe and Walter Meiden
+    - Study URL: https://lichess.org/study/IDpn2okt
+    - Chapter: Motif by Game II (14-24)
+      - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
+      - Found: centralization
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+    - Chapter: Game 16: Amateur - Master
+      - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
+      - Found: centralization
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+
+
 ## Concept: Classical School
 
-Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
+Aliases: classical approach, classical center, classical chess, classical concept, classical concepts, classical dream, classical fashion, classical idea, classical ideas, classical move, classical moves, classical opening, classical or hypermodern, classical pawn, classical response, classical school, classical school's, classical sequence, classical style, classical theory, classical way, classically dogmatic
 
 Appears In:
 
@@ -437,7 +455,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Tactical Motif: combinations
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 4: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Uuu7fw6E
       - Tactical Motif: combination
@@ -463,7 +481,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: compensation
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 6: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/v8Nlk1XQ
       - Found: compensation
@@ -497,7 +515,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: counterattack
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Motif by Game III (25)
       - Chapter URL: https://lichess.org/study/IDpn2okt/J8I2Cryk
       - Found: counterattack
@@ -505,7 +523,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: counter-attack
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 9: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/rElIwfeL
       - Found: counter-attack
@@ -535,7 +553,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: counter-play
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 11: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/DbaVtpLM
       - Found: counter-play
@@ -579,7 +597,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Tactical Motif: deflecting
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 4: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Uuu7fw6E
       - Tactical Motif: deflection
@@ -588,7 +606,7 @@ Appears In:
 
 ## Concept: Development
 
-Aliases: develop, developed, developing, develops, undevelop, undeveloped, undeveloping, undevelops
+Aliases: develop, developed, developing, development, develops, undevelop, undeveloped, undeveloping, undevelops
 
 Appears In:
 
@@ -598,10 +616,18 @@ Appears In:
       - Chapter URL: https://lichess.org/study/IDpn2okt/5pVDAOQ0
       - Found: developed
       - All found aliases: accumulated power, battery, center, compensation, decoy, developed, doubled pawns, initiative, material, pin, pressure, sacrifice, sacrifices, threatening, two bishops
+    - Chapter: Game 2: Amateur - Master
+      - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
+      - Found: development
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+    - Chapter: Game 5: Master - Amateur
+      - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
+      - Found: development
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
-      - Found: developed
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - Found: developed, development
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 11: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/DbaVtpLM
       - Found: develop, developed, developing
@@ -643,7 +669,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Tactical Motif: discovered check
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
 
 
 ## Concept: Doubled Pawns
@@ -727,11 +753,11 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Tactical Motif: in-between move
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Tactical Motif: intermezzo
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
 
 
 ## Concept: Isolated Pawn
@@ -783,7 +809,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: king is safe
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 24: Expert - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/62pXsNYz
       - Found: king is safe
@@ -801,12 +827,12 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: knight has no
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
 
 
 ## Concept: Liquidation
 
-Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
+Aliases: and simplify, black simplify, can simplify, hence simplifying, just simplify, just simplifying, liquidate, liquidated, liquidates, liquidating, liquidation, now simplify, purposefully simplifying, simplify into, simplify the, simplifying into, simplifying to, to simplify, trade-down, trading-down, well simplify, white simplify
 
 Appears In:
 
@@ -815,7 +841,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: to simplify
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
 
 
 ## Concept: Loose Piece
@@ -829,7 +855,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Tactical Motif: loose piece
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
 
 
 ## Concept: Maneuvering
@@ -869,7 +895,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: material
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Motif by Game III (25)
       - Chapter URL: https://lichess.org/study/IDpn2okt/J8I2Cryk
       - Found: material
@@ -889,7 +915,7 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: material
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
     - Chapter: Game 6: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/v8Nlk1XQ
       - Found: material
@@ -965,15 +991,15 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: opening lines
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: opening the position
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: opening the position
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
 
 
 ## Concept: Outpost
@@ -991,7 +1017,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Feature: knight outpost
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 3: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Gu6R37iT
       - Feature: outpost
@@ -999,7 +1025,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Feature: knight outpost, outpost
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 10: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/l0j43VL1
       - Feature: outpost
@@ -1047,11 +1073,11 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Feature: passed pawn
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Feature: passed, passed pawn
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 3: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Gu6R37iT
       - Feature: passed pawn
@@ -1063,7 +1089,7 @@ Appears In:
     - Chapter: Game 16: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
       - Feature: passed pawn
-      - All found aliases: cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
     - Chapter: Game 23: Expert - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/LaZXQ267
       - Feature: passed pawns
@@ -1089,7 +1115,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Feature: chain
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Techniques Index
       - Chapter URL: https://lichess.org/study/IDpn2okt/vs7tvrEF
       - Feature: chain
@@ -1097,7 +1123,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Feature: chain, pawn chain
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 10: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/l0j43VL1
       - Feature: chain
@@ -1197,7 +1223,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Feature: connected passed
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 10: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/l0j43VL1
       - Feature: connected passed
@@ -1271,11 +1297,11 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Feature: tension
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Feature: tension
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 11: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/DbaVtpLM
       - Feature: tension
@@ -1297,7 +1323,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Feature: weak pawns
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
 
 
 ## Concept: Piece Activity
@@ -1311,7 +1337,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: mobility, restricting
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 3: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Gu6R37iT
       - Found: mobility
@@ -1323,7 +1349,7 @@ Appears In:
     - Chapter: Game 16: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
       - Found: mobility
-      - All found aliases: cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
     - Chapter: Game 23: Expert - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/LaZXQ267
       - Found: mobility
@@ -1336,7 +1362,7 @@ Appears In:
 
 ## Concept: Piece Coordination
 
-Aliases: coordinate the pieces, coordinated pieces, coordination
+Aliases: coordinate the pieces, coordinated pieces, coordination, piece coordination
 
 Appears In:
 
@@ -1350,7 +1376,7 @@ Appears In:
 
 ## Concept: Piece Trade
 
-Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, reasonable exchange, the exchanges, trade, traded, trades, trading
+Aliases: exchange of, exchange on, exchange pieces, exchange rules, exchanged, exchanges, exchanging, not exchange, piece trade, reasonable exchange, the exchanges, trade, traded, trades, trading
 
 Appears In:
 
@@ -1363,7 +1389,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: exchange of, exchanging
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 4: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Uuu7fw6E
       - Found: exchange on, exchanges, exchanging
@@ -1375,7 +1401,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: exchanges
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 9: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/rElIwfeL
       - Found: exchanges
@@ -1399,7 +1425,7 @@ Appears In:
     - Chapter: Game 16: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
       - Found: exchange of
-      - All found aliases: cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
     - Chapter: Game 23: Expert - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/LaZXQ267
       - Found: exchanged, exchanges, not exchange
@@ -1433,7 +1459,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Tactical Motif: pin, pinned
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 4: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Uuu7fw6E
       - Tactical Motif: pin
@@ -1499,7 +1525,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: plan, planning
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Techniques Index
       - Chapter URL: https://lichess.org/study/IDpn2okt/vs7tvrEF
       - Found: planning
@@ -1515,11 +1541,11 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: plan, plans
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: plan, planning
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 12: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/mYvkiEOM
       - Found: planning
@@ -1621,7 +1647,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Tactical Motif: sacrifice
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Techniques Index
       - Chapter URL: https://lichess.org/study/IDpn2okt/vs7tvrEF
       - Tactical Motif: sacrifice
@@ -1633,7 +1659,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Tactical Motif: sacrifice
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 4: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Uuu7fw6E
       - Tactical Motif: sacrifice
@@ -1645,7 +1671,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Tactical Motif: sacrificing
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 23: Expert - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/LaZXQ267
       - Tactical Motif: sacrifice
@@ -1685,7 +1711,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: cramped position
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Motif by Game III (25)
       - Chapter URL: https://lichess.org/study/IDpn2okt/J8I2Cryk
       - Found: cramped
@@ -1693,7 +1719,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: space
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 3: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Gu6R37iT
       - Found: space advantage
@@ -1709,7 +1735,7 @@ Appears In:
     - Chapter: Game 16: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
       - Found: cramped position
-      - All found aliases: cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
     - Chapter: Game 23: Expert - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/LaZXQ267
       - Found: cramped, space, space advantage
@@ -1726,7 +1752,7 @@ Appears In:
 
 ## Concept: Static vs Dynamic Advantage
 
-Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, transfer the initiative, transfers the initiative
+Aliases: dynamic advantage, initiative, pressure, pressured, pressures, pressuring, seize the initiative, static advantage, static vs dynamic advantage, transfer the initiative, transfers the initiative
 
 Appears In:
 
@@ -1743,7 +1769,7 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: initiative, pressure
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 1: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/5pVDAOQ0
       - Found: initiative, pressure
@@ -1751,7 +1777,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: pressuring
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 3: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Gu6R37iT
       - Found: pressure
@@ -1759,7 +1785,7 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: pressure
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
     - Chapter: Game 7: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/VJGVElwP
       - Found: initiative, pressure, seize the initiative
@@ -1767,7 +1793,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: pressure
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 10: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/l0j43VL1
       - Found: pressure
@@ -1817,7 +1843,7 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: switch plans
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
 
 
 ## Concept: Tempo
@@ -1831,15 +1857,15 @@ Appears In:
     - Chapter: Motif by Game II (14-24)
       - Chapter URL: https://lichess.org/study/IDpn2okt/IHNyBVZM
       - Found: tempo
-      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
+      - All found aliases: accumulation of attacking power, accumulation of force, calculated, center, centralization, chain, combinations, connected passed, counterattack, cramped position, deflecting, exchange of, exchanging, in-between move, initiative, loose piece, material, mobility, opening lines, passed pawn, plan, planning, pressure, restricting, sacrifice, tempo, tension, to simplify, two bishops
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: tempo
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: tempo
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 9: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/rElIwfeL
       - Found: tempo
@@ -1869,7 +1895,7 @@ Appears In:
     - Chapter: Game 2: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/8cgqyBdX
       - Found: threat, threatening
-      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
+      - All found aliases: active bishops, back-rank mate, blockade, center, compensation, counter-attack, development, intermezzo, king is safe, knight outpost, opening the position, passed, passed pawn, pin, pinned, pressuring, sacrifice, space, tempo, threat, threatening, two bishops, weak pawns
     - Chapter: Game 3: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/Gu6R37iT
       - Found: threat, threatening
@@ -1881,7 +1907,7 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Found: threat, threatening, threats
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
     - Chapter: Game 6: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/v8Nlk1XQ
       - Found: threat, threatening
@@ -1893,7 +1919,7 @@ Appears In:
     - Chapter: Game 8: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/Jb0qpe5v
       - Found: threat, threatening, threats
-      - All found aliases: center, chain, counter-play, developed, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
+      - All found aliases: center, chain, counter-play, developed, development, discovered check, exchanges, knight outpost, opening the position, outpost, pawn chain, plan, planning, pressure, sacrificing, tempo, tension, threat, threatening, threats
     - Chapter: Game 9: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/rElIwfeL
       - Found: threatening, threats
@@ -1925,7 +1951,7 @@ Appears In:
     - Chapter: Game 16: Amateur - Master
       - Chapter URL: https://lichess.org/study/IDpn2okt/xKywDMm5
       - Found: threaten, threatening
-      - All found aliases: cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
+      - All found aliases: centralization, cramped position, exchange of, mobility, passed pawn, retreated, threaten, threatening, two bishops
     - Chapter: Game 17: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/TfVfYPsF
       - Found: threatening
@@ -1975,7 +2001,7 @@ Appears In:
     - Chapter: Game 5: Master - Amateur
       - Chapter URL: https://lichess.org/study/IDpn2okt/QfB5m9yT
       - Tactical Motif: undermine
-      - All found aliases: knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
+      - All found aliases: development, knight has no, material, plan, plans, pressure, retreat, switch plans, threat, threatening, threats, two bishops, undermine
 
 
 ## Concept: Waiting Moves
